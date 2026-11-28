@@ -1,6 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="足球",【足球】足球综合 费城联合 vs 新英格兰革命|线路A2
-https://www.rtmpcdn.com/live/bdec2133-5600-49f3-b0df-3e5fb51432ed.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 魔术|腾讯超清1
 https://www.rtmpcdn.com/live/qq1.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 魔术|线路A1
@@ -13,3 +11,7 @@ https://www.rtmpcdn.com/live/qq2.m3u8
 https://www.rtmpcdn.com/live/fbeaa2d6-2675-443d-ad6e-f6407f43de5a.m3u8
 #EXTINF:-1 group-title="足球",【足球】美职联 辛辛那提 vs 纳什维尔|线路A1
 https://www.rtmpcdn.com/live/1fbae7c2-1aca-49d9-b4bd-78baf11f4dee.m3u8
+#EXTINF:-1 group-title="足球",【足球】美职联 辛辛那提 vs 纳什维尔|线路C4
+https://play.aarray.cn/rrty/hd-en-1-4670821_gqzm.m3u8?auth_key=1795912715-0-0-0d54c54cf802525ea2630735afb17175&token=161e5b4a8e7a83fb&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】美职联 辛辛那提 vs 纳什维尔|线路A1
+https://www.rtmpcdn.com/live/b57e8758-7025-4fbd-8ed8-6150e0c27527.m3u8
