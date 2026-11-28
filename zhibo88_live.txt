@@ -1,8 +1,7 @@
-# 88zhibo live, updated 2026-11-28 22:23:19, 11 matches, 7 channels
-【足球】美职联 费城联合 vs 新英格兰革命|线路A1,https://www.rtmpcdn.com/live/afcbb067-4a05-46e5-89ce-ac60b85a12e2.m3u8
-【足球】美职联 费城联合 vs 新英格兰革命|线路C4,https://play.aarray.cn/rrty/sd-1-4666439_gqzm.m3u8?auth_key=1795905469-0-0-6e2b506251cb972354d2c575fc37050c&token=1b71f3c7432d01e2&device=4&platform=rrty
-【足球】美职联 费城联合 vs 新英格兰革命|线路C4,https://play.aarray.cn/rrty/sd-1-4666439_gqzm.m3u8?auth_key=1795906305-0-0-7ae8e59d67a51c0345483ce94ee7276b&token=10def29347b2ee3a&device=4&platform=rrty
-【足球】美职联 费城联合 vs 新英格兰革命|线路A2,https://www.rtmpcdn.com/live/bdec2133-5600-49f3-b0df-3e5fb51432ed.m3u8
+# 88zhibo live, updated 2026-11-28 23:14:30, 10 matches, 6 channels
+【足球】足球综合 费城联合 vs 新英格兰革命|线路A2,https://www.rtmpcdn.com/live/bdec2133-5600-49f3-b0df-3e5fb51432ed.m3u8
 【篮球】NBA 奇才 vs 魔术|腾讯超清1,https://www.rtmpcdn.com/live/qq1.m3u8
 【篮球】NBA 奇才 vs 魔术|线路A1,https://www.rtmpcdn.com/live/381d9e69-dfab-4c0e-9ef4-ce5ed5735e28.m3u8
 【篮球】NBA 奇才 vs 魔术|原声直播1,https://www.rtmpcdn.com/live/caa79b29-be43-4d52-91e4-abccfe1e1396.m3u8
+【篮球】NBA 黄蜂 vs 篮网|腾讯超清2,https://www.rtmpcdn.com/live/qq2.m3u8
+【篮球】NBA 黄蜂 vs 篮网|线路A1,https://www.rtmpcdn.com/live/fbeaa2d6-2675-443d-ad6e-f6407f43de5a.m3u8
