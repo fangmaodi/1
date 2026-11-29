@@ -1,7 +1,15 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 76人|线路A1
-https://www.rtmpcdn.com/live/48d3f37c-f4bc-46f1-8538-c86a2a239d7e.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 76人|原声直播1
-https://www.rtmpcdn.com/live/23d723de-2a8d-4cca-9fbf-4bc223550e04.m3u8
-#EXTINF:-1 group-title="足球",【足球】美联 波特兰伐木者 vs 达拉斯FC|线路C4
+#EXTINF:-1 group-title="足球",【足球】国际友谊 新西兰 vs 菲律宾|线路A1
+https://www.rtmpcdn.com/live/5aa8864d-9eee-46a6-b7fb-43010d2f6ad3.m3u8
+#EXTINF:-1 group-title="足球",【足球】足球综合 波特兰伐木者 vs 达拉斯FC|线路C4
 https://play.aarray.cn/rrty/sd-1-4666485_gqzm.m3u8?auth_key=1795927126-0-0-20cdda513aaa62954beafc44ee2321fc&token=0e21b5c4103b5cdc&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 波特兰伐木者 vs 达拉斯FC|线路C4
+https://play.aarray.cn/rrty/sd-1-4666485_gqzm.m3u8?auth_key=1795927939-0-0-80c46c5e7bff9e92bd45fe6a9841b674&token=b2fe0019059c7b34&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 波特兰伐木者 vs 达拉斯FC|线路A1
+https://www.rtmpcdn.com/live/6d5ac8b0-9ffd-41eb-bce8-0f03884875d9.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 浦安矛船 vs 天籁枚方|线路A1
+https://www.rtmpcdn.com/live/c4ce4b7c-17c1-4171-832c-79fb2217d083.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 本田制锁 vs 沼津青蓝|线路A1
+https://www.rtmpcdn.com/live/2b8d2926-f971-4f64-a6d9-0b05c58f65ba.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 J-利斯FC vs 丸安冈崎|线路A1
+https://www.rtmpcdn.com/live/e2629a41-dbbe-40e6-9ddd-59345a5c3ec5.m3u8
