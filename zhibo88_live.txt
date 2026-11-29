@@ -1,8 +1,6 @@
-# 88zhibo live, updated 2026-11-29 04:34:30, 5 matches, 10 channels
+# 88zhibo live, updated 2026-11-29 04:54:19, 9 matches, 8 channels
 【足球】国际友谊 新西兰 vs 菲律宾|线路A1,https://www.rtmpcdn.com/live/5aa8864d-9eee-46a6-b7fb-43010d2f6ad3.m3u8
 【足球】国际友谊 新西兰 vs 菲律宾|线路A1,https://www.rtmpcdn.com/live/106e1273-6282-417b-a889-956e53a08b4d.m3u8
-【足球】足球综合 波特兰伐木者 vs 达拉斯FC|线路C4,https://play.aarray.cn/rrty/sd-1-4666485_gqzm.m3u8?auth_key=1795927126-0-0-20cdda513aaa62954beafc44ee2321fc&token=0e21b5c4103b5cdc&device=4&platform=rrty
-【足球】足球综合 波特兰伐木者 vs 达拉斯FC|线路C4,https://play.aarray.cn/rrty/sd-1-4666485_gqzm.m3u8?auth_key=1795927939-0-0-80c46c5e7bff9e92bd45fe6a9841b674&token=b2fe0019059c7b34&device=4&platform=rrty
 【足球】足球综合 波特兰伐木者 vs 达拉斯FC|线路A1,https://www.rtmpcdn.com/live/6d5ac8b0-9ffd-41eb-bce8-0f03884875d9.m3u8
 【足球】足球综合 波特兰伐木者 vs 达拉斯FC|线路A2,https://www.rtmpcdn.com/live/c81f6a98-87b1-496f-b201-bd63ac270382.m3u8
 【足球】日足联 浦安矛船 vs 天籁枚方|线路A1,https://www.rtmpcdn.com/live/c4ce4b7c-17c1-4171-832c-79fb2217d083.m3u8
