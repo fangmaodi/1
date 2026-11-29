@@ -1,9 +1,7 @@
-# 88zhibo live, updated 2026-11-29 00:34:24, 10 matches, 8 channels
-【篮球】NBA 奇才 vs 魔术|线路A1,https://www.rtmpcdn.com/live/381d9e69-dfab-4c0e-9ef4-ce5ed5735e28.m3u8
-【篮球】NBA 奇才 vs 魔术|原声直播1,https://www.rtmpcdn.com/live/caa79b29-be43-4d52-91e4-abccfe1e1396.m3u8
+# 88zhibo live, updated 2026-11-29 00:54:28, 12 matches, 6 channels
 【篮球】NBA 黄蜂 vs 篮网|腾讯超清2,https://www.rtmpcdn.com/live/qq2.m3u8
-【篮球】NBA 黄蜂 vs 篮网|线路A1,https://www.rtmpcdn.com/live/fbeaa2d6-2675-443d-ad6e-f6407f43de5a.m3u8
+【篮球】NBA 黄蜂 vs 篮网|线路Q2,https://www.rtmpcdn.com/live/fbeaa2d6-2675-443d-ad6e-f6407f43de5a.m3u8
 【足球】足球综合 辛辛那提 vs 纳什维尔|线路A1,https://www.rtmpcdn.com/live/1fbae7c2-1aca-49d9-b4bd-78baf11f4dee.m3u8
-【足球】足球综合 辛辛那提 vs 纳什维尔|线路C4,https://play.aarray.cn/rrty/hd-en-1-4670821_gqzm.m3u8?auth_key=1795912715-0-0-0d54c54cf802525ea2630735afb17175&token=161e5b4a8e7a83fb&device=4&platform=rrty
 【足球】足球综合 辛辛那提 vs 纳什维尔|线路A1,https://www.rtmpcdn.com/live/b57e8758-7025-4fbd-8ed8-6150e0c27527.m3u8
-【足球】足球综合 辛辛那提 vs 纳什维尔|线路C4,https://play.aarray.cn/rrty/hd-en-1-4670821_gqzm.m3u8?auth_key=1795913529-0-0-c5a9a3520c9854b7bbb8c183a3ce4893&token=b27299261d1bdc15&device=4&platform=rrty
+【篮球】NBA 公牛 vs 步行者|腾讯超清3,https://www.rtmpcdn.com/live/qq3.m3u8
+【篮球】NBA 雄鹿 vs 雷霆|腾讯超清4,https://www.rtmpcdn.com/live/qq4.m3u8
