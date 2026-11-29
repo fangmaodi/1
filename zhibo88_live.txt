@@ -1,5 +1,4 @@
-# 88zhibo live, updated 2026-11-29 00:14:41, 7 matches, 9 channels
-【篮球】NBA 奇才 vs 魔术|腾讯超清1,https://www.rtmpcdn.com/live/qq1.m3u8
+# 88zhibo live, updated 2026-11-29 00:34:24, 10 matches, 8 channels
 【篮球】NBA 奇才 vs 魔术|线路A1,https://www.rtmpcdn.com/live/381d9e69-dfab-4c0e-9ef4-ce5ed5735e28.m3u8
 【篮球】NBA 奇才 vs 魔术|原声直播1,https://www.rtmpcdn.com/live/caa79b29-be43-4d52-91e4-abccfe1e1396.m3u8
 【篮球】NBA 黄蜂 vs 篮网|腾讯超清2,https://www.rtmpcdn.com/live/qq2.m3u8
