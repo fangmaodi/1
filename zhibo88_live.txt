@@ -1,9 +1,6 @@
-# 88zhibo live, updated 2026-11-29 23:34:29, 20 matches, 19 channels
-【篮球】NBA 马刺 vs 凯尔特人|线路A1,https://www.rtmpcdn.com/live/479caf4c-8b0b-482e-83cb-c1f4ed9900c9.m3u8
-【篮球】NBA 马刺 vs 凯尔特人|原声直播1,https://www.rtmpcdn.com/live/bbf08d25-34cc-4db5-8833-b65be2b5d50b.m3u8
-【篮球】NBA 灰熊 vs 湖人|线路A1,https://www.rtmpcdn.com/live/89bfc288-c0cc-455a-b431-4d7a456567e6.m3u8
+# 88zhibo live, updated 2026-11-29 23:54:31, 21 matches, 16 channels
 【篮球】NBA 爵士 vs 太阳|腾讯超清4,https://www.rtmpcdn.com/live/qq4.m3u8
-【篮球】NBA 爵士 vs 太阳|线路A1,https://www.rtmpcdn.com/live/e40aaef2-d3e5-4a39-9387-899218e0b0a6.m3u8
+【篮球】NBA 爵士 vs 太阳|线路Q2,https://www.rtmpcdn.com/live/e40aaef2-d3e5-4a39-9387-899218e0b0a6.m3u8
 【篮球】NBA 猛龙 vs 掘金|腾讯超清1,https://www.rtmpcdn.com/live/qq1.m3u8
 【篮球】NBA 猛龙 vs 掘金|线路A1,https://www.rtmpcdn.com/live/6f15a5a6-7d00-4265-aad3-0562d8288ca9.m3u8
 【篮球】NBA 猛龙 vs 掘金|原声直播1,https://www.rtmpcdn.com/live/edeef589-d052-477f-af52-162512b5a642.m3u8
