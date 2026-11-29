@@ -1,27 +1,39 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="足球",【足球】足球综合 波特兰伐木者 vs 达拉斯FC|线路A2
-https://www.rtmpcdn.com/live/c81f6a98-87b1-496f-b201-bd63ac270382.m3u8
-#EXTINF:-1 group-title="足球",【足球】日足联 浦安矛船 vs 天籁枚方|线路A1
-https://www.rtmpcdn.com/live/c4ce4b7c-17c1-4171-832c-79fb2217d083.m3u8
-#EXTINF:-1 group-title="足球",【足球】日足联 本田制锁 vs 沼津青蓝|线路A1
-https://www.rtmpcdn.com/live/2b8d2926-f971-4f64-a6d9-0b05c58f65ba.m3u8
-#EXTINF:-1 group-title="足球",【足球】日足联 J-利斯FC vs 丸安冈崎|线路A1
-https://www.rtmpcdn.com/live/e2629a41-dbbe-40e6-9ddd-59345a5c3ec5.m3u8
-#EXTINF:-1 group-title="足球",【足球】日足联 J-利斯FC vs 丸安冈崎|线路A1
-https://www.rtmpcdn.com/live/f226ac45-0346-4767-926a-1b86f6f98f12.m3u8
-#EXTINF:-1 group-title="足球",【足球】国际友谊 日本 vs 巴西|线路A1
-https://www.rtmpcdn.com/live/a53d8e5d-9c8a-4083-920c-0798afcf04ef.m3u8
-#EXTINF:-1 group-title="足球",【足球】日职联 横滨水手 vs 东京FC|线路A1
-https://www.rtmpcdn.com/live/770dff60-8d12-4948-882b-84dd4f9aa2c0.m3u8
-#EXTINF:-1 group-title="足球",【足球】亚杯预 斐济 vs 印度尼西亚|线路C4
-https://play.aarray.cn/rrty/sd-2-3943520_gqzm.m3u8?auth_key=1795933364-0-0-c7bcf9e15509b8d1191e2b4f2dfb8f1f&token=cbb502238e21be00&device=4&platform=rrty
-#EXTINF:-1 group-title="足球",【足球】日职联 水户蜀葵 vs 长崎航海|线路A1
-https://www.rtmpcdn.com/live/d3a1c9a6-52fd-4ad2-9e8a-fb75359b274e.m3u8
-#EXTINF:-1 group-title="足球",【足球】韩K联 蔚山HD vs 全北现代|线路A1
-https://www.rtmpcdn.com/live/01bc50af-1cee-45e5-8378-ac5661ffd0c8.m3u8
-#EXTINF:-1 group-title="足球",【足球】韩K联 蔚山HD vs 全北现代|线路C4
-https://play.aarray.cn/rrty/sd-1-4662803_gqzm.m3u8?auth_key=1795932501-0-0-e0bb39eb3a0cfeef4b02b80f591e54ab&token=dec1a4a1986c7014&device=4&platform=rrty
-#EXTINF:-1 group-title="足球",【足球】韩K联 蔚山HD vs 全北现代|线路C4
-https://play.aarray.cn/rrty/sd-1-4662803_gqzm.m3u8?auth_key=1795933359-0-0-acbf8e4d6c0dcc6c6b32eaecb79ede02&token=0cbd5aadb6f87181&device=4&platform=rrty
-#EXTINF:-1 group-title="足球",【足球】日足联 横河武藏野FC vs 岩手盛冈仙鹤|线路A1
-https://www.rtmpcdn.com/live/b3db3459-f94a-47e7-9539-6415619c5bdb.m3u8
+#EXTINF:-1 group-title="足球",【足球】足球综合 乌迪内斯 vs 佛罗伦萨|线路A1
+https://www.rtmpcdn.com/live/01f54d16-2dda-4310-9f0b-b43d246b033e.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 广东奥普特 vs 大连文体旅|线路A1
+https://www.rtmpcdn.com/live/062d5e6f-0b7e-4723-b3f7-e62e5d40c64d.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 豫光金铅 vs 山东赤水河酒|线路A1
+https://www.rtmpcdn.com/live/0fff773a-9e48-430f-b2f2-175a93d7ccac.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 合肥文旅 vs 新疆天山|线路A1
+https://www.rtmpcdn.com/live/e6c9970b-cb40-4b6f-8207-3c89330e0a27.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 合肥文旅 vs 新疆天山|线路A1
+https://www.rtmpcdn.com/live/64f329ab-0a5b-4870-bcb6-22f456023686.m3u8
+#EXTINF:-1 group-title="足球",【足球】足球综合 埃弗顿 vs 利物浦|线路migu
+https://www.rtmpcdn.com/live/migu1.m3u8
+#EXTINF:-1 group-title="足球",【足球】足球综合 埃弗顿 vs 利物浦|原声直播1
+https://www.rtmpcdn.com/live/c4373981-03ca-42a7-9be4-2bd92ae6bd0a.m3u8
+#EXTINF:-1 group-title="足球",【足球】足球综合 埃弗顿 vs 利物浦|线路A1
+https://www.rtmpcdn.com/live/4bf6d707-c73b-49dd-8a65-e90954d9d7f3.m3u8
+#EXTINF:-1 group-title="足球",【足球】足球综合 埃弗顿 vs 利物浦|线路C6
+https://play.aarray.cn/rrty/hd-zh-1-4558536_gqzm.m3u8?auth_key=1795957872-0-0-c093b1b0b2e0e6ba300f1a1c1038be07&token=e2b282d9e146b0df&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 埃弗顿 vs 利物浦|线路C6
+https://play.aarray.cn/rrty/hd-zh-1-4558536_gqzm.m3u8?auth_key=1795958671-0-0-893e413314538c6aa677b448d67cf511&token=608cfd83bf9705b8&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】世亚预 约旦 vs 澳大利亚|线路A1
+https://www.rtmpcdn.com/live/b9c4ce8b-4e77-419e-93cc-5648f835a9f8.m3u8
+#EXTINF:-1 group-title="足球",【足球】世亚预 约旦 vs 澳大利亚|线路C4
+https://play.aarray.cn/rrty/sd-2-3923785_gqzm.m3u8?auth_key=1795957712-0-0-37daacaba0ac7172824ef6b002ae4682&token=fa57f7aab182f22e&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】世亚预 约旦 vs 澳大利亚|线路A1
+https://www.rtmpcdn.com/live/9fda8dbe-0e43-4942-b013-ff5fe136934a.m3u8
+#EXTINF:-1 group-title="足球",【足球】世亚预 约旦 vs 澳大利亚|线路C4
+https://play.aarray.cn/rrty/sd-2-3923785_gqzm.m3u8?auth_key=1795958514-0-0-99c8b4eeb55e2f5926f61282e409f861&token=3bff91ed0d05bc2b&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】英冠 斯旺西 vs 卡迪夫城|线路C4
+https://play.aarray.cn/rrty/sd-1-4563718_gqzm.m3u8?auth_key=1795957672-0-0-87e5c2a2205fd5c31251de968827f2d0&token=601259014b272ca2&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】英冠 斯旺西 vs 卡迪夫城|线路A1
+https://www.rtmpcdn.com/live/24c40224-7c2b-4b0b-81f6-23f175df78f3.m3u8
+#EXTINF:-1 group-title="足球",【足球】英冠 斯旺西 vs 卡迪夫城|线路C4
+https://play.aarray.cn/rrty/sd-1-4563718_gqzm.m3u8?auth_key=1795958709-0-0-d0120c2b36d80f6bc4a9cf4b3a730af2&token=0ea8b9a3ad5f74c7&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】西甲 瓦伦西亚 vs 奥萨苏纳|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4565643_gqzm.m3u8?auth_key=1795960504-0-0-5165625bf4af6a6e70cf86f8ce8e1a04&token=8e5af312bff451a8&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】西甲 瓦伦西亚 vs 奥萨苏纳|线路A1
+https://www.rtmpcdn.com/live/7bc4bafc-cd3b-4282-8c2d-766b04de6fd3.m3u8
