@@ -1,12 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="足球",【足球】足球综合 波特兰伐木者 vs 达拉斯FC|线路A2
-https://www.rtmpcdn.com/live/c81f6a98-87b1-496f-b201-bd63ac270382.m3u8
-#EXTINF:-1 group-title="足球",【足球】日足联 浦安矛船 vs 天籁枚方|线路A1
-https://www.rtmpcdn.com/live/c4ce4b7c-17c1-4171-832c-79fb2217d083.m3u8
-#EXTINF:-1 group-title="足球",【足球】日足联 本田制锁 vs 沼津青蓝|线路A1
-https://www.rtmpcdn.com/live/2b8d2926-f971-4f64-a6d9-0b05c58f65ba.m3u8
-#EXTINF:-1 group-title="足球",【足球】日足联 J-利斯FC vs 丸安冈崎|线路A1
-https://www.rtmpcdn.com/live/e2629a41-dbbe-40e6-9ddd-59345a5c3ec5.m3u8
 #EXTINF:-1 group-title="足球",【足球】亚杯预 斐济 vs 印度尼西亚|线路C4
 https://play.aarray.cn/rrty/sd-2-3943520_gqzm.m3u8?auth_key=1795933364-0-0-c7bcf9e15509b8d1191e2b4f2dfb8f1f&token=cbb502238e21be00&device=4&platform=rrty
 #EXTINF:-1 group-title="足球",【足球】韩K联 蔚山HD vs 全北现代|线路C4
