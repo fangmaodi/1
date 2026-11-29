@@ -1,17 +1,18 @@
-# 88zhibo live, updated 2026-11-29 21:56:10, 25 matches, 16 channels
-【足球】法甲 里昂 vs 摩纳哥|线路A1,https://www.rtmpcdn.com/live/a0b66d8c-4477-4237-95e0-4ae7a316804d.m3u8
-【足球】西甲 皇家社会 vs 塞维利亚|线路migu,https://www.rtmpcdn.com/live/migu5.m3u8
-【足球】西甲 皇家社会 vs 塞维利亚|线路A1,https://www.rtmpcdn.com/live/8830adc6-de78-465b-8d6f-f9b675d22f6c.m3u8
+# 88zhibo live, updated 2026-11-29 23:15:00, 21 matches, 17 channels
 【篮球】NBA 骑士 vs 热火|线路A1,https://www.rtmpcdn.com/live/9a89ebd4-bed0-49c3-932c-977b3f24d18b.m3u8
-【篮球】NBA 骑士 vs 热火|腾讯超清1,https://www.rtmpcdn.com/live/qq1.m3u8
 【篮球】NBA 骑士 vs 热火|原声直播1,https://www.rtmpcdn.com/live/207a4705-a09b-4632-8591-fcdd5fdbfa08.m3u8
 【篮球】NBA 马刺 vs 凯尔特人|腾讯超清3,https://www.rtmpcdn.com/live/qq3.m3u8
 【篮球】NBA 马刺 vs 凯尔特人|线路A1,https://www.rtmpcdn.com/live/479caf4c-8b0b-482e-83cb-c1f4ed9900c9.m3u8
 【篮球】NBA 马刺 vs 凯尔特人|原声直播1,https://www.rtmpcdn.com/live/bbf08d25-34cc-4db5-8833-b65be2b5d50b.m3u8
-【篮球】NBA 灰熊 vs 湖人|腾讯超清2,https://www.rtmpcdn.com/live/qq2.m3u8
 【篮球】NBA 灰熊 vs 湖人|线路A1,https://www.rtmpcdn.com/live/89bfc288-c0cc-455a-b431-4d7a456567e6.m3u8
-【篮球】NBA 灰熊 vs 湖人|原声直播1,https://www.rtmpcdn.com/live/80861ddb-7cad-43c0-a6c9-1dd55226eb12.m3u8
-【篮球】男篮世预赛 加拿大 vs 阿根廷|线路C4,https://play.aarray.cn/rrty/hd-en-2-3931135_gqzm.m3u8?auth_key=1795990121-0-0-62924434ec4ed18be41e3dace845a1f3&token=818c8e92d0662ec1&device=4&platform=rrty
-【篮球】男篮世预赛 加拿大 vs 阿根廷|线路C4,https://play.aarray.cn/rrty/hd-en-2-3931135_gqzm.m3u8?auth_key=1795991007-0-0-83a3c50039f38edcee961ee388871801&token=8cef2baad68e068b&device=4&platform=rrty
 【篮球】NBA 爵士 vs 太阳|腾讯超清4,https://www.rtmpcdn.com/live/qq4.m3u8
 【篮球】NBA 爵士 vs 太阳|线路A1,https://www.rtmpcdn.com/live/e40aaef2-d3e5-4a39-9387-899218e0b0a6.m3u8
+【篮球】NBA 猛龙 vs 掘金|腾讯超清1,https://www.rtmpcdn.com/live/qq1.m3u8
+【篮球】NBA 猛龙 vs 掘金|线路A1,https://www.rtmpcdn.com/live/6f15a5a6-7d00-4265-aad3-0562d8288ca9.m3u8
+【篮球】NBA 开拓者 vs 鹈鹕|腾讯超清2,https://www.rtmpcdn.com/live/qq2.m3u8
+【篮球】NBA 开拓者 vs 鹈鹕|线路A1,https://www.rtmpcdn.com/live/addd7cb3-41cb-43c0-9abb-8320839a8784.m3u8
+【篮球】NBA 活塞 vs 魔术|腾讯超清5,https://www.rtmpcdn.com/live/qq5.m3u8
+【篮球】NBA 活塞 vs 魔术|线路A1,https://www.rtmpcdn.com/live/97fd7880-9e79-462c-a085-f59ddb78234c.m3u8
+【篮球】NBA 尼克斯 vs 老鹰|腾讯超清6,https://www.rtmpcdn.com/live/qq6.m3u8
+【篮球】NBA 尼克斯 vs 老鹰|线路A1,https://www.rtmpcdn.com/live/b6f461d3-dc0d-4b2b-9069-a1ab89c32307.m3u8
+【篮球】男篮世预赛 巴哈马 vs 巴拿马|线路C4,https://play.aarray.cn/rrty/hd-en-2-3931136_gqzm.m3u8?auth_key=1795997360-0-0-08b68e3d3e3e44858e0c5798ced7bde3&token=d3073f568e8f9905&device=4&platform=rrty
