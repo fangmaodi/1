@@ -1,4 +1,4 @@
-# 88zhibo live, updated 2026-11-29 02:14:29, 10 matches, 14 channels
+# 88zhibo live, updated 2026-11-29 02:34:14, 10 matches, 13 channels
 【篮球】NBA常规赛 公牛 vs 步行者|腾讯超清3,https://www.rtmpcdn.com/live/qq3.m3u8
 【篮球】NBA常规赛 公牛 vs 步行者|线路A1,https://www.rtmpcdn.com/live/5475ffaa-79b0-4443-9300-2f6d2886fe79.m3u8
 【篮球】NBA常规赛 公牛 vs 步行者|原声直播1,https://www.rtmpcdn.com/live/901272dc-6fb3-4ccb-ada4-c9cde292660f.m3u8
@@ -9,7 +9,6 @@
 【篮球】NBA常规赛 火箭 vs 76人|腾讯超清5,https://www.rtmpcdn.com/live/qq5.m3u8
 【篮球】NBA常规赛 火箭 vs 76人|线路A1,https://www.rtmpcdn.com/live/48d3f37c-f4bc-46f1-8538-c86a2a239d7e.m3u8
 【篮球】NBA常规赛 火箭 vs 76人|原声直播1,https://www.rtmpcdn.com/live/23d723de-2a8d-4cca-9fbf-4bc223550e04.m3u8
-【足球】足球综合 洛杉矶FC vs 圣路易斯城|线路C4,https://play.aarray.cn/rrty/hd-en-1-4666486_gqzm.m3u8?auth_key=1795919086-0-0-d60257d41a3b513015e78e2a358ffe9f&token=954cc5f94b6782ec&device=4&platform=rrty
 【足球】足球综合 洛杉矶FC vs 圣路易斯城|线路A1,https://www.rtmpcdn.com/live/56404320-8fb9-4bf0-ac19-bc8233805c0e.m3u8
 【足球】足球综合 洛杉矶FC vs 圣路易斯城|线路C4,https://play.aarray.cn/rrty/hd-en-1-4666486_gqzm.m3u8?auth_key=1795919921-0-0-cf298b63088970f7cde82fb69b5ab12c&token=ba211c04b6f5c285&device=4&platform=rrty
 【足球】足球综合 洛杉矶FC vs 圣路易斯城|线路C4,https://play.aarray.cn/rrty/hd-en-1-4666486_gqzm.m3u8?auth_key=1795920758-0-0-395dce561ae4a6e04d6049a7da7ee882&token=03e2393b92f6e0d1&device=4&platform=rrty
