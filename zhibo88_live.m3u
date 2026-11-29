@@ -1,39 +1,51 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="足球",【足球】足球综合 乌迪内斯 vs 佛罗伦萨|线路A1
-https://www.rtmpcdn.com/live/01f54d16-2dda-4310-9f0b-b43d246b033e.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】WCBA 广东奥普特 vs 大连文体旅|线路A1
-https://www.rtmpcdn.com/live/062d5e6f-0b7e-4723-b3f7-e62e5d40c64d.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】WCBA 豫光金铅 vs 山东赤水河酒|线路A1
-https://www.rtmpcdn.com/live/0fff773a-9e48-430f-b2f2-175a93d7ccac.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】WCBA 合肥文旅 vs 新疆天山|线路A1
-https://www.rtmpcdn.com/live/e6c9970b-cb40-4b6f-8207-3c89330e0a27.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】WCBA 合肥文旅 vs 新疆天山|线路A1
-https://www.rtmpcdn.com/live/64f329ab-0a5b-4870-bcb6-22f456023686.m3u8
-#EXTINF:-1 group-title="足球",【足球】足球综合 埃弗顿 vs 利物浦|线路migu
-https://www.rtmpcdn.com/live/migu1.m3u8
-#EXTINF:-1 group-title="足球",【足球】足球综合 埃弗顿 vs 利物浦|原声直播1
-https://www.rtmpcdn.com/live/c4373981-03ca-42a7-9be4-2bd92ae6bd0a.m3u8
-#EXTINF:-1 group-title="足球",【足球】足球综合 埃弗顿 vs 利物浦|线路A1
-https://www.rtmpcdn.com/live/4bf6d707-c73b-49dd-8a65-e90954d9d7f3.m3u8
-#EXTINF:-1 group-title="足球",【足球】足球综合 埃弗顿 vs 利物浦|线路C6
-https://play.aarray.cn/rrty/hd-zh-1-4558536_gqzm.m3u8?auth_key=1795957872-0-0-c093b1b0b2e0e6ba300f1a1c1038be07&token=e2b282d9e146b0df&device=4&platform=rrty
-#EXTINF:-1 group-title="足球",【足球】足球综合 埃弗顿 vs 利物浦|线路C6
-https://play.aarray.cn/rrty/hd-zh-1-4558536_gqzm.m3u8?auth_key=1795958671-0-0-893e413314538c6aa677b448d67cf511&token=608cfd83bf9705b8&device=4&platform=rrty
-#EXTINF:-1 group-title="足球",【足球】世亚预 约旦 vs 澳大利亚|线路A1
-https://www.rtmpcdn.com/live/b9c4ce8b-4e77-419e-93cc-5648f835a9f8.m3u8
-#EXTINF:-1 group-title="足球",【足球】世亚预 约旦 vs 澳大利亚|线路C4
-https://play.aarray.cn/rrty/sd-2-3923785_gqzm.m3u8?auth_key=1795957712-0-0-37daacaba0ac7172824ef6b002ae4682&token=fa57f7aab182f22e&device=4&platform=rrty
-#EXTINF:-1 group-title="足球",【足球】世亚预 约旦 vs 澳大利亚|线路A1
-https://www.rtmpcdn.com/live/9fda8dbe-0e43-4942-b013-ff5fe136934a.m3u8
-#EXTINF:-1 group-title="足球",【足球】世亚预 约旦 vs 澳大利亚|线路C4
-https://play.aarray.cn/rrty/sd-2-3923785_gqzm.m3u8?auth_key=1795958514-0-0-99c8b4eeb55e2f5926f61282e409f861&token=3bff91ed0d05bc2b&device=4&platform=rrty
-#EXTINF:-1 group-title="足球",【足球】英冠 斯旺西 vs 卡迪夫城|线路C4
-https://play.aarray.cn/rrty/sd-1-4563718_gqzm.m3u8?auth_key=1795957672-0-0-87e5c2a2205fd5c31251de968827f2d0&token=601259014b272ca2&device=4&platform=rrty
-#EXTINF:-1 group-title="足球",【足球】英冠 斯旺西 vs 卡迪夫城|线路A1
-https://www.rtmpcdn.com/live/24c40224-7c2b-4b0b-81f6-23f175df78f3.m3u8
-#EXTINF:-1 group-title="足球",【足球】英冠 斯旺西 vs 卡迪夫城|线路C4
-https://play.aarray.cn/rrty/sd-1-4563718_gqzm.m3u8?auth_key=1795958709-0-0-d0120c2b36d80f6bc4a9cf4b3a730af2&token=0ea8b9a3ad5f74c7&device=4&platform=rrty
-#EXTINF:-1 group-title="足球",【足球】西甲 瓦伦西亚 vs 奥萨苏纳|线路C5
-https://play.aarray.cn/rrty/hd-zh-1-4565643_gqzm.m3u8?auth_key=1795960504-0-0-5165625bf4af6a6e70cf86f8ce8e1a04&token=8e5af312bff451a8&device=4&platform=rrty
-#EXTINF:-1 group-title="足球",【足球】西甲 瓦伦西亚 vs 奥萨苏纳|线路A1
+#EXTINF:-1 group-title="足球",【足球】足球综合 瓦伦西亚 vs 奥萨苏纳|线路A1
 https://www.rtmpcdn.com/live/7bc4bafc-cd3b-4282-8c2d-766b04de6fd3.m3u8
+#EXTINF:-1 group-title="足球",【足球】世亚预 卡塔尔 vs 日本|线路A1
+https://www.rtmpcdn.com/live/5b074f5c-d1c1-44a1-b16a-9ea40dcfdcda.m3u8
+#EXTINF:-1 group-title="足球",【足球】法甲 欧塞尔 vs 马赛|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4550942_gqzm.m3u8?auth_key=1795964986-0-0-9723ea6ab3ad56e866ed25a064986ba4&token=8a87a4365914556e&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】法甲 欧塞尔 vs 马赛|线路A1
+https://www.rtmpcdn.com/live/91576828-afb6-43f7-9390-1fdddd80b557.m3u8
+#EXTINF:-1 group-title="足球",【足球】法甲 欧塞尔 vs 马赛|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4550942_gqzm.m3u8?auth_key=1795965864-0-0-275a975423fe698d5cbafe4981b5cc2f&token=f24e9c26e85f4825&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 萨索洛 vs 那不勒斯|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4549174_gqzm.m3u8?auth_key=1795964976-0-0-8415a2dfe16204bf9b958ea8cb02af46&token=634b143f8ca3df8b&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 萨索洛 vs 那不勒斯|线路A1
+https://www.rtmpcdn.com/live/2a5bfc64-c305-410c-810b-0e509a13a427.m3u8
+#EXTINF:-1 group-title="足球",【足球】足球综合 萨索洛 vs 那不勒斯|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4549174_gqzm.m3u8?auth_key=1795965825-0-0-e7c0af9900da2533cfe3facdfc8bac18&token=f280f3bf4c66a12f&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 布莱顿 vs 纽卡斯尔|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558530_gqzm.m3u8?auth_key=1795964121-0-0-d5c8634c59b366efddb060872ed9e321&token=0a487d38d7ce0a6b&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 布莱顿 vs 纽卡斯尔|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558530_gqzm.m3u8?auth_key=1795964936-0-0-c3756cb1a1a3950247bbfffa955514c2&token=bb8ed615434afc1c&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 布莱顿 vs 纽卡斯尔|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558530_gqzm.m3u8?auth_key=1795965977-0-0-408cdd9fed419e3a8ee9a98ce8b1f976&token=900a2e4de63e362d&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 布莱顿 vs 纽卡斯尔|线路migu
+https://www.rtmpcdn.com/live/migu2.m3u8
+#EXTINF:-1 group-title="足球",【足球】足球综合 布莱顿 vs 纽卡斯尔|线路A1
+https://www.rtmpcdn.com/live/024820ac-9d60-4968-9df3-aceb8d199011.m3u8
+#EXTINF:-1 group-title="足球",【足球】足球综合 水晶宫 vs 赫尔城|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558532_gqzm.m3u8?auth_key=1795964366-0-0-f44ae30813a6d44c6ddada46fc66adb4&token=b86d6501967191ef&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 水晶宫 vs 赫尔城|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558532_gqzm.m3u8?auth_key=1795965176-0-0-ec153822588368fdf794cf9f20a027d9&token=b1c27f108f1957a9&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 水晶宫 vs 赫尔城|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558532_gqzm.m3u8?auth_key=1795965997-0-0-74f7753a7b40e1f49a4b421ff4d7a794&token=a06d713ec1b9c0e8&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】足球综合 水晶宫 vs 赫尔城|线路migu
+https://www.rtmpcdn.com/live/migu3.m3u8
+#EXTINF:-1 group-title="足球",【足球】足球综合 水晶宫 vs 赫尔城|线路A1
+https://www.rtmpcdn.com/live/772bd7e0-f32f-4b58-a4e2-e6c79920896c.m3u8
+#EXTINF:-1 group-title="足球",【足球】英超 桑德兰 vs 热刺|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558549_gqzm.m3u8?auth_key=1795964196-0-0-94ff3197a236ecf8a39f2f5cca39bdb1&token=745ce1df5014f36b&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】英超 桑德兰 vs 热刺|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558549_gqzm.m3u8?auth_key=1795965026-0-0-bacbd18dfc059ed4c51c3fc9161da89d&token=7350f1b2d3cbb28c&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】英超 桑德兰 vs 热刺|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558549_gqzm.m3u8?auth_key=1795966057-0-0-cbd4a8c3ef30a58c8869d03a7de3685a&token=93d059c41dadee65&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】英超 富勒姆 vs 伯恩茅斯|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558824_gqzm.m3u8?auth_key=1795964154-0-0-250732a14cd51cb1117b91d10b753edd&token=7de97a8be4c26bc5&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】英超 富勒姆 vs 伯恩茅斯|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558824_gqzm.m3u8?auth_key=1795965206-0-0-1ef81a8ccc5e77657a999e8ae508a101&token=8acec2189165350d&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】英超 富勒姆 vs 伯恩茅斯|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4558824_gqzm.m3u8?auth_key=1795966037-0-0-a69e3e9410978a5729f76e21152fc3f8&token=406682f0cc8b7d0c&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】德甲 弗赖堡 vs RB莱比锡|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4566427_gqzm.m3u8?auth_key=1795966130-0-0-527d00fb7fb1b0d652b5861673a8d7bf&token=60da77b831ee5c06&device=4&platform=rrty
