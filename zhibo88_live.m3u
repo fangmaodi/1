@@ -1,13 +1,21 @@
 #EXTM3U x-tvg-url=""
 #EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 篮网|腾讯超清2
 https://www.rtmpcdn.com/live/qq2.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 篮网|线路Q2
+#EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 篮网|线路A1
 https://www.rtmpcdn.com/live/fbeaa2d6-2675-443d-ad6e-f6407f43de5a.m3u8
 #EXTINF:-1 group-title="足球",【足球】足球综合 辛辛那提 vs 纳什维尔|线路A1
 https://www.rtmpcdn.com/live/1fbae7c2-1aca-49d9-b4bd-78baf11f4dee.m3u8
 #EXTINF:-1 group-title="足球",【足球】足球综合 辛辛那提 vs 纳什维尔|线路A1
 https://www.rtmpcdn.com/live/b57e8758-7025-4fbd-8ed8-6150e0c27527.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 公牛 vs 步行者|腾讯超清3
+#EXTINF:-1 group-title="篮球",【篮球】NBA常规赛 公牛 vs 步行者|腾讯超清3
 https://www.rtmpcdn.com/live/qq3.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA常规赛 公牛 vs 步行者|线路A1
+https://www.rtmpcdn.com/live/5475ffaa-79b0-4443-9300-2f6d2886fe79.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA常规赛 公牛 vs 步行者|原声直播1
+https://www.rtmpcdn.com/live/901272dc-6fb3-4ccb-ada4-c9cde292660f.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 雷霆|腾讯超清4
 https://www.rtmpcdn.com/live/qq4.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 雷霆|线路A1
+https://www.rtmpcdn.com/live/d7938fb6-075a-4877-8e69-3a9e6d832ca8.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 雷霆|原声直播1
+https://www.rtmpcdn.com/live/0a1b60dd-99ce-4ae3-a712-f5994ac2b4ef.m3u8
