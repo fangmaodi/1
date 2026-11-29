@@ -1,10 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 骑士 vs 热火|线路A1
-https://www.rtmpcdn.com/live/9a89ebd4-bed0-49c3-932c-977b3f24d18b.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 骑士 vs 热火|原声直播1
-https://www.rtmpcdn.com/live/207a4705-a09b-4632-8591-fcdd5fdbfa08.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 凯尔特人|腾讯超清3
-https://www.rtmpcdn.com/live/qq3.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 凯尔特人|线路A1
 https://www.rtmpcdn.com/live/479caf4c-8b0b-482e-83cb-c1f4ed9900c9.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 凯尔特人|原声直播1
@@ -19,10 +13,14 @@ https://www.rtmpcdn.com/live/e40aaef2-d3e5-4a39-9387-899218e0b0a6.m3u8
 https://www.rtmpcdn.com/live/qq1.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 猛龙 vs 掘金|线路A1
 https://www.rtmpcdn.com/live/6f15a5a6-7d00-4265-aad3-0562d8288ca9.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 猛龙 vs 掘金|原声直播1
+https://www.rtmpcdn.com/live/edeef589-d052-477f-af52-162512b5a642.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 鹈鹕|腾讯超清2
 https://www.rtmpcdn.com/live/qq2.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 鹈鹕|线路A1
 https://www.rtmpcdn.com/live/addd7cb3-41cb-43c0-9abb-8320839a8784.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 鹈鹕|原声直播1
+https://www.rtmpcdn.com/live/c01e96b3-8aa1-48c8-bf1d-910ecb06dcfd.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 活塞 vs 魔术|腾讯超清5
 https://www.rtmpcdn.com/live/qq5.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 活塞 vs 魔术|线路A1
@@ -31,5 +29,11 @@ https://www.rtmpcdn.com/live/97fd7880-9e79-462c-a085-f59ddb78234c.m3u8
 https://www.rtmpcdn.com/live/qq6.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 尼克斯 vs 老鹰|线路A1
 https://www.rtmpcdn.com/live/b6f461d3-dc0d-4b2b-9069-a1ab89c32307.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 尼克斯 vs 老鹰|原声直播1
+https://www.rtmpcdn.com/live/51a04412-b55d-4262-a61d-a119bf493fdc.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】男篮世预赛 巴哈马 vs 巴拿马|线路C4
 https://play.aarray.cn/rrty/hd-en-2-3931136_gqzm.m3u8?auth_key=1795997360-0-0-08b68e3d3e3e44858e0c5798ced7bde3&token=d3073f568e8f9905&device=4&platform=rrty
+#EXTINF:-1 group-title="篮球",【篮球】男篮世预赛 巴哈马 vs 巴拿马|线路C4
+https://play.aarray.cn/rrty/hd-en-2-3931136_gqzm.m3u8?auth_key=1795998190-0-0-19a3812c5fcefb64b59d221fefa8775a&token=f613b0b1821515be&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】国际友谊 阿根廷 vs 德国|线路A1
+https://www.rtmpcdn.com/live/d006613c-fe49-4076-b0d1-1611f914561d.m3u8
