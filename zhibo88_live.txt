@@ -1,4 +1,14 @@
-# 88zhibo live, updated 2026-11-29 05:40:16, 10 matches, 3 channels
+# 88zhibo live, updated 2026-11-29 05:54:46, 13 matches, 13 channels
+【足球】足球综合 波特兰伐木者 vs 达拉斯FC|线路A2,https://www.rtmpcdn.com/live/c81f6a98-87b1-496f-b201-bd63ac270382.m3u8
+【足球】日足联 浦安矛船 vs 天籁枚方|线路A1,https://www.rtmpcdn.com/live/c4ce4b7c-17c1-4171-832c-79fb2217d083.m3u8
+【足球】日足联 本田制锁 vs 沼津青蓝|线路A1,https://www.rtmpcdn.com/live/2b8d2926-f971-4f64-a6d9-0b05c58f65ba.m3u8
+【足球】日足联 J-利斯FC vs 丸安冈崎|线路A1,https://www.rtmpcdn.com/live/e2629a41-dbbe-40e6-9ddd-59345a5c3ec5.m3u8
+【足球】日足联 J-利斯FC vs 丸安冈崎|线路A1,https://www.rtmpcdn.com/live/f226ac45-0346-4767-926a-1b86f6f98f12.m3u8
+【足球】国际友谊 日本 vs 巴西|线路A1,https://www.rtmpcdn.com/live/a53d8e5d-9c8a-4083-920c-0798afcf04ef.m3u8
+【足球】日职联 横滨水手 vs 东京FC|线路A1,https://www.rtmpcdn.com/live/770dff60-8d12-4948-882b-84dd4f9aa2c0.m3u8
 【足球】亚杯预 斐济 vs 印度尼西亚|线路C4,https://play.aarray.cn/rrty/sd-2-3943520_gqzm.m3u8?auth_key=1795933364-0-0-c7bcf9e15509b8d1191e2b4f2dfb8f1f&token=cbb502238e21be00&device=4&platform=rrty
+【足球】日职联 水户蜀葵 vs 长崎航海|线路A1,https://www.rtmpcdn.com/live/d3a1c9a6-52fd-4ad2-9e8a-fb75359b274e.m3u8
+【足球】韩K联 蔚山HD vs 全北现代|线路A1,https://www.rtmpcdn.com/live/01bc50af-1cee-45e5-8378-ac5661ffd0c8.m3u8
 【足球】韩K联 蔚山HD vs 全北现代|线路C4,https://play.aarray.cn/rrty/sd-1-4662803_gqzm.m3u8?auth_key=1795932501-0-0-e0bb39eb3a0cfeef4b02b80f591e54ab&token=dec1a4a1986c7014&device=4&platform=rrty
 【足球】韩K联 蔚山HD vs 全北现代|线路C4,https://play.aarray.cn/rrty/sd-1-4662803_gqzm.m3u8?auth_key=1795933359-0-0-acbf8e4d6c0dcc6c6b32eaecb79ede02&token=0cbd5aadb6f87181&device=4&platform=rrty
+【足球】日足联 横河武藏野FC vs 岩手盛冈仙鹤|线路A1,https://www.rtmpcdn.com/live/b3db3459-f94a-47e7-9539-6415619c5bdb.m3u8
