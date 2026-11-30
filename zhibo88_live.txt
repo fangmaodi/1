@@ -1,8 +1,8 @@
-# 88zhibo live, updated 2026-11-30 01:54:23, 10 matches, 7 channels
-【篮球】NBA 开拓者 vs 鹈鹕|腾讯超清2,https://www.rtmpcdn.com/live/qq2.m3u8
-【篮球】NBA 开拓者 vs 鹈鹕|线路A1,https://www.rtmpcdn.com/live/addd7cb3-41cb-43c0-9abb-8320839a8784.m3u8
-【篮球】NBA 开拓者 vs 鹈鹕|原声直播1,https://www.rtmpcdn.com/live/c01e96b3-8aa1-48c8-bf1d-910ecb06dcfd.m3u8
+# 88zhibo live, updated 2026-11-30 02:14:16, 4 matches, 7 channels
 【篮球】NBA 勇士 vs 快船|腾讯超清3,https://www.rtmpcdn.com/live/qq3.m3u8
 【篮球】NBA 勇士 vs 快船|线路A1,https://www.rtmpcdn.com/live/9a2f3a8f-40c0-4059-8e1d-3b73cb5abdfc.m3u8
 【篮球】NBA 勇士 vs 快船|线路A1,https://www.rtmpcdn.com/live/bc583649-e1bd-43a4-a201-814e1ccfe73b.m3u8
 【篮球】NBA 勇士 vs 快船|原声直播1,https://www.rtmpcdn.com/live/1c09f30a-bfb6-4b0b-a88b-88608afb2628.m3u8
+【篮球】NBA 国王 vs 森林狼|腾讯超清4,https://www.rtmpcdn.com/live/qq4.m3u8
+【篮球】NBA 国王 vs 森林狼|线路A1,https://www.rtmpcdn.com/live/a65d07ca-8fe3-4f21-9b59-52ffbc75259b.m3u8
+【篮球】NBA 国王 vs 森林狼|原声直播1,https://www.rtmpcdn.com/live/b5111493-a08d-4367-afc1-24ab156c1d95.m3u8
