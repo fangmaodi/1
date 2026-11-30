@@ -1,1 +1,6 @@
-# 88zhibo live, updated 2026-11-30 04:54:05, 1 matches, 0 channels
+# 88zhibo live, updated 2026-11-30 13:00:04, 6 matches, 5 channels
+【足球】亚杯预 斯里兰卡 vs 科威特|线路C4,https://play.aarray.cn/rrty/sd-2-3943524_gqzm.m3u8?auth_key=1796044135-0-0-c25f0a5f08c1e8a26ec692a4f7d24a38&token=cbb9e4c986996f87&device=4&platform=rrty
+【足球】亚杯预 斯里兰卡 vs 科威特|线路C4,https://play.aarray.cn/rrty/sd-2-3943524_gqzm.m3u8?auth_key=1796044979-0-0-9280edff3a288ba64c753965edb3492f&token=6022b45430b63ee8&device=4&platform=rrty
+【足球】U17世界杯 意大利U17 vs 塔吉克斯坦U17|线路A1,https://www.rtmpcdn.com/live/f95ae31d-54f3-441a-bbb4-6864fcd011f9.m3u8
+【足球】U17世界杯 克罗地亚U17 vs 乌拉圭U17|线路A1,https://www.rtmpcdn.com/live/6aef6614-78f0-4a6c-9b56-96c74f921628.m3u8
+【足球】U17世界杯 巴西U17 vs 莫桑比克U17|线路A1,https://www.rtmpcdn.com/live/bcfad1a7-a032-4e43-aabd-4a28e6215fb5.m3u8
