@@ -1,11 +1,4 @@
-# 88zhibo live, updated 2026-11-30 19:29:02, 15 matches, 10 channels
-【足球】意甲 莱切 vs 亚特兰大|线路A1,https://www.rtmpcdn.com/live/4bc7b4f4-28ba-4184-9e9f-00e9a6fdfdf1.m3u8
-【足球】意甲 莱切 vs 亚特兰大|原声直播1,https://www.rtmpcdn.com/live/1bb30ac6-448b-46f2-b571-213ae7acc74e.m3u8
-【足球】意甲 莱切 vs 亚特兰大|线路Q1,https://live01-cn-ali.kdptepw.cn/live/79031034_tsc.m3u8
-【足球】意甲 莱切 vs 亚特兰大|线路migu,https://www.rtmpcdn.com/live/migu1.m3u8
-【足球】世欧预 德国 vs 波兰|线路C4,https://play.aarray.cn/rrty/sd-2-3931083_gqzm.m3u8?auth_key=1796067544-0-0-0fdce366efa7e28104961ce9c8a61e90&token=39c8372eda63cc82&device=4&platform=rrty
-【足球】世欧预 德国 vs 波兰|线路C4,https://play.aarray.cn/rrty/sd-2-3931083_gqzm.m3u8?auth_key=1796068395-0-0-a3b27926814af6ce79bf30a117a653b1&token=9074b5f6fe299f54&device=4&platform=rrty
-【篮球】男篮世预赛 克罗地亚 vs 荷兰|线路C4,https://play.aarray.cn/rrty/sd-2-3931079_gqzm.m3u8?auth_key=1796068505-0-0-f9e72c0bc3ad790fcd0ebe2150655291&token=99a63893bc8f41c6&device=4&platform=rrty
-【篮球】男篮世预赛 克罗地亚 vs 荷兰|线路C4,https://play.aarray.cn/rrty/sd-2-3931079_gqzm.m3u8?auth_key=1796069206-0-0-fa8b85f139d5b2d192a08eeecdd2fc28&token=f5377c83b4243acc&device=4&platform=rrty
-【篮球】男篮世预赛 克罗地亚 vs 荷兰|线路C4,https://play.aarray.cn/rrty/sd-2-3931079_gqzm.m3u8?auth_key=1796070290-0-0-4a252bc9cfd37d2232a2ccca59831fd7&token=0f1197d25e22f973&device=4&platform=rrty
-【篮球】男篮世预赛 法国 vs 瑞典|线路C4,https://play.aarray.cn/rrty/sd-2-3931082_gqzm.m3u8?auth_key=1796070330-0-0-3fbd52da53db76277834a8419b99c0d1&token=96a2f7aa9517836b&device=4&platform=rrty
+# 88zhibo live, updated 2026-11-30 23:14:07, 3 matches, 3 channels
+【篮球】男篮世预赛 多米尼加 vs 智利|线路C4,https://play.aarray.cn/rrty/hd-en-2-3931142_gqzm.m3u8?auth_key=1796081887-0-0-c54be474429192839a3330b8ffedb194&token=65f0cf494ac39a0a&device=4&platform=rrty
+【篮球】男篮世预赛 多米尼加 vs 智利|线路C4,https://play.aarray.cn/rrty/hd-en-2-3931142_gqzm.m3u8?auth_key=1796082742-0-0-d947247270125f205f32a5a7464f07b7&token=b10b3b7b4832f440&device=4&platform=rrty
+【篮球】男篮世预赛 墨西哥 vs 巴西|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3931141_gqzm.m3u8?auth_key=1796083694-0-0-4dbb2c6fada90851fe8c54739c136eee&token=5bdec0830df9eb8d&device=4&platform=rrty
