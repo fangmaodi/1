@@ -1,5 +1,8 @@
-# 88zhibo live, updated 2026-11-30 23:34:17, 4 matches, 4 channels
-【篮球】男篮世预赛 多米尼加 vs 智利|线路C4,https://play.aarray.cn/rrty/hd-en-2-3931142_gqzm.m3u8?auth_key=1796081887-0-0-c54be474429192839a3330b8ffedb194&token=65f0cf494ac39a0a&device=4&platform=rrty
-【篮球】男篮世预赛 多米尼加 vs 智利|线路C4,https://play.aarray.cn/rrty/hd-en-2-3931142_gqzm.m3u8?auth_key=1796082742-0-0-d947247270125f205f32a5a7464f07b7&token=b10b3b7b4832f440&device=4&platform=rrty
+# 88zhibo live, updated 2026-11-30 23:54:29, 6 matches, 7 channels
+【足球】国际友谊 玻利维亚 vs 乌拉圭|线路A1,https://www.rtmpcdn.com/live/00f1d6d1-8582-448b-9251-2da3ffb0a5f5.m3u8
 【篮球】男篮世预赛 墨西哥 vs 巴西|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3931141_gqzm.m3u8?auth_key=1796083694-0-0-4dbb2c6fada90851fe8c54739c136eee&token=5bdec0830df9eb8d&device=4&platform=rrty
 【篮球】男篮世预赛 墨西哥 vs 巴西|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3931141_gqzm.m3u8?auth_key=1796084546-0-0-626cbe081aaebb6b2a6f755bbb59c5a9&token=a4f5bed2a4131272&device=4&platform=rrty
+【篮球】NBA 黄蜂 vs 奇才|腾讯超清1,https://www.rtmpcdn.com/live/qq1.m3u8
+【篮球】NBA 黄蜂 vs 奇才|线路A1,https://www.rtmpcdn.com/live/5c379cc6-6165-4373-be82-6a90265bc436.m3u8
+【篮球】NBA 活塞 vs 掘金|腾讯超清2,https://www.rtmpcdn.com/live/qq2.m3u8
+【篮球】NBA 活塞 vs 掘金|线路A1,https://www.rtmpcdn.com/live/fa63a4a8-504d-4f1e-9ef3-9f668bf84d90.m3u8
