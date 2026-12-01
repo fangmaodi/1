@@ -1,12 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 雷霆|腾讯超清3
-https://www.rtmpcdn.com/live/qq3.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 雷霆|线路A1
-https://www.rtmpcdn.com/live/d22d0bf9-50e7-4582-929a-5173a8e29fb8.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 雷霆|原声直播1
-https://www.rtmpcdn.com/live/8fd96340-beda-41f7-acdf-0d5db7fe5a50.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 湖人|腾讯超清4
-https://www.rtmpcdn.com/live/qq4.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 湖人|线路A1
 https://www.rtmpcdn.com/live/51e834f5-31d9-4371-82ed-7f79dfa59699.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 湖人|原声直播1
