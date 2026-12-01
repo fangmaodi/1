@@ -1,1 +1,35 @@
 #EXTM3U x-tvg-url=""
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 山东赤水河酒 vs 上海浦发银行|线路A1
+https://www.rtmpcdn.com/live/cb7574ac-499b-4cd0-99d5-fbc0617477e8.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 江苏南钢 vs 武汉盛帆黄鹤|线路A1
+https://www.rtmpcdn.com/live/36ede3a7-9631-457d-87c9-471c199a1448.m3u8
+#EXTINF:-1 group-title="足球",【足球】永川女足邀请赛 中国 vs 阿尔巴尼亚|CCTV
+https://www.rtmpcdn.com/live/cctv5.m3u8
+#EXTINF:-1 group-title="足球",【足球】永川女足邀请赛 中国 vs 阿尔巴尼亚|线路A1
+https://www.rtmpcdn.com/live/eb832fec-99cb-4279-b908-7444f58102d6.m3u8
+#EXTINF:-1 group-title="足球",【足球】亚冠精英联赛 柔佛DT vs 大田市民|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4621523_gqzm.m3u8?auth_key=1796130672-0-0-c8b23870ccc764964f8dec69caff04b0&token=5427e899b2cb7e74&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】亚冠精英联赛 柔佛DT vs 大田市民|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4621523_gqzm.m3u8?auth_key=1796131515-0-0-715e163cadce813231e5f4b295aee486&token=b50c37e34cd3d5bb&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】亚冠精英联赛 柔佛DT vs 大田市民|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4621523_gqzm.m3u8?auth_key=1796132294-0-0-b3c4e222cf0df6dc5c22d8e8d141665d&token=1f6d0866ce3b385c&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】亚冠精英联赛 武里南联 vs 京都不死鸟|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4621498_gqzm.m3u8?auth_key=1796130502-0-0-c00dd594d5ceffe1bd1d4f975d592027&token=c7ff791908ae93a7&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】亚冠精英联赛 武里南联 vs 京都不死鸟|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4621498_gqzm.m3u8?auth_key=1796131535-0-0-f9ad813181447492a3717b2d56fd8912&token=df52a7a46dc1823e&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】亚冠精英联赛 武里南联 vs 京都不死鸟|线路C5
+https://play.aarray.cn/rrty/hd-zh-1-4621498_gqzm.m3u8?auth_key=1796132424-0-0-c4fb13990c9462093fd02aab472420b1&token=0e4cf4123ad02fe5&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】亚冠精英联赛 北京国安 vs 拉查武里|线路C6
+https://play.aarray.cn/rrty/hd-zh-1-4621492_gqzm.m3u8?auth_key=1796130582-0-0-1008131a89d0cddf74a6b8bc443b88bd&token=4d2732183762fa74&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】亚冠精英联赛 北京国安 vs 拉查武里|线路C6
+https://play.aarray.cn/rrty/hd-zh-1-4621492_gqzm.m3u8?auth_key=1796131638-0-0-768ba1ab46351249736b40cdd00c65fd&token=f03e2d1aae63ec2f&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】亚冠精英联赛 北京国安 vs 拉查武里|线路C6
+https://play.aarray.cn/rrty/hd-zh-1-4621492_gqzm.m3u8?auth_key=1796132454-0-0-444a44d4cf07b2cf1d2f877d9ef1a87f&token=8fa5488eab4816db&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】U17世界杯 澳大利亚U17 vs 塞内加尔U17|线路A1
+https://www.rtmpcdn.com/live/b93f2f2f-fd1f-4880-a52b-e64772d95b61.m3u8
+#EXTINF:-1 group-title="足球",【足球】U17世界杯 马里U17 vs 多米尼加U17|线路A1
+https://www.rtmpcdn.com/live/7fbacd2b-38d5-4cb4-9566-cd0a1f76afc2.m3u8
+#EXTINF:-1 group-title="足球",【足球】U17世界杯 韩国U17 vs 日本U17|线路A1
+https://www.rtmpcdn.com/live/fba9a63e-6fee-4c00-b4d8-1542dbd43e1e.m3u8
+#EXTINF:-1 group-title="足球",【足球】国际友谊 土耳其 vs 喀麦隆|线路A1
+https://www.rtmpcdn.com/live/dcadf257-3c0d-440d-8eee-2ec21fdaa551.m3u8
