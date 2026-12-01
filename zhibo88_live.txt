@@ -1,5 +1,4 @@
-# 88zhibo live, updated 2026-12-01 02:15:17, 14 matches, 20 channels
-【篮球】NBA 黄蜂 vs 奇才|腾讯超清1,https://www.rtmpcdn.com/live/qq1.m3u8
+# 88zhibo live, updated 2026-12-01 02:35:19, 13 matches, 18 channels
 【篮球】NBA 黄蜂 vs 奇才|线路A1,https://www.rtmpcdn.com/live/5c379cc6-6165-4373-be82-6a90265bc436.m3u8
 【篮球】NBA 黄蜂 vs 奇才|原声直播1,https://www.rtmpcdn.com/live/6195d2ce-f970-4f8b-9be7-5775a0d29bbe.m3u8
 【篮球】NBA 活塞 vs 掘金|腾讯超清2,https://www.rtmpcdn.com/live/qq2.m3u8
@@ -18,4 +17,3 @@
 【篮球】NBA 雄鹿 vs 马刺|线路A1,https://www.rtmpcdn.com/live/937a5963-ece5-4bef-8246-cfcdf71a27bb.m3u8
 【篮球】NBA 雄鹿 vs 马刺|原声直播1,https://www.rtmpcdn.com/live/9c79faae-52cf-453c-a8e3-ed41e3def2e4.m3u8
 【篮球】NBA 雄鹿 vs 马刺|线路Q1,https://live01-cn-ali.kdptepw.cn/live/13436343_tsc.m3u8
-【篮球】男篮世美预 哥伦比亚 vs 美国|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3931140_gqzm.m3u8?auth_key=1796091732-0-0-c1f7a3f42b58365be416cd4a4ad0c41b&token=47081e4e67c1add8&device=4&platform=rrty
