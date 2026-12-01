@@ -1,4 +1,4 @@
-# 88zhibo live, updated 2026-12-01 00:35:04, 8 matches, 12 channels
+# 88zhibo live, updated 2026-12-01 00:55:13, 12 matches, 18 channels
 【足球】国际友谊 玻利维亚 vs 乌拉圭|线路A1,https://www.rtmpcdn.com/live/00f1d6d1-8582-448b-9251-2da3ffb0a5f5.m3u8
 【篮球】NBA 黄蜂 vs 奇才|腾讯超清1,https://www.rtmpcdn.com/live/qq1.m3u8
 【篮球】NBA 黄蜂 vs 奇才|线路A1,https://www.rtmpcdn.com/live/5c379cc6-6165-4373-be82-6a90265bc436.m3u8
@@ -8,6 +8,12 @@
 【篮球】NBA 活塞 vs 掘金|原声直播1,https://www.rtmpcdn.com/live/4b5814bf-cfc4-4452-8b3d-37a0c1bb8320.m3u8
 【篮球】NBA 篮网 vs 雷霆|腾讯超清3,https://www.rtmpcdn.com/live/qq3.m3u8
 【篮球】NBA 篮网 vs 雷霆|线路A1,https://www.rtmpcdn.com/live/d22d0bf9-50e7-4582-929a-5173a8e29fb8.m3u8
+【篮球】NBA 篮网 vs 雷霆|原声直播1,https://www.rtmpcdn.com/live/8fd96340-beda-41f7-acdf-0d5db7fe5a50.m3u8
 【篮球】NBA 火箭 vs 湖人|腾讯超清4,https://www.rtmpcdn.com/live/qq4.m3u8
 【篮球】NBA 火箭 vs 湖人|线路A1,https://www.rtmpcdn.com/live/51e834f5-31d9-4371-82ed-7f79dfa59699.m3u8
 【篮球】NBA 火箭 vs 湖人|原声直播1,https://www.rtmpcdn.com/live/70574cb0-ba3b-47ba-8135-8f8f7990f137.m3u8
+【篮球】NBA 独行侠 vs 凯尔特人|腾讯超清5,https://www.rtmpcdn.com/live/qq5.m3u8
+【篮球】NBA 独行侠 vs 凯尔特人|线路A1,https://www.rtmpcdn.com/live/b1f00fb7-80b9-4c03-9a95-9f908f8996a7.m3u8
+【篮球】NBA 雄鹿 vs 马刺|腾讯超清6,https://www.rtmpcdn.com/live/qq6.m3u8
+【篮球】NBA 雄鹿 vs 马刺|线路A1,https://www.rtmpcdn.com/live/937a5963-ece5-4bef-8246-cfcdf71a27bb.m3u8
+【篮球】NBA 雄鹿 vs 马刺|线路Q1,https://live01-cn-ali.kdptepw.cn/live/13436343_tsc.m3u8
