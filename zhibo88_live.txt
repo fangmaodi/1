@@ -1,1 +1,5 @@
-# 88zhibo live, updated 2026-12-02 05:54:27, 5 matches, 0 channels
+# 88zhibo live, updated 2026-12-02 12:33:29, 11 matches, 4 channels
+【篮球】WCBA 合肥 vs 河南队|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958921_gqzm.m3u8?auth_key=1796215194-0-0-1c6f2eccde19005588946adfa6c8edd6&token=490f7da7c4c95e1d&device=4&platform=rrty
+【篮球】WCBA 合肥 vs 河南队|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958921_gqzm.m3u8?auth_key=1796215900-0-0-02c5a358b9dbd31eaef2319399f5f6fc&token=f172c40dad56e844&device=4&platform=rrty
+【篮球】WCBA 山西汾酒 vs 新疆伊力特|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958924_gqzm.m3u8?auth_key=1796216214-0-0-dacb4f4cc9a327355a1a929d82e0bc82&token=d94c22deb831866f&device=4&platform=rrty
+【足球】亚冠精英赛 狮子港 vs 鹿岛鹿角|线路C5,https://play.aarray.cn/rrty/hd-zh-1-4621515_gqzm.m3u8?auth_key=1796217760-0-0-9259b5028b6b406b4031e29538d48686&token=0fd7ce3388cad4dd&device=4&platform=rrty
