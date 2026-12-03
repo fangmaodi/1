@@ -1,8 +1,19 @@
-# 88zhibo live, updated 2026-12-03 12:21:32, 6 matches, 7 channels
-【篮球】WCBA 上海久事 vs 山东高速|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958925_gqzm.m3u8?auth_key=1796300703-0-0-5510beaa8337963a429088dce0f55e8d&token=48950fc41fcdec4c&device=4&platform=rrty
-【篮球】WCBA 上海久事 vs 山东高速|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958925_gqzm.m3u8?auth_key=1796301563-0-0-a93e10986bb378981e60c8913f2f25d1&token=574c69f12a9088a6&device=4&platform=rrty
-【篮球】WCBA 上海久事 vs 山东高速|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958925_gqzm.m3u8?auth_key=1796302469-0-0-3abd546f199e56b9a2881659fef66c3e&token=4dc600bdbc27e454&device=4&platform=rrty
-【篮球】WCBA 武汉 vs 江苏肯帝亚|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958926_gqzm.m3u8?auth_key=1796301603-0-0-1a3e4beed6c47fd95a6f75f7b3b6047f&token=2427c0527ac5c2f7&device=4&platform=rrty
-【篮球】WCBA 武汉 vs 江苏肯帝亚|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958926_gqzm.m3u8?auth_key=1796302469-0-0-cc11624388a85ffbeabe7d631fb91511&token=dd459df310d76483&device=4&platform=rrty
+# 88zhibo+guazi live, updated 2026-12-03 12:58:41, 18 matches, 18 channels
 【足球】亚冠联2 金边皇冠 vs 江原FC|线路C5,https://play.aarray.cn/rrty/hd-zh-1-4621394_gqzm.m3u8?auth_key=1796303365-0-0-185e361d6cee36b691db47b2d2c798ff&token=dd0ad6322d3e09fd&device=4&platform=rrty
+【足球】亚冠联2 金边皇冠 vs 江原FC|线路C5,https://play.aarray.cn/rrty/hd-zh-1-4621394_gqzm.m3u8?auth_key=1796304224-0-0-e313857911fdd5fbe901fb25092de455&token=581057d59e69b052&device=4&platform=rrty
+【足球】亚冠联2 金边皇冠 vs 江原FC|线路C5,https://play.aarray.cn/rrty/hd-zh-1-4621394_gqzm.m3u8?auth_key=1796305079-0-0-4b4b5a86cb1a74eeb1a52ea19143ba42&token=7275b2a662fbdfbf&device=4&platform=rrty
 【足球】亚冠联2 杰志 vs 古晋足协|线路C5,https://play.aarray.cn/rrty/hd-zh-1-4621392_gqzm.m3u8?auth_key=1796303456-0-0-dd9ee5c9c6a901f6778de12991762e5c&token=99e9cd044707074d&device=4&platform=rrty
+【足球】亚冠联2 杰志 vs 古晋足协|线路C5,https://play.aarray.cn/rrty/hd-zh-1-4621392_gqzm.m3u8?auth_key=1796304354-0-0-ef2b2eaaeb15afbea12c726bec3e778b&token=b1eca124f431faf2&device=4&platform=rrty
+【足球】乌兹超 缔造者 vs 克孜勒库姆|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4488212.m3u8?auth_key=1796302686-0-0-42fc9a283cfe39f87fb6c469d314dd0f
+【足球】乌兹超 萨马尔罕迪纳摩 vs 特尔梅兹|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4488213.m3u8?auth_key=1796302686-0-0-e06daea54615c7857ef9e4cade754462
+【足球】乌兹超 塔什干火车头 vs 布哈拉|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4488214.m3u8?auth_key=1796302687-0-0-6b87478db8266ac8c6c09c16883765e0
+【足球】乌兹超 纳曼干新春 vs 库鲁维奇科坎|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4488216.m3u8?auth_key=1796302687-0-0-00d37a74ce8283a424cdb472fdbdce63
+【足球】乌兹超 阿尔马雷克 vs 安集延|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4488217.m3u8?auth_key=1796302688-0-0-9dad178ae4734972d4419f2ae982e685
+【足球】乌兹超 花剌子模乌尔根奇 vs 纳萨夫|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4488219.m3u8?auth_key=1796302688-0-0-184cddb0eaa6254a328f5d4efd2f5dea
+【篮球】AUBL 上海交通大学 vs 清华大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960734.m3u8?auth_key=1796302689-0-0-220c671870591a6c780879ba66a3b466
+【篮球】WCBA 山东赤水河酒女篮 vs 上海浦发银行女篮|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3958925.m3u8?auth_key=1796302689-0-0-68a3da2f708d46dc60a3463e70d18be9
+【篮球】WCBA 山东赤水河酒女篮 vs 上海浦发银行女篮|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3958925.m3u8?auth_key=1796302689-0-0-99364130e4f56fd3fbac626b6dca5f38
+【篮球】WCBA 江苏南钢女篮 vs 武汉盛帆黄鹤女篮|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3958926.m3u8?auth_key=1796302690-0-0-044b5a0e965d032d67fb3ab53ea2b4b8
+【篮球】WCBA 江苏南钢女篮 vs 武汉盛帆黄鹤女篮|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3958926.m3u8?auth_key=1796302690-0-0-5c30c2dbbf36c3a852f34c9084bc81fe
+【篮球】浙BA 临海 vs 永康|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3939020.m3u8?auth_key=1796302691-0-0-8a61d92f412a9ebfea9c5c499e2d9748
+【篮球】俄女杯 新西伯利亚迪纳摩女篮 vs 莫斯科MBA女篮|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960372.m3u8?auth_key=1796302691-0-0-c2f27d196ccdfdb64e4e4a816fe26eef
