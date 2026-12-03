@@ -1,3 +1,7 @@
-# 88zhibo live, updated 2026-12-03 02:36:15, 42 matches, 2 channels
+# 88zhibo live, updated 2026-12-03 02:56:21, 44 matches, 6 channels
 【篮球】NBA 鹈鹕 vs 湖人|线路Q2,https://play.aarray.cn/rrty/hd-zh-2-3931774_gqzm.m3u8?auth_key=1796267945-0-0-65a883968bd3c355d0faeed9c7c9e2a1&token=a3936633fd3f0b22&device=4&platform=rrty
+【篮球】NBA 雄鹿 vs 尼克斯|线路Q2,https://play.aarray.cn/rrty/hd-zh-2-3931773_gqzm.m3u8?auth_key=1796268065-0-0-e5517c442ae29c85608a1db6f46e0bd9&token=607390bb26fde4da&device=4&platform=rrty
+【篮球】NBA 独行侠 vs 魔术|线路Q2,https://play.aarray.cn/rrty/hd-zh-2-3931772_gqzm.m3u8?auth_key=1796268025-0-0-6c9e33f8854350b9dbb8dc4d9f0adb79&token=bed7098ffa4e471d&device=4&platform=rrty
+【篮球】NBA 老鹰 vs 步行者|线路Q2,https://play.aarray.cn/rrty/hd-zh-2-3931778_gqzm.m3u8?auth_key=1796268156-0-0-bcd5e3b514e27c4073d531d6510c2569&token=8b6d22fef19fdc7b&device=4&platform=rrty
+【篮球】NBA 马刺 vs 猛龙|线路Q2,https://play.aarray.cn/rrty/hd-zh-2-3931781_gqzm.m3u8?auth_key=1796268205-0-0-42229a6d1b383563211e4f5c0bb04b43&token=0aa9214d0479267b&device=4&platform=rrty
 【篮球】NBA 太阳 vs 国王|线路Q2,https://play.aarray.cn/rrty/hd-zh-2-3931776_gqzm.m3u8?auth_key=1796267843-0-0-0d5fad5a37222e6373d7ad400500a9b4&token=f8757306c497947d&device=4&platform=rrty
