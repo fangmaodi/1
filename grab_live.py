@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
+
 # -*- coding: utf-8 -*-
-# grab_live.py - fetch live sports streams from 88zhibo and emit IPTV lists.
-# Site: https://www.88zhibo.me/
+
+# grab_live.py - fetch live sports streams from 88zhibo and Guazi Sports,
+# and emit combined IPTV lists.
+
+# Site 1: https://www.88zhibo.me/
 #   list:   homepage HTML, server-rendered <li class="list-group-item group-game-item">
 #           live ones carry a button with text "直播中"; each has data-id + /live/{id}/play
 #   source: GET /live/{id}/source (Referer: play page)
@@ -9,8 +13,22 @@
 #           -> JSON {links: [{url, name, shareLock}]} ; links may be null
 #   lines:  "88player.top/m3u8.html?url=<urlencoded m3u8>" -> unwrap inner m3u8 (usable)
 #           "play.sportsteam368.com/..." player pages -> Cloudflare-blocked here, skipped
-# Play URLs may carry time-limited auth_key, so re-run to refresh.
+#   Play URLs may carry time-limited auth_key, so re-run to refresh.
+
+# Site 2: Guazi Sports API https://api.46d5umpk.com
+#   list:   POST /gz/live/sports?parameter=key, form body parameter=<AES-CBC base64 JSON>
+#           queries: {"frame":"0","hot":"0","tag":"0","type":"1"} football,
+#                    {"frame":"0","hot":"0","tag":"0","type":"2"} basketball
+#           -> {"code":200,"data":"<AES-CBC base64 JSON>"}; m_status "1" means live
+#   detail: POST /gz/live/detail?parameter=key, body {"mid": id}
+#           -> live_line: [{name, m3u8, url}]; m3u8 URLs carry time-limited auth_key
+#   AES-128-CBC with the fixed key/iv below, PKCS#7 padding, stdlib only
+#   (the API key/iv are the app's built-in values, same as the public spider).
+#   A Guazi failure must never break the 88zhibo output: the whole section is
+#   fail-soft and only ever adds channels.
+
 # Output: txt (name,url per line, TVBox live format) and m3u.
+
 # Usage:
 #   python3 grab_live.py [--out-txt PATH] [--out-m3u PATH] [--verify|--no-verify]
 #   [--all-lines|--first-line] [--quality hd|ori|ud|sd|ld]
@@ -26,10 +44,166 @@ import urllib.parse
 import urllib.request
 
 BASE = "https://www.88zhibo.me"
+
 UA = "Mozilla/5.0 (Linux; Android 13; iQOO Z9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
 
 BASKETBALL_LEAGUES = ("NBA", "CBA", "NCAA", "WNBA", "NBL", "韩篮", "澳篮", "欧篮", "篮")
 
+GUAZI_API = "https://api.46d5umpk.com"
+GUAZI_KEY = b"KANGEQIU@8868!~."
+GUAZI_IV = b"0200010900030207"
+GUAZI_HEADERS = {
+    "User-Agent": "okhttp/3.12.0",
+    "Content-Type": "application/x-www-form-urlencoded",
+    "user-platform": "null",
+    "client-version": "3.0.1.1",
+    "client-channel": "",
+    "token": "",
+}
+
+
+# --- AES-128-CBC, stdlib only (encrypt + decrypt, PKCS#7) ---
+
+def _gf_mul(a, b):
+    r = 0
+    while b:
+        if b & 1:
+            r ^= a
+        a = ((a << 1) ^ (0x1B if a & 0x80 else 0)) & 0xFF
+        b >>= 1
+    return r
+
+
+def _gf_pow(a, e):
+    r = 1
+    while e:
+        if e & 1:
+            r = _gf_mul(r, a)
+        a = _gf_mul(a, a)
+        e >>= 1
+    return r
+
+
+def _build_sboxes():
+    sbox = [0] * 256
+    inv = [0] * 256
+    for i in range(256):
+        inv_i = 0 if i == 0 else _gf_pow(i, 254)
+        s = inv_i ^ ((inv_i << 1) | (inv_i >> 7)) ^ ((inv_i << 2) | (inv_i >> 6)) \
+            ^ ((inv_i << 3) | (inv_i >> 5)) ^ ((inv_i << 4) | (inv_i >> 4)) ^ 0x63
+        sbox[i] = s & 0xFF
+        inv[sbox[i]] = i
+    return sbox, inv
+
+
+_SBOX, _INV_SBOX = _build_sboxes()
+_RCON = [0x01, 0x02, 0x04, 0x08, 0x10, 0x20, 0x40, 0x80, 0x1B, 0x36]
+
+
+def _expand_key(key):
+    w = [list(key[i * 4:(i + 1) * 4]) for i in range(4)]
+    for i in range(4, 44):
+        t = list(w[i - 1])
+        if i % 4 == 0:
+            t = [_SBOX[t[1]] ^ _RCON[i // 4 - 1], _SBOX[t[2]], _SBOX[t[3]], _SBOX[t[0]]]
+        w.append([w[i - 4][j] ^ t[j] for j in range(4)])
+    return w
+
+
+def _add_rk(s, w, rnd):
+    for c in range(4):
+        for r in range(4):
+            s[r][c] ^= w[rnd * 4 + c][r]
+
+
+def _sub(s, box):
+    for r in range(4):
+        for c in range(4):
+            s[r][c] = box[s[r][c]]
+
+
+def _shift_rows(s):
+    for r in range(1, 4):
+        s[r] = s[r][r:] + s[r][:r]
+
+
+def _inv_shift_rows(s):
+    for r in range(1, 4):
+        s[r] = s[r][-r:] + s[r][:-r]
+
+
+def _mix(s):
+    for c in range(4):
+        a = [s[r][c] for r in range(4)]
+        s[0][c] = _gf_mul(a[0], 2) ^ _gf_mul(a[1], 3) ^ a[2] ^ a[3]
+        s[1][c] = a[0] ^ _gf_mul(a[1], 2) ^ _gf_mul(a[2], 3) ^ a[3]
+        s[2][c] = a[0] ^ a[1] ^ _gf_mul(a[2], 2) ^ _gf_mul(a[3], 3)
+        s[3][c] = _gf_mul(a[0], 3) ^ a[1] ^ a[2] ^ _gf_mul(a[3], 2)
+
+
+def _inv_mix(s):
+    for c in range(4):
+        a = [s[r][c] for r in range(4)]
+        s[0][c] = _gf_mul(a[0], 14) ^ _gf_mul(a[1], 11) ^ _gf_mul(a[2], 13) ^ _gf_mul(a[3], 9)
+        s[1][c] = _gf_mul(a[0], 9) ^ _gf_mul(a[1], 14) ^ _gf_mul(a[2], 11) ^ _gf_mul(a[3], 13)
+        s[2][c] = _gf_mul(a[0], 13) ^ _gf_mul(a[1], 9) ^ _gf_mul(a[2], 14) ^ _gf_mul(a[3], 11)
+        s[3][c] = _gf_mul(a[0], 11) ^ _gf_mul(a[1], 13) ^ _gf_mul(a[2], 9) ^ _gf_mul(a[3], 14)
+
+
+def _enc_block(block, w):
+    s = [[block[4 * c + r] for c in range(4)] for r in range(4)]
+    _add_rk(s, w, 0)
+    for rnd in range(1, 10):
+        _sub(s, _SBOX)
+        _shift_rows(s)
+        _mix(s)
+        _add_rk(s, w, rnd)
+    _sub(s, _SBOX)
+    _shift_rows(s)
+    _add_rk(s, w, 10)
+    return bytes(s[r][c] for c in range(4) for r in range(4))
+
+
+def _dec_block(block, w):
+    s = [[block[4 * c + r] for c in range(4)] for r in range(4)]
+    _add_rk(s, w, 10)
+    for rnd in range(9, 0, -1):
+        _inv_shift_rows(s)
+        _sub(s, _INV_SBOX)
+        _add_rk(s, w, rnd)
+        _inv_mix(s)
+    _inv_shift_rows(s)
+    _sub(s, _INV_SBOX)
+    _add_rk(s, w, 0)
+    return bytes(s[r][c] for c in range(4) for r in range(4))
+
+
+def aes_cbc_encrypt(key, iv, data):
+    w = _expand_key(key)
+    pad = 16 - len(data) % 16
+    data = data + bytes([pad]) * pad
+    out = b""
+    prev = iv
+    for i in range(0, len(data), 16):
+        blk = bytes(a ^ b for a, b in zip(data[i:i + 16], prev))
+        prev = _enc_block(blk, w)
+        out += prev
+    return out
+
+
+def aes_cbc_decrypt(key, iv, data):
+    w = _expand_key(key)
+    out = b""
+    prev = iv
+    for i in range(0, len(data), 16):
+        blk = data[i:i + 16]
+        out += bytes(a ^ b for a, b in zip(_dec_block(blk, w), prev))
+        prev = blk
+    pad = out[-1] if out else 0
+    return out[:-pad] if 0 < pad <= 16 else out
+
+
+# --- shared HTTP helpers ---
 
 def http_get(url, timeout=20, referer=None, retries=5):
     # gzip: the site truncates uncompressed chunked responses around 65-81KB;
@@ -127,6 +301,84 @@ def parse_homepage(html):
     return matches
 
 
+# --- Guazi Sports ---
+
+def gz_call(path, payload, timeout=20, retries=5):
+    body = "parameter=" + urllib.parse.quote(
+        base64.b64encode(aes_cbc_encrypt(GUAZI_KEY, GUAZI_IV, json.dumps(payload).encode("utf-8"))).decode("ascii"))
+    last_exc = None
+    for attempt in range(1, retries + 1):
+        try:
+            req = urllib.request.Request(
+                GUAZI_API + "/gz/live/" + path + "?parameter=key",
+                data=body.encode("ascii"), headers=dict(GUAZI_HEADERS))
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw = json.loads(r.read().decode("utf-8", "replace"))
+            if raw.get("code") != 200:
+                raise ValueError("api code %s" % raw.get("code"))
+            data = (raw.get("data") or "").replace("\\", "")
+            plain = aes_cbc_decrypt(GUAZI_KEY, GUAZI_IV, base64.b64decode(data))
+            return json.loads(plain.decode("utf-8"))
+        except Exception as e:
+            last_exc = e
+            print("gz_call attempt %d/%d failed: %s: %s" % (attempt, retries, path, e), file=sys.stderr)
+            if attempt < retries:
+                time.sleep(3 * attempt)
+    raise last_exc
+
+
+def gz_fetch_live(all_lines):
+    """Return (live_match_count, [(sport, name, url), ...]) for live matches."""
+    seen = {}
+    for qtype in ("1", "2"):
+        try:
+            arr = gz_call("sports", {"frame": "0", "hot": "0", "tag": "0", "type": qtype})
+        except Exception as e:
+            print("guazi sports type=%s failed: %s" % (qtype, e), file=sys.stderr)
+            continue
+        if not isinstance(arr, list):
+            continue
+        for m in arr:
+            mid = str(m.get("mid") or "")
+            if mid and mid not in seen:
+                seen[mid] = m
+    live = []
+    for mid, m in seen.items():
+        if str(m.get("m_status")) != "1":
+            continue
+        home = (m.get("home") or {}).get("name") or ""
+        away = (m.get("visiting") or {}).get("name") or ""
+        if not home or not away:
+            continue
+        sport = "足球" if str(m.get("ball_type")) == "1" else "篮球"
+        title = clean_name("%s %s vs %s" % (m.get("event_name") or "", home, away))
+        live.append((mid, sport, title))
+    print("guazi live matches: %d" % len(live))
+    channels = []
+    for mid, sport, title in live:
+        try:
+            obj = gz_call("detail", {"mid": int(mid)})
+        except Exception as e:
+            print("guazi detail mid=%s failed: %s" % (mid, e), file=sys.stderr)
+            continue
+        lines = obj.get("live_line") or []
+        cands = []
+        for ln in lines:
+            url = ln.get("m3u8") or ""
+            if url.startswith("http") and ".m3u8" in url:
+                cands.append((clean_name(ln.get("name") or "线路"), url))
+        if not cands:
+            print("guazi no lines mid=%s (%s)" % (mid, title), file=sys.stderr)
+            continue
+        use = cands if all_lines else cands[:1]
+        for lname, url in use:
+            channels.append((sport, "【%s】%s|瓜子·%s" % (sport, title, lname), url))
+        time.sleep(0.2)
+    return len(live), channels
+
+
+# --- main ---
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out-txt", default="")
@@ -137,19 +389,19 @@ def main():
     ap.add_argument("--no-verify", dest="verify", action="store_false")
     args = ap.parse_args()
 
-    try:
-        html = http_get(BASE + "/").decode("utf-8", "replace")
-    except Exception as e:
-        print("homepage failed: %s" % e, file=sys.stderr)
-        return 1
-    if "</html>" not in html:
-        print("homepage failed: incomplete page (no </html>)", file=sys.stderr)
-        return 1
-    matches = parse_homepage(html)
-    print("live matches on homepage: %d" % len(matches))
-
+    matches = []
     channels = []
     skipped_steam = 0
+    try:
+        html = http_get(BASE + "/").decode("utf-8", "replace")
+        if "</html>" not in html:
+            raise ValueError("incomplete page (no </html>)")
+        matches = parse_homepage(html)
+    except Exception as e:
+        print("homepage failed: %s" % e, file=sys.stderr)
+        matches = []
+    print("live matches on homepage: %d" % len(matches))
+
     for m in matches:
         mid = m["id"]
         sport = sport_of(m["league"])
@@ -185,6 +437,13 @@ def main():
             channels.append((sport, name, url))
         time.sleep(0.2)
 
+    gz_count = 0
+    try:
+        gz_count, gz_channels = gz_fetch_live(args.all_lines)
+        channels.extend(gz_channels)
+    except Exception as e:
+        print("guazi section failed, keeping 88zhibo only: %s" % e, file=sys.stderr)
+
     ok = 0
     verified = {}
     if args.verify:
@@ -201,9 +460,10 @@ def main():
         keep = [(g, n, u) for g, n, u in channels if verified.get(u)]
     else:
         keep = list(channels)
+    total_matches = len(matches) + gz_count
     if args.out_txt:
         with open(args.out_txt, "w", encoding="utf-8") as f:
-            f.write("# 88zhibo live, updated %s, %d matches, %d channels\n" % (stamp, len(matches), len(keep)))
+            f.write("# 88zhibo+guazi live, updated %s, %d matches, %d channels\n" % (stamp, total_matches, len(keep)))
             for _g, name, url in keep:
                 f.write("%s,%s\n" % (name, url))
     if args.out_m3u:
@@ -212,8 +472,8 @@ def main():
             for g, name, url in keep:
                 f.write('#EXTINF:-1 group-title="%s",%s\n%s\n' % (g, name, url))
 
-    print("matches: %d, channels: %d, verified OK: %d/%d, steam368 skipped: %d"
-          % (len(matches), len(channels), ok, len(channels), skipped_steam))
+    print("matches: %d (88zhibo %d + guazi %d), channels: %d, verified OK: %d/%d, steam368 skipped: %d"
+          % (total_matches, len(matches), gz_count, len(channels), ok, len(channels), skipped_steam))
     return 0 if channels else 1
 
 
