@@ -1,1 +1,8 @@
-# 88zhibo live, updated 2026-12-03 05:54:06, 3 matches, 0 channels
+# 88zhibo live, updated 2026-12-03 12:21:32, 6 matches, 7 channels
+【篮球】WCBA 上海久事 vs 山东高速|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958925_gqzm.m3u8?auth_key=1796300703-0-0-5510beaa8337963a429088dce0f55e8d&token=48950fc41fcdec4c&device=4&platform=rrty
+【篮球】WCBA 上海久事 vs 山东高速|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958925_gqzm.m3u8?auth_key=1796301563-0-0-a93e10986bb378981e60c8913f2f25d1&token=574c69f12a9088a6&device=4&platform=rrty
+【篮球】WCBA 上海久事 vs 山东高速|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958925_gqzm.m3u8?auth_key=1796302469-0-0-3abd546f199e56b9a2881659fef66c3e&token=4dc600bdbc27e454&device=4&platform=rrty
+【篮球】WCBA 武汉 vs 江苏肯帝亚|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958926_gqzm.m3u8?auth_key=1796301603-0-0-1a3e4beed6c47fd95a6f75f7b3b6047f&token=2427c0527ac5c2f7&device=4&platform=rrty
+【篮球】WCBA 武汉 vs 江苏肯帝亚|线路C4,https://play.aarray.cn/rrty/hd-zh-2-3958926_gqzm.m3u8?auth_key=1796302469-0-0-cc11624388a85ffbeabe7d631fb91511&token=dd459df310d76483&device=4&platform=rrty
+【足球】亚冠联2 金边皇冠 vs 江原FC|线路C5,https://play.aarray.cn/rrty/hd-zh-1-4621394_gqzm.m3u8?auth_key=1796303365-0-0-185e361d6cee36b691db47b2d2c798ff&token=dd0ad6322d3e09fd&device=4&platform=rrty
+【足球】亚冠联2 杰志 vs 古晋足协|线路C5,https://play.aarray.cn/rrty/hd-zh-1-4621392_gqzm.m3u8?auth_key=1796303456-0-0-dd9ee5c9c6a901f6778de12991762e5c&token=99e9cd044707074d&device=4&platform=rrty
