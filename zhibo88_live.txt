@@ -1,1 +1,3 @@
-# 88zhibo live, updated 2026-12-03 00:14:45, 7 matches, 0 channels
+# 88zhibo live, updated 2026-12-03 00:34:29, 10 matches, 2 channels
+【篮球】NBA 76人 vs 掘金|线路Q2,https://play.aarray.cn/rrty/hd-zh-2-3931770_gqzm.m3u8?auth_key=1796259322-0-0-3b05a8a389ab2b252cb3ff4470d382ff&token=d2858cb107e53485&device=4&platform=rrty
+【篮球】NBA 活塞 vs 灰熊|线路Q2,https://play.aarray.cn/rrty/hd-zh-2-3931769_gqzm.m3u8?auth_key=1796259642-0-0-64c04c6689e18f01ccc20a6e0299f46c&token=c0c9217f0e9872b7&device=4&platform=rrty
