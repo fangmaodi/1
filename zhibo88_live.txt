@@ -1,7 +1,6 @@
-# 88zhibo+guazi live, updated 2026-12-04 00:14:41, 8 matches, 6 channels
-【足球】乌拉甲 蒙得维的亚 vs 佩纳罗尔|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4674050.m3u8?auth_key=1796343263-0-0-96d6b6f053219d738a08d37020552c2b
-【足球】阿后备 CA塔勒瑞斯后备队 vs 河床后备队|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4674002.m3u8?auth_key=1796343264-0-0-93ecccf09744f1150718159af99f525c
-【篮球】巴西甲 保利斯塔诺 vs 奥萨斯科|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3939745.m3u8?auth_key=1796343265-0-0-a4fb2ba0a3a286bc185c1454f8a58abd
-【篮球】巴西甲 米纳斯 vs 克鲁塞罗|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3962431.m3u8?auth_key=1796343266-0-0-f8e47b0661eb1cd880c3c6a719a648db
-【篮球】NCAA 印第安纳大学 vs 西伊利诺大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3952382.m3u8?auth_key=1796343267-0-0-52b58ba2ee8ca08148672c9181b2878d
-【篮球】智利联 华尔迪维亚 vs 蒙特港|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960725.m3u8?auth_key=1796343268-0-0-c6582804273b3de922158a09a14e3836
+# 88zhibo+guazi live, updated 2026-12-04 00:34:44, 8 matches, 5 channels
+【足球】阿后备 CA塔勒瑞斯后备队 vs 河床后备队|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4674002.m3u8?auth_key=1796344468-0-0-05d5d478964c80afe5162815c2c3244a
+【篮球】巴西甲 米纳斯 vs 克鲁塞罗|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3962431.m3u8?auth_key=1796344469-0-0-75e57697cd0e7e15f90e60fbcee32b40
+【篮球】NCAA 印第安纳大学 vs 西伊利诺大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3952382.m3u8?auth_key=1796344469-0-0-96bc3c6d0f6d745c2020a47e1c95c7c8
+【篮球】智利联 华尔迪维亚 vs 蒙特港|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960725.m3u8?auth_key=1796344470-0-0-7ca6c0e763ee697cc321bec6fc42bcdd
+【篮球】波多女超 卡瓜斯女篮 vs 伊萨贝拉女篮|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3962409.m3u8?auth_key=1796344470-0-0-00203e4911cc546e9ce864f5b6a5341d
