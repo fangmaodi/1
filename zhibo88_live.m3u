@@ -1,11 +1,17 @@
 #EXTM3U x-tvg-url=""
+#EXTINF:-1 group-title="篮球",【篮球】NBA 热火 vs 奇才|线路Q2
+https://play.aarray.cn/rrty/hd-zh-2-3931779_gqzm.m3u8?auth_key=1796347529-0-0-ced99191f004d88119b1c2fc050481cd&token=f166a66277989cb9&device=4&platform=rrty
 #EXTINF:-1 group-title="足球",【足球】阿后备 CA塔勒瑞斯后备队 vs 河床后备队|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4674002.m3u8?auth_key=1796344468-0-0-05d5d478964c80afe5162815c2c3244a
-#EXTINF:-1 group-title="篮球",【篮球】巴西甲 米纳斯 vs 克鲁塞罗|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962431.m3u8?auth_key=1796344469-0-0-75e57697cd0e7e15f90e60fbcee32b40
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 印第安纳大学 vs 西伊利诺大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952382.m3u8?auth_key=1796344469-0-0-96bc3c6d0f6d745c2020a47e1c95c7c8
+https://pullgz721.qmuiw.com/live/sd-1-4674002.m3u8?auth_key=1796345704-0-0-fabd3035020526712d01c3a6059f057d
 #EXTINF:-1 group-title="篮球",【篮球】智利联 华尔迪维亚 vs 蒙特港|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3960725.m3u8?auth_key=1796344470-0-0-7ca6c0e763ee697cc321bec6fc42bcdd
+https://pullgz721.qmuiw.com/live/sd-2-3960725.m3u8?auth_key=1796345704-0-0-1275631433c6a07ca035f6fcdf2bf832
 #EXTINF:-1 group-title="篮球",【篮球】波多女超 卡瓜斯女篮 vs 伊萨贝拉女篮|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962409.m3u8?auth_key=1796344470-0-0-00203e4911cc546e9ce864f5b6a5341d
+https://pullgz721.qmuiw.com/live/sd-2-3962409.m3u8?auth_key=1796345705-0-0-aac62dc24fdf030eee06dc558d4ceb0a
+#EXTINF:-1 group-title="篮球",【篮球】乌拉联 阿雷迪卡 vs 德丰索体育|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3961966.m3u8?auth_key=1796345705-0-0-b57d61e2e8bd78d2ab43d5189862535e
+#EXTINF:-1 group-title="篮球",【篮球】NBA 热火 vs 奇才|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931779.m3u8?auth_key=1796345706-0-0-6c222182308cd048587a2797296b5990
+#EXTINF:-1 group-title="篮球",【篮球】NBA 热火 vs 奇才|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3931779.m3u8?auth_key=1796345706-0-0-fe9c608e32a4618f907862ab0c0e2935
+#EXTINF:-1 group-title="篮球",【篮球】NBA 热火 vs 奇才|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3931779.m3u8?auth_key=1796345706-0-0-04dbebc06bf7e9ea7403a954cad6cc37
