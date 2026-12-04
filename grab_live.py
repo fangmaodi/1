@@ -243,9 +243,13 @@ def decode_source(raw):
 
 
 def unwrap_link(url):
-    if "88player.top/m3u8.html" in url and "url=" in url:
-        inner = urllib.parse.unquote(url.split("url=", 1)[1])
-        return inner if inner.startswith("http") and ".m3u8" in inner else None
+    try:
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+        for v in q.get("url", []):
+            if v.startswith("http") and ".m3u8" in v:
+                return v
+    except Exception:
+        pass
     if ".m3u8" in url and url.startswith("http"):
         return url
     return None
@@ -391,6 +395,7 @@ def main():
 
     matches = []
     channels = []
+    keep88 = set()
     skipped_steam = 0
     try:
         html = http_get(BASE + "/").decode("utf-8", "replace")
@@ -419,6 +424,7 @@ def main():
             print("no lines id=%s (%s)" % (mid, title), file=sys.stderr)
             continue
         cands = []
+        seen_urls = set()
         for ln in links:
             url = ln.get("url") or ""
             name = clean_name(ln.get("name") or "线路")
@@ -427,7 +433,10 @@ def main():
                 continue
             inner = unwrap_link(url)
             if inner:
-                cands.append((name, inner))
+                key = (name, inner.split("?", 1)[0])
+                if key not in seen_urls:
+                    seen_urls.add(key)
+                    cands.append((name, inner))
         if not cands:
             print("no usable m3u8 id=%s (%s)" % (mid, title), file=sys.stderr)
             continue
@@ -435,6 +444,7 @@ def main():
         for lname, url in use:
             name = "【%s】%s|%s" % (sport, title, lname)
             channels.append((sport, name, url))
+            keep88.add(url)
         time.sleep(0.2)
 
     gz_count = 0
@@ -457,7 +467,7 @@ def main():
 
     stamp = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
     if args.verify:
-        keep = [(g, n, u) for g, n, u in channels if verified.get(u)]
+        keep = [(g, n, u) for g, n, u in channels if verified.get(u) or u in keep88]
     else:
         keep = list(channels)
     total_matches = len(matches) + gz_count
