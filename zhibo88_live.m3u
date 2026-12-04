@@ -1,87 +1,51 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="足球",【足球】U17世界杯 日本U17 vs 哥伦比亚U17|线路Q1
-https://hello.ooo0ooo.top/live/4674846.m3u8
-#EXTINF:-1 group-title="足球",【足球】U17世界杯 日本U17 vs 哥伦比亚U17|线路A1
-https://www.rtmpcdn.com/live/b559e657-0840-460b-a32d-c3bbdd3aa240.m3u8
-#EXTINF:-1 group-title="足球",【足球】U17世界杯 日本U17 vs 哥伦比亚U17|线路T1
-https://pul-tenm.gkykp.com/live/sd-1-4674846.m3u8?txSecret=85226b95deee06b6819a3184f916e8cc&txTime=6B143489
-#EXTINF:-1 group-title="足球",【足球】U17世界杯 日本U17 vs 哥伦比亚U17|原声直播1
-https://www.rtmpcdn.com/live/ddc2aa8a-524d-4e14-b9ab-045923666f91.m3u8
-#EXTINF:-1 group-title="足球",【足球】国际友谊 巴勒斯坦U20 vs 黎巴嫩U20|线路Q1
-https://hello.ooo0ooo.top/live/4675585.m3u8
-#EXTINF:-1 group-title="足球",【足球】捷甲 帕尔杜比斯 vs 布拉格斯拉维亚|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4568974.m3u8?auth_key=1796406168-0-0-fcac6382492ad00e26a919236a060c33
-#EXTINF:-1 group-title="足球",【足球】乌克超 顿涅茨克矿工 vs 克里夫巴斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4569743.m3u8?auth_key=1796406170-0-0-4c1cf5694d7ef8dcda83e52898d26a45
-#EXTINF:-1 group-title="足球",【足球】约旦超 阿尔费萨里安曼 vs 安曼团结|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4674044.m3u8?auth_key=1796406170-0-0-57e5aa1ad740038f9f7ddd8b19f66599
-#EXTINF:-1 group-title="足球",【足球】U17世界杯 日本U17 vs 哥伦比亚U17|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4674846.m3u8?auth_key=1796406171-0-0-bbb6be8a7b7b8a8f9579f400bb66c9d1
-#EXTINF:-1 group-title="篮球",【篮球】俄篮超 莫斯科中央陆军B队 vs 格罗兹尼迪纳摩|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939782.m3u8?auth_key=1796406172-0-0-4c6b7a7b5a3c18c94f2ffc862097128f
-#EXTINF:-1 group-title="篮球",【篮球】俄篮超 希姆基 vs 新西伯利亚|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939559.m3u8?auth_key=1796406172-0-0-646aa13de176aad52dbd2db979f963bd
-#EXTINF:-1 group-title="篮球",【篮球】欧篮联 贝西克塔斯 vs 帕纳辛纳科斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3926615.m3u8?auth_key=1796406173-0-0-aa431a28ff249552c4e5db92cef8791b
-#EXTINF:-1 group-title="足球",【足球】沙特超 利雅得胜利 vs 胡拜尔库迪西亚|咖啡·直播12
-https://hello.ooo0ooo.top/live/4599661.m3u8
-#EXTINF:-1 group-title="足球",【足球】U17世界杯 日本U17 vs 哥伦比亚U17|咖啡·直播20
-https://hello.ooo0ooo.top/live/4674846.m3u8
-#EXTINF:-1 group-title="足球",【足球】捷甲 帕尔杜比斯 vs 布拉格斯拉维亚|咖啡·直播8
-https://hello.ooo0ooo.top/live/4568974.m3u8
-#EXTINF:-1 group-title="足球",【足球】德乙 科特布斯 vs 奥斯纳布吕克|咖啡·直播11
-https://hello.ooo0ooo.top/live/4566728.m3u8
-#EXTINF:-1 group-title="足球",【足球】德乙 比勒菲尔德 vs 德累斯顿|咖啡·直播10
-https://hello.ooo0ooo.top/live/4566694.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】俄篮超 莫斯科中央陆军B队 vs 格罗兹尼迪纳摩|咖啡·直播39
-https://hello.ooo0ooo.top/live/3939782.m3u8
-#EXTINF:-1 group-title="足球",【足球】国际友谊 巴勒斯坦女足U20 vs 黎巴嫩女足U20|咖啡·直播49
-https://hello.ooo0ooo.top/live/4675585.m3u8
-#EXTINF:-1 group-title="足球",【足球】俄超 马哈奇卡拉 vs 苏维埃之翼|咖啡·直播18
-https://hello.ooo0ooo.top/live/4564220.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】欧篮联 贝西克塔斯 vs 帕纳辛纳科斯|咖啡·直播40
-https://hello.ooo0ooo.top/live/3926615.m3u8
-#EXTINF:-1 group-title="足球",【足球】约超联 阿尔费萨里安曼 vs 安曼团结|咖啡·直播48
-https://hello.ooo0ooo.top/live/4674044.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】俄篮超 希姆基 vs 新西伯利亚|咖啡·直播1
-https://hello.ooo0ooo.top/live/3939559.m3u8
-#EXTINF:-1 group-title="足球",【足球】土超 加拉塔萨雷 vs 里泽体育|咖啡·直播4
-https://hello.ooo0ooo.top/live/4581390.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】波篮甲 瓦布希克 vs 托伦|咖啡·直播41
-https://hello.ooo0ooo.top/live/3927944.m3u8
-#EXTINF:-1 group-title="足球",【足球】乌克超 顿涅茨克矿工 vs 克里夫巴斯|咖啡·直播9
-https://hello.ooo0ooo.top/live/4569743.m3u8
-#EXTINF:-1 group-title="足球",【足球】奥乙 列弗宁 vs 阿姆斯特顿|咖啡·直播19
-https://hello.ooo0ooo.top/live/4568114.m3u8
-#EXTINF:-1 group-title="足球",【足球】波兰甲 KS莫摩斯 vs 凯尔采科罗纳|咖啡·直播3
-https://hello.ooo0ooo.top/live/4559396.m3u8
-#EXTINF:-1 group-title="足球",【足球】奥乙 圣珀尔滕 vs 格拉茨风暴青年队|咖啡·直播22
-https://hello.ooo0ooo.top/live/4568118.m3u8
-#EXTINF:-1 group-title="足球",【足球】沙特超 利雅得胜利 vs 胡拜尔库迪西亚|咖啡·原声28
-https://pul-tenm.gkykp.com/live/sd-1-4599661.m3u8?txSecret=5b5c368362e12c2e5f6657517b85718d&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】U17世界杯 日本U17 vs 哥伦比亚U17|咖啡·原声2
-https://pul-tenm.gkykp.com/live/sd-1-4674846.m3u8?txSecret=3be1a6e6dac8f1408aeef2eda93d90d2&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】土超 加拉塔萨雷 vs 里泽体育|咖啡·原声10
-https://pul-tenm.gkykp.com/live/sd-1-4581390.m3u8?txSecret=3f56d3a964a03d8cbe3d4e6e3c634aee&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】奥乙 圣珀尔滕 vs 格拉茨风暴青年队|咖啡·原声30
-https://pul-tenm.gkykp.com/live/sd-1-4568118.m3u8?txSecret=ca57198b3a2cc2d3dbb63273d849de4d&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】约超联 阿尔费萨里安曼 vs 安曼团结|咖啡·原声12
-https://pul-tenm.gkykp.com/live/sd-1-4674044.m3u8?txSecret=a90e926c93d3f135db0944d4ab593a20&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】波兰甲 KS莫摩斯 vs 凯尔采科罗纳|咖啡·原声1
-https://pul-tenm.gkykp.com/live/sd-1-4559396.m3u8?txSecret=f117f7c1d0b024df43531090a4f2d240&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】乌克超 顿涅茨克矿工 vs 克里夫巴斯|咖啡·原声4
-https://pul-tenm.gkykp.com/live/sd-1-4569743.m3u8?txSecret=71cc439d2d6443da50b08fdf1ff13ca1&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】奥乙 列弗宁 vs 阿姆斯特顿|咖啡·原声29
-https://pul-tenm.gkykp.com/live/sd-1-4568114.m3u8?txSecret=c0d47f81f4e941fe870bded8330defa5&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】俄超 马哈奇卡拉 vs 苏维埃之翼|咖啡·原声24
-https://pul-tenm.gkykp.com/live/sd-1-4564220.m3u8?txSecret=d091dcdebf84a122f8be29af847617a2&txTime=6B144CE9
-#EXTINF:-1 group-title="篮球",【篮球】俄篮超 莫斯科中央陆军B队 vs 格罗兹尼迪纳摩|咖啡·原声18
-https://pul-tenm.gkykp.com/live/sd-2-3939782.m3u8?txSecret=4a836083929fc62ca65e6d367e21c4af&txTime=6B144CE9
-#EXTINF:-1 group-title="篮球",【篮球】欧篮联 贝西克塔斯 vs 帕纳辛纳科斯|咖啡·原声26
-https://pul-tenm.gkykp.com/live/sd-2-3926615.m3u8?txSecret=3d5ee9ff4fcd922e99aa4e87c6c1a745&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】德乙 科特布斯 vs 奥斯纳布吕克|咖啡·原声15
-https://pul-tenm.gkykp.com/live/sd-1-4566728.m3u8?txSecret=8e9c846af3e54bd7792db033aedfc103&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】捷甲 帕尔杜比斯 vs 布拉格斯拉维亚|咖啡·原声3
-https://pul-tenm.gkykp.com/live/sd-1-4568974.m3u8?txSecret=cfdbfc3fb0b994cc20703672478eff70&txTime=6B144CE9
-#EXTINF:-1 group-title="足球",【足球】德乙 比勒菲尔德 vs 德累斯顿|咖啡·原声5
-https://pul-tenm.gkykp.com/live/sd-1-4566694.m3u8?txSecret=3e597dabaa9b8ac19f131def6216709a&txTime=6B144CE9
+#EXTINF:-1 group-title="足球",【足球】国际友谊 德国 vs 秘鲁|线路T1
+https://pul-tenm.gkykp.com/live/sd-1-4672559.m3u8?txSecret=124940d26b017873aa149b9248fe84fa&txTime=6B1465C1
+#EXTINF:-1 group-title="足球",【足球】国际友谊 德国 vs 秘鲁|线路Q1
+https://hello.ooo0ooo.top/live/4672559.m3u8
+#EXTINF:-1 group-title="足球",【足球】国际友谊 阿根廷 vs 乌拉圭|线路T1
+https://pul-tenm.gkykp.com/live/sd-1-4672560.m3u8?txSecret=902c44da5781a6ced632e467e7173ede&txTime=6B147359
+#EXTINF:-1 group-title="足球",【足球】国际友谊 阿根廷 vs 乌拉圭|线路Q1
+https://hello.ooo0ooo.top/live/4672560.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】乌拉圭篮球联赛 格斯俱乐部 vs 禾巴卡马卡比|线路Q1
+https://hello.ooo0ooo.top/live/3961953.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 田纳西州立大学 vs 格兰布林大学|线路T1
+https://pul-tenm.gkykp.com/live/sd-2-3953729.m3u8?txSecret=5cfa9b924d7ca5b3c069a7e79b0d5458&txTime=6B1481E1
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 田纳西州立大学 vs 格兰布林大学|线路Q1
+https://hello.ooo0ooo.top/live/3953729.m3u8
+#EXTINF:-1 group-title="足球",【足球】国际友谊 阿根廷女足 vs 乌拉圭女足|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4672560.m3u8?auth_key=1796426049-0-0-4203740ef7dbe90d8e04104438ffcfe6
+#EXTINF:-1 group-title="足球",【足球】巴拉甲 亚松森瓜拉尼 vs 特立尼登斯|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4631250.m3u8?auth_key=1796426049-0-0-cb78e48f45c31c0c4dfefb07909e7f36
+#EXTINF:-1 group-title="篮球",【篮球】乌拉联 高尔斯 vs 禾巴卡马卡比|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3961953.m3u8?auth_key=1796426050-0-0-ca379e6a7cf9b7d567c6f603c093fd96
+#EXTINF:-1 group-title="篮球",【篮球】巴西甲 卡西亚斯 vs 福塔雷萨|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3939661.m3u8?auth_key=1796426051-0-0-82a46d2be753d229b0ad3627860a48f4
+#EXTINF:-1 group-title="篮球",【篮球】巴西甲 尤尼奥科林蒂安 vs 乌法兹萨|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3939731.m3u8?auth_key=1796426051-0-0-484732f0af7a55d7c8abf5ceea862c71
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 田纳西州立大学 vs 格兰布林大学|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3953729.m3u8?auth_key=1796426052-0-0-65accfdf5b25b1845cba986c41dfe2be
+#EXTINF:-1 group-title="足球",【足球】国际友谊 阿根廷女足 vs 乌拉圭女足|咖啡·直播10
+https://hello.ooo0ooo.top/live/4672560.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 格兰布林大学 vs 田纳西州立大学|咖啡·直播11
+https://hello.ooo0ooo.top/live/3953729.m3u8
+#EXTINF:-1 group-title="足球",【足球】国际友谊 德国女足 vs 秘鲁女足|咖啡·直播40
+https://hello.ooo0ooo.top/live/4672559.m3u8
+#EXTINF:-1 group-title="足球",【足球】巴西甲 卡西亚斯 vs 福塔雷萨|咖啡·直播4
+https://hello.ooo0ooo.top/live/3939661.m3u8
+#EXTINF:-1 group-title="足球",【足球】巴拉甲 亚松森瓜拉尼 vs 特立尼登斯|咖啡·直播2
+https://hello.ooo0ooo.top/live/4631250.m3u8
+#EXTINF:-1 group-title="足球",【足球】巴西甲 尤尼奥科林蒂安 vs 乌法兹萨|咖啡·直播3
+https://hello.ooo0ooo.top/live/3939731.m3u8
+#EXTINF:-1 group-title="足球",【足球】国际友谊 阿根廷女足 vs 乌拉圭女足|咖啡·原声2
+https://pul-tenm.gkykp.com/live/sd-1-4672560.m3u8?txSecret=e675bf980f18b55396c662803754f4ae&txTime=6B149A41
+#EXTINF:-1 group-title="足球",【足球】巴拉甲 亚松森瓜拉尼 vs 特立尼登斯|咖啡·原声6
+https://pul-tenm.gkykp.com/live/sd-1-4631250.m3u8?txSecret=802490709dbc0f0c41c6dd959213fc5d&txTime=6B149A41
+#EXTINF:-1 group-title="足球",【足球】巴西甲 卡西亚斯 vs 福塔雷萨|咖啡·原声3
+https://pul-tenm.gkykp.com/live/sd-2-3939661.m3u8?txSecret=f240eeb249772c9c3e720efe23a73350&txTime=6B149A41
+#EXTINF:-1 group-title="足球",【足球】巴西甲 尤尼奥科林蒂安 vs 乌法兹萨|咖啡·原声4
+https://pul-tenm.gkykp.com/live/sd-2-3939731.m3u8?txSecret=a32f32cb5d34d05d438e3a8f0e319f32&txTime=6B149A41
+#EXTINF:-1 group-title="足球",【足球】国际友谊 德国女足 vs 秘鲁女足|咖啡·原声9
+https://pul-tenm.gkykp.com/live/sd-1-4672559.m3u8?txSecret=4797c9c9c1f73140ab6895c704c6bda7&txTime=6B149A41
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 格兰布林大学 vs 田纳西州立大学|咖啡·原声8
+https://pul-tenm.gkykp.com/live/sd-2-3953729.m3u8?txSecret=72af219e9467f644f23709ecccb4b089&txTime=6B149A41
