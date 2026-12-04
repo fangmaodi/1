@@ -1,8 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南犹他大学 vs 爱达荷州立大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3951700.m3u8?txSecret=60f7dac88c31caf23b8aa8b31ba4975d&txTime=6B136FA8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南犹他大学 vs 爱达荷州立大学|线路Q1
-https://hello.ooo0ooo.top/live/3951700.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 爵士|线路T1
 https://pul-tenm.gkykp.com/live/hd-en-2-3931782.m3u8?txSecret=a91e131c4d17e8caa48d93c39f83c451&txTime=6B136829
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 爵士|线路D1
@@ -15,29 +11,39 @@ https://www.rtmpcdn.com/live/ac90fff6-bb53-416e-bcc6-46dc9459b790.m3u8
 https://www.rtmpcdn.com/live/7e12a1f8-ec7a-4a0d-a118-fe59c7ba43a5.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 爵士|线路Q2
 https://play.aarray.cn/rrty/hd-zh-2-3931782_gqzm.m3u8?auth_key=1796356559-0-0-009c7438c1f09c7f15eee40424be8e16&token=e01f95864a3c774b&device=4&platform=rrty
+#EXTINF:-1 group-title="足球",【足球】国际友谊 新西兰 vs 菲律宾|线路T1
+https://pul-tenm.gkykp.com/live/sd-1-4672548.m3u8?txSecret=711b913743f65c3b44aa96655f4eb2a4&txTime=6B139259
 #EXTINF:-1 group-title="足球",【足球】印班超 班加罗尔根源 vs 斯图拉德|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4672831.m3u8?auth_key=1796357646-0-0-8b08452f23ec37e3a600326855a674f1
+https://pullgz721.qmuiw.com/live/sd-1-4672831.m3u8?auth_key=1796358854-0-0-fb042c9563c1543ec18cdfcebb1458f6
+#EXTINF:-1 group-title="足球",【足球】墨西超 蒙特雷 vs 瓜达拉哈拉|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-1-4674213.m3u8?auth_key=1796358855-0-0-8da7046372270d7948920217b4029c73
 #EXTINF:-1 group-title="足球",【足球】墨西超 蒙特雷 vs 瓜达拉哈拉|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4674213.m3u8?auth_key=1796357646-0-0-22a8fd2b8928e6796167b5efb829c9a0
+https://pullgz721.qmuiw.com/live/sd-1-4674213.m3u8?auth_key=1796358855-0-0-00a3f1aa1ffe019b91acc50b6979a5ab
+#EXTINF:-1 group-title="足球",【足球】国际友谊 新西兰女足 vs 菲律宾女足|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4672548.m3u8?auth_key=1796358856-0-0-e7b06c561f1dc5b127342a7e91b9c4b9
 #EXTINF:-1 group-title="篮球",【篮球】中台大专联 高雄师大 vs 中信学院|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3960869.m3u8?auth_key=1796357647-0-0-e8185396f9bdaa25ced35f991e79e1b7
+https://pullgz721.qmuiw.com/live/sd-2-3960869.m3u8?auth_key=1796358857-0-0-b0f0800e7c857d490cf0f86b8cba768b
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 爵士|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931782.m3u8?auth_key=1796357647-0-0-a29e11c664dd164c15ea3472bfffe8c6
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931782.m3u8?auth_key=1796358858-0-0-102796c71450f53128e95a1b5d9334ae
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 爵士|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931782.m3u8?auth_key=1796357647-0-0-a8984a04955936969242dfdd792d1933
+https://pullgz721.qmuiw.com/live/hd-en-2-3931782.m3u8?auth_key=1796358858-0-0-50a8468eb4c40fe416751ba076d3e60d
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 爵士|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931782.m3u8?auth_key=1796357647-0-0-f000dcd5225b6f099b758ea6601e4b0c
+https://pullgz721.qmuiw.com/live/sd-2-3931782.m3u8?auth_key=1796358858-0-0-5b6963d0f958ad4506c2689ac5f15ff2
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 开拓者|咖啡·中文解说19
 https://live01-cn-ali.kdptepw.cn/live/66497790_tsc.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 开拓者|咖啡·直播7
 https://hello.ooo0ooo.top/live/3931782.m3u8
 #EXTINF:-1 group-title="足球",【足球】墨西超 蒙特雷 vs 瓜达拉哈拉|咖啡·直播1
 https://hello.ooo0ooo.top/live/4674213.m3u8
+#EXTINF:-1 group-title="足球",【足球】国际友谊 新西兰女足 vs 菲律宾女足|咖啡·直播3
+https://hello.ooo0ooo.top/live/4672548.m3u8
 #EXTINF:-1 group-title="足球",【足球】印班超 班加罗尔根源 vs 斯图拉德|咖啡·直播4
 https://hello.ooo0ooo.top/live/4672831.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 开拓者|咖啡·原声11
-https://pul-tenm.gkykp.com/live/hd-en-2-3931782.m3u8?txSecret=ff138be51c041106822203e2a28d7666&txTime=6B138F11
+https://pul-tenm.gkykp.com/live/hd-en-2-3931782.m3u8?txSecret=09ae1920429ab16ac74c664f56b98740&txTime=6B1393C1
 #EXTINF:-1 group-title="足球",【足球】墨西超 蒙特雷 vs 瓜达拉哈拉|咖啡·原声10
-https://pul-tenm.gkykp.com/live/sd-1-4674213.m3u8?txSecret=fe2feff392414b8f5784ac91cab96cf3&txTime=6B138F11
+https://pul-tenm.gkykp.com/live/hd-en-1-4674213.m3u8?txSecret=c8f5fb3bc439052a739277a926561064&txTime=6B1393C1
+#EXTINF:-1 group-title="足球",【足球】国际友谊 新西兰女足 vs 菲律宾女足|咖啡·原声1
+https://pul-tenm.gkykp.com/live/sd-1-4672548.m3u8?txSecret=7147113eb526e8bfc07cc3aea887d385&txTime=6B1393C1
 #EXTINF:-1 group-title="足球",【足球】印班超 班加罗尔根源 vs 斯图拉德|咖啡·原声9
-https://pul-tenm.gkykp.com/live/sd-1-4672831.m3u8?txSecret=b8e99199869ffc1ee8ee84c6b7d9ec94&txTime=6B138F11
+https://pul-tenm.gkykp.com/live/sd-1-4672831.m3u8?txSecret=386990dec3838f8f7fcf3fc2f4b3f498&txTime=6B1393C1
