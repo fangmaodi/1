@@ -1,4 +1,4 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-04 05:34:20, 9 matches, 15 channels
+# 88zhibo+guazi+kafei live, updated 2026-12-04 05:54:26, 10 matches, 16 channels
 【篮球】NBA 开拓者 vs 爵士|线路T1,https://pul-tenm.gkykp.com/live/hd-en-2-3931782.m3u8?txSecret=a91e131c4d17e8caa48d93c39f83c451&txTime=6B136829
 【篮球】NBA 开拓者 vs 爵士|线路D1,https://hello.ooo0ooo.top/live/3931782.m3u8
 【篮球】NBA 开拓者 vs 爵士|腾讯超清5,https://www.rtmpcdn.com/live/qq5.m3u8
@@ -6,11 +6,12 @@
 【篮球】NBA 开拓者 vs 爵士|原声直播1,https://www.rtmpcdn.com/live/7e12a1f8-ec7a-4a0d-a118-fe59c7ba43a5.m3u8
 【篮球】NBA 开拓者 vs 爵士|线路Q2,https://play.aarray.cn/rrty/hd-zh-2-3931782_gqzm.m3u8?auth_key=1796356559-0-0-009c7438c1f09c7f15eee40424be8e16&token=e01f95864a3c774b&device=4&platform=rrty
 【足球】国际友谊 新西兰 vs 菲律宾|线路T1,https://pul-tenm.gkykp.com/live/sd-1-4672548.m3u8?txSecret=711b913743f65c3b44aa96655f4eb2a4&txTime=6B139259
-【足球】国际友谊 新西兰女足 vs 菲律宾女足|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4672548.m3u8?auth_key=1796362443-0-0-a3649b8e8655de5f93347903dbf9230d
-【足球】日大学锦 京都产业大学 vs 早稻田大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4675454.m3u8?auth_key=1796362444-0-0-00fe155515478686773741247a53f6ae
-【足球】日大学锦 日本学院 vs 常叶大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4675455.m3u8?auth_key=1796362444-0-0-2122270a0c3297eae54b79ea8080827e
-【足球】日大学锦 国士馆大学 vs 新潟健康福祉大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4675456.m3u8?auth_key=1796362445-0-0-20cd3fe7386ac0f897ab14732003ef8b
-【篮球】中台大专联 台北市立大学 vs 辅仁大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960870.m3u8?auth_key=1796362445-0-0-6061eb256177a5f8e4a25d77d0e58175
+【足球】国际友谊 新西兰女足 vs 菲律宾女足|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4672548.m3u8?auth_key=1796363653-0-0-b0708a864e753cf64056694e6ea87fca
+【足球】日大学锦 京都产业大学 vs 早稻田大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4675454.m3u8?auth_key=1796363654-0-0-25d413d5cdff6c765d00b951f50b6d5f
+【足球】日大学锦 日本学院 vs 常叶大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4675455.m3u8?auth_key=1796363654-0-0-b34881bbdba7e4b91f9913a59c41f61a
+【足球】日大学锦 国士馆大学 vs 新潟健康福祉大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4675456.m3u8?auth_key=1796363655-0-0-b0eace68f9c5e979ac6a68a800c5441b
+【足球】印班超 星联队 vs 马德拉斯工兵|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4673457.m3u8?auth_key=1796363655-0-0-3d280f9425a12db479bea1a8159e32ce
+【篮球】中台大专联 台北市立大学 vs 辅仁大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960870.m3u8?auth_key=1796363656-0-0-10be7a541961bf9d7c8311c6d1b1a954
 【足球】国际友谊 新西兰女足 vs 菲律宾女足|咖啡·直播3,https://hello.ooo0ooo.top/live/4672548.m3u8
 【足球】印班超 星联队 vs 马德拉斯工兵|咖啡·直播2,https://hello.ooo0ooo.top/live/4673457.m3u8
-【足球】国际友谊 新西兰女足 vs 菲律宾女足|咖啡·原声1,https://pul-tenm.gkykp.com/live/sd-1-4672548.m3u8?txSecret=c13fc54a86d3878c82c50ac06ad801e5&txTime=6B13A1D0
+【足球】国际友谊 新西兰女足 vs 菲律宾女足|咖啡·原声1,https://pul-tenm.gkykp.com/live/sd-1-4672548.m3u8?txSecret=e936ef63e48660a66b3f7f75cff91b86&txTime=6B13A680
