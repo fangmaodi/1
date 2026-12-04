@@ -50,6 +50,7 @@ UA = "Mozilla/5.0 (Linux; Android 13; iQOO Z9) AppleWebKit/537.36 (KHTML, like G
 BASKETBALL_LEAGUES = ("NBA", "CBA", "NCAA", "WNBA", "NBL", "韩篮", "澳篮", "欧篮", "篮")
 
 GUAZI_API = "https://api.46d5umpk.com"
+KAFEI_API = "https://kafeizhibo.cc/api/v1/archor"
 GUAZI_KEY = b"KANGEQIU@8868!~."
 GUAZI_IV = b"0200010900030207"
 GUAZI_HEADERS = {
@@ -381,6 +382,29 @@ def gz_fetch_live(all_lines):
     return len(live), channels
 
 
+def kf_fetch_live():
+    raw = http_get(KAFEI_API, referer="https://kafeizhibo.cc/live/all")
+    data = json.loads(raw.decode("utf-8", "replace"))
+    items = data.get("data") or []
+    matches = set()
+    channels = []
+    seen_urls = set()
+    for it in items:
+        url = (it.get("stream_url") or "").strip()
+        if not url.startswith("http") or ".m3u8" not in url or url in seen_urls:
+            continue
+        seen_urls.add(url)
+        title = clean_name(it.get("title") or "")
+        if not title:
+            continue
+        matches.add(it.get("match_id") or title)
+        sport = sport_of(title)
+        name = clean_name(it.get("name") or "线路")
+        channels.append((sport, "【%s】%s|咖啡·%s" % (sport, title, name), url))
+    print("kafei live matches: %d, channels: %d" % (len(matches), len(channels)))
+    return len(matches), channels
+
+
 # --- main ---
 
 def main():
@@ -395,7 +419,7 @@ def main():
 
     matches = []
     channels = []
-    keep88 = set()
+    keep_nv = set()
     skipped_steam = 0
     try:
         html = http_get(BASE + "/").decode("utf-8", "replace")
@@ -444,7 +468,7 @@ def main():
         for lname, url in use:
             name = "【%s】%s|%s" % (sport, title, lname)
             channels.append((sport, name, url))
-            keep88.add(url)
+            keep_nv.add(url)
         time.sleep(0.2)
 
     gz_count = 0
@@ -453,6 +477,15 @@ def main():
         channels.extend(gz_channels)
     except Exception as e:
         print("guazi section failed, keeping 88zhibo only: %s" % e, file=sys.stderr)
+
+    kf_count = 0
+    try:
+        kf_count, kf_channels = kf_fetch_live()
+        for sport, name, url in kf_channels:
+            channels.append((sport, name, url))
+            keep_nv.add(url)
+    except Exception as e:
+        print("kafei section failed: %s" % e, file=sys.stderr)
 
     ok = 0
     verified = {}
@@ -467,13 +500,13 @@ def main():
 
     stamp = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
     if args.verify:
-        keep = [(g, n, u) for g, n, u in channels if verified.get(u) or u in keep88]
+        keep = [(g, n, u) for g, n, u in channels if verified.get(u) or u in keep_nv]
     else:
         keep = list(channels)
-    total_matches = len(matches) + gz_count
+    total_matches = len(matches) + gz_count + kf_count
     if args.out_txt:
         with open(args.out_txt, "w", encoding="utf-8") as f:
-            f.write("# 88zhibo+guazi live, updated %s, %d matches, %d channels\n" % (stamp, total_matches, len(keep)))
+            f.write("# 88zhibo+guazi+kafei live, updated %s, %d matches, %d channels\n" % (stamp, total_matches, len(keep)))
             for _g, name, url in keep:
                 f.write("%s,%s\n" % (name, url))
     if args.out_m3u:
@@ -482,8 +515,8 @@ def main():
             for g, name, url in keep:
                 f.write('#EXTINF:-1 group-title="%s",%s\n%s\n' % (g, name, url))
 
-    print("matches: %d (88zhibo %d + guazi %d), channels: %d, verified OK: %d/%d, steam368 skipped: %d"
-          % (total_matches, len(matches), gz_count, len(channels), ok, len(channels), skipped_steam))
+    print("matches: %d (88zhibo %d + guazi %d + kafei %d), channels: %d, verified OK: %d/%d, steam368 skipped: %d"
+          % (total_matches, len(matches), gz_count, kf_count, len(channels), ok, len(channels), skipped_steam))
     return 0 if channels else 1
 
 
