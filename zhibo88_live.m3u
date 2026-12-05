@@ -1,18 +1,6 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 匹兹堡大学 vs 塔尔顿州立大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3952697.m3u8?txSecret=9c30703b1a787930e3f6dffa347efb8c&txTime=6B15A931
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 匹兹堡大学 vs 塔尔顿州立大学|线路Q1
-https://hello.ooo0ooo.top/live/3952697.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 北伊利诺大学 vs 威斯康星密尔沃基大学|线路Q1
-https://hello.ooo0ooo.top/live/3952070.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 北伊利诺大学 vs 威斯康星密尔沃基大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3952070.m3u8?txSecret=0e32606cd3a43b20c183d0d9cc626963&txTime=6B15C550
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 杰克森维尔 vs 佛罗里达国际大学|线路Q1
-https://hello.ooo0ooo.top/live/3953142.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 俄克拉荷马州立大学 vs 加州圣玛丽大学|线路Q1
 https://hello.ooo0ooo.top/live/3952458.m3u8
-#EXTINF:-1 group-title="足球",【足球】女世界杯 意大利 vs 芬兰|线路C4
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4666284_gqzm.m3u8?auth_key=1796505289-0-0-a454af0fff167a751cf91c2a4e7be31b
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 俄勒冈大学 vs 南加州大学|线路Q1
 https://hello.ooo0ooo.top/live/3952304.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 阿肯色大学 vs 奥罗尔罗伯茨大学|线路T1
@@ -39,95 +27,37 @@ https://hello.ooo0ooo.top/live/3952263.m3u8
 https://hello.ooo0ooo.top/live/3951717.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 休斯顿大学 vs 德州州立|线路Q1
 https://hello.ooo0ooo.top/live/3952329.m3u8
-#EXTINF:-1 group-title="足球",【足球】英足总杯 巴罗 vs 京达米士特|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-1-4667570.m3u8?auth_key=1796510180-0-0-32fbbed8ee801a2a901f5d51797e8321
-#EXTINF:-1 group-title="足球",【足球】英足总杯 巴罗 vs 京达米士特|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-1-4667570.m3u8?auth_key=1796510180-0-0-b3407329a8766b6a46a5196fac23ff1e
-#EXTINF:-1 group-title="足球",【足球】英足总杯 巴罗 vs 京达米士特|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4667570.m3u8?auth_key=1796510180-0-0-4bc21098b1d378ff396be33ddc8952c9
-#EXTINF:-1 group-title="足球",【足球】加勒比杯 紫罗兰AC vs 三多俱乐部|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4673166.m3u8?auth_key=1796510181-0-0-8bf67aadabf8ecd7a0cb46e6722dc9d4
-#EXTINF:-1 group-title="足球",【足球】智利甲 瓦奇巴托 vs 努布伦斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4476511.m3u8?auth_key=1796510182-0-0-3bd676278af8ae2a247c086b08431c60
-#EXTINF:-1 group-title="足球",【足球】智利甲 塞雷那 vs 奥达科斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4476512.m3u8?auth_key=1796510182-0-0-f41964ecee56ca7bce2a182286678aae
-#EXTINF:-1 group-title="足球",【足球】智利甲 利马切颜色 vs 康塞普西翁|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4476513.m3u8?auth_key=1796510183-0-0-2dbcad2a432e0875a901883e338850e5
-#EXTINF:-1 group-title="足球",【足球】智利甲 帕莱斯蒂诺 vs 埃弗顿VM|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4476515.m3u8?auth_key=1796510183-0-0-2f6b5d6e911478f7525cc01b0183aa43
-#EXTINF:-1 group-title="足球",【足球】巴拉甲 五月二日体育会 vs 巴拉圭民族|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4631248.m3u8?auth_key=1796510184-0-0-0134b02843e4620126c4cebb88e4f998
-#EXTINF:-1 group-title="足球",【足球】巴拉甲 艾美利亚诺体育 vs 亚松森自由|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4631249.m3u8?auth_key=1796510184-0-0-e7257309650aae2296a5c59fccd3375e
-#EXTINF:-1 group-title="足球",【足球】厄瓜甲 奥卡斯 vs 基多天主大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4646978.m3u8?auth_key=1796510184-0-0-f515d593c8448791c0b53b45b186de86
 #EXTINF:-1 group-title="足球",【足球】厄瓜甲 基多大学体育 vs 山谷独立|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4646980.m3u8?auth_key=1796510185-0-0-e434320e261674506c7bf206c0d65bec
-#EXTINF:-1 group-title="篮球",【篮球】巴西甲 帕图 vs 弗兰萨|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939673.m3u8?auth_key=1796510185-0-0-de721d2a91d7b0d3b7f0ea49f32d643a
-#EXTINF:-1 group-title="篮球",【篮球】巴西甲 米纳斯 vs 圣荷塞|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939687.m3u8?auth_key=1796510186-0-0-f8f8d002312013364dc80e5237d0eca4
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 北科罗拉多大学 vs 东华盛顿大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3949921.m3u8?auth_key=1796510186-0-0-5f4c99bb2ebe6743148b6876f653deb7
+https://pullgz721.qmuiw.com/live/sd-1-4646980.m3u8?auth_key=1796512459-0-0-d840daf170f791b6d89f779f76a3cc04
+#EXTINF:-1 group-title="足球",【足球】委内超 塔奇拉竞技 vs 卡拉波波|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4675409.m3u8?auth_key=1796512460-0-0-6daf385cccb1d0a7e7bd9b18c7f7c4c9
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他河谷大学 vs 萨克拉门托州立大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3949944.m3u8?auth_key=1796510187-0-0-f1691228dae2862113f1c2609e8b3fd1
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 俄勒冈大学 vs 南加州大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952304.m3u8?auth_key=1796510187-0-0-111d01885916bd83a1185b771f4abed8
-#EXTINF:-1 group-title="足球",【足球】英足总杯 巴罗 vs 京达米士特|咖啡·直播62
-https://hello.ooo0ooo.top/live/4667570.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南加州大学 vs 俄勒冈大学|咖啡·直播32
-https://hello.ooo0ooo.top/live/3952304.m3u8
-#EXTINF:-1 group-title="足球",【足球】智利甲 塞雷那 vs 奥达科斯|咖啡·直播3
-https://hello.ooo0ooo.top/live/4476512.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 萨克拉门托州立大学 vs 犹他河谷大学|咖啡·直播9
-https://hello.ooo0ooo.top/live/3949944.m3u8
-#EXTINF:-1 group-title="足球",【足球】智利甲 瓦奇巴托 vs 努布伦斯|咖啡·直播26
-https://hello.ooo0ooo.top/live/4476511.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 东华盛顿大学 vs 北科罗拉多大学|咖啡·直播10
-https://hello.ooo0ooo.top/live/3949921.m3u8
-#EXTINF:-1 group-title="足球",【足球】智利甲 帕莱斯蒂诺 vs 埃弗顿VM|咖啡·直播5
-https://hello.ooo0ooo.top/live/4476515.m3u8
-#EXTINF:-1 group-title="足球",【足球】巴西甲 帕图 vs 弗兰萨|咖啡·直播30
-https://hello.ooo0ooo.top/live/3939673.m3u8
-#EXTINF:-1 group-title="足球",【足球】智利甲 利马切颜色 vs 康塞普西翁|咖啡·直播4
-https://hello.ooo0ooo.top/live/4476513.m3u8
-#EXTINF:-1 group-title="足球",【足球】厄瓜甲 奥卡斯 vs 基多天主大学|咖啡·直播27
-https://hello.ooo0ooo.top/live/4646978.m3u8
+https://pullgz721.qmuiw.com/live/sd-2-3949944.m3u8?auth_key=1796512460-0-0-d421b1ae7a7de4fcfa8601a018c09d26
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 西弗吉尼亚大学 vs 弗吉尼亚理工大学|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3952263.m3u8?auth_key=1796512461-0-0-408dd1675758e8bef37533e72d5398fa
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 迈阿密大学 vs 斯泰森大学|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3951717.m3u8?auth_key=1796512461-0-0-a041b2907a8b81ac5431532abd86f531
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 弗吉尼亚理工大学 vs 西弗吉尼亚大学|咖啡·直播35
 https://hello.ooo0ooo.top/live/3952263.m3u8
-#EXTINF:-1 group-title="足球",【足球】巴拉甲 艾美利亚诺体育 vs 亚松森自由|咖啡·直播25
-https://hello.ooo0ooo.top/live/4631249.m3u8
-#EXTINF:-1 group-title="足球",【足球】巴拉甲 五月二日体育会 vs 巴拉圭民族|咖啡·直播24
-https://hello.ooo0ooo.top/live/4631248.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 内华达大学拉斯维加斯分校 vs 圣地亚哥州立大学|咖啡·直播34
-https://hello.ooo0ooo.top/live/3952129.m3u8
-#EXTINF:-1 group-title="足球",【足球】厄瓜甲 基多大学体育 vs 山谷独立|咖啡·直播28
-https://hello.ooo0ooo.top/live/4646980.m3u8
 #EXTINF:-1 group-title="足球",【足球】委内超 塔奇拉竞技 vs 卡拉波波|咖啡·直播1
 https://hello.ooo0ooo.top/live/4675409.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 南加州大学 vs 俄勒冈大学|咖啡·直播32
+https://hello.ooo0ooo.top/live/3952304.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 内华达大学拉斯维加斯分校 vs 圣地亚哥州立大学|咖啡·直播34
+https://hello.ooo0ooo.top/live/3952129.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 斯泰森大学 vs 迈阿密大学|咖啡·直播36
 https://hello.ooo0ooo.top/live/3951717.m3u8
-#EXTINF:-1 group-title="足球",【足球】巴拉甲 艾美利亚诺体育 vs 亚松森自由|咖啡·原声13
-https://pul-tenm.gkykp.com/live/sd-1-4631249.m3u8?txSecret=ca54d911bc4a5db422327ba5319b0e78&txTime=6B15E2D9
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 萨克拉门托州立大学 vs 犹他河谷大学|咖啡·原声38
-https://pul-tenm.gkykp.com/live/sd-2-3949944.m3u8?txSecret=0c0a2667837f27d0e2d0f58310ef6c65&txTime=6B15E260
-#EXTINF:-1 group-title="足球",【足球】智利甲 瓦奇巴托 vs 努布伦斯|咖啡·原声15
-https://pul-tenm.gkykp.com/live/sd-1-4476511.m3u8?txSecret=d1da5bff264ae3db472a4fbbf174cb70&txTime=6B15E2D9
-#EXTINF:-1 group-title="足球",【足球】英足总杯 巴罗 vs 京达米士特|咖啡·原声29
-https://pul-tenm.gkykp.com/live/hd-en-1-4667570.m3u8?txSecret=8625900d9e54008fda34b6b95d190a53&txTime=6B15E2D9
+#EXTINF:-1 group-title="足球",【足球】厄瓜甲 奥卡斯 vs 基多天主大学|咖啡·直播27
+https://hello.ooo0ooo.top/live/4646978.m3u8
+#EXTINF:-1 group-title="足球",【足球】厄瓜甲 基多大学体育 vs 山谷独立|咖啡·直播28
+https://hello.ooo0ooo.top/live/4646980.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 萨克拉门托州立大学 vs 犹他河谷大学|咖啡·直播9
+https://hello.ooo0ooo.top/live/3949944.m3u8
 #EXTINF:-1 group-title="足球",【足球】委内超 塔奇拉竞技 vs 卡拉波波|咖啡·原声39
-https://pul-tenm.gkykp.com/live/sd-1-4675409.m3u8?txSecret=bb9ed903cb0c15a8de7289ff1a14ac7e&txTime=6B15E2D9
-#EXTINF:-1 group-title="足球",【足球】智利甲 利马切颜色 vs 康塞普西翁|咖啡·原声10
-https://pul-tenm.gkykp.com/live/sd-1-4476513.m3u8?txSecret=84e364eaef7e37399f0794c369e80de3&txTime=6B15E2D9
+https://pul-tenm.gkykp.com/live/sd-1-4675409.m3u8?txSecret=773d4364e41cdf152d65408308a3633c&txTime=6B15EBC1
 #EXTINF:-1 group-title="足球",【足球】厄瓜甲 基多大学体育 vs 山谷独立|咖啡·原声18
-https://pul-tenm.gkykp.com/live/sd-1-4646980.m3u8?txSecret=a49bb10babb2f338e64040fd878391e4&txTime=6B15E2D9
+https://pul-tenm.gkykp.com/live/sd-1-4646980.m3u8?txSecret=e8da514537d49d29f0d153402aa87667&txTime=6B15EBC1
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 萨克拉门托州立大学 vs 犹他河谷大学|咖啡·原声38
+https://pul-tenm.gkykp.com/live/sd-2-3949944.m3u8?txSecret=fe9564dca54919437fe8d590cf279e68&txTime=6B15E4B9
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 弗吉尼亚理工大学 vs 西弗吉尼亚大学|咖啡·原声35
-https://pul-tenm.gkykp.com/live/sd-2-3952263.m3u8?txSecret=b8375be3a56f18ab679b593308abb0a5&txTime=6B15E2D9
-#EXTINF:-1 group-title="足球",【足球】智利甲 帕莱斯蒂诺 vs 埃弗顿VM|咖啡·原声11
-https://pul-tenm.gkykp.com/live/sd-1-4476515.m3u8?txSecret=c05b4ae4457448891581c063102add21&txTime=6B15E2D9
-#EXTINF:-1 group-title="足球",【足球】智利甲 塞雷那 vs 奥达科斯|咖啡·原声1
-https://pul-tenm.gkykp.com/live/sd-1-4476512.m3u8?txSecret=351f834ce8cc425302293eea674e80e3&txTime=6B15E2D9
-#EXTINF:-1 group-title="足球",【足球】巴拉甲 五月二日体育会 vs 巴拉圭民族|咖啡·原声12
-https://pul-tenm.gkykp.com/live/sd-1-4631248.m3u8?txSecret=c7a11266629a751255449f2cc8318007&txTime=6B15E2D9
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 东华盛顿大学 vs 北科罗拉多大学|咖啡·原声3
-https://pul-tenm.gkykp.com/live/sd-2-3949921.m3u8?txSecret=f95ff45220102d33eab50520f952d885&txTime=6B15E2D9
+https://pul-tenm.gkykp.com/live/sd-2-3952263.m3u8?txSecret=29ec38ba0806ff722c6b2e9759ce3b92&txTime=6B15EBC1
