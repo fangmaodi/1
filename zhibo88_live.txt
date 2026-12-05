@@ -1,11 +1,11 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-05 04:35:20, 18 matches, 10 channels
-【足球】日足联 岩手盛冈仙鹤 vs 浦安矛船|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4625004.m3u8?auth_key=1796445283-0-0-c03380c83c90ab7b4980917cd580a11f
-【足球】日足联 VONDS市原 vs 大分红温泉|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4625005.m3u8?auth_key=1796445307-0-0-e72835924812acb4aa25af5f3c4cad52
-【足球】澳锦标 布罗德美度兰 vs 南墨尔本|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4674217.m3u8?auth_key=1796445307-0-0-a7b91dce8ff8a8151feebe6479f6822f
-【足球】日职联 千叶市原 vs 鹿岛鹿角|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4555297.m3u8?auth_key=1796445308-0-0-29559a5a8d1054fbca82b564fec19066
-【篮球】NBA 独行侠 vs 马刺|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3961994.m3u8?auth_key=1796445308-0-0-881739593d006356d1b8ee4b773cc370
-【篮球】NBA 独行侠 vs 马刺|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3961994.m3u8?auth_key=1796445308-0-0-4ca952fd2c97ca86a1d13dbedfbd360d
-【篮球】NBA 独行侠 vs 马刺|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3961994.m3u8?auth_key=1796445308-0-0-844c2eceb158e84d3da09b9a5349a4f2
-【篮球】日篮超 神户鹳鸟 vs 千叶阿尔提里|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3934116.m3u8?auth_key=1796445310-0-0-68702bf2bd7dfa5e1be3d90accf7b322
-【篮球】日女甲 丰田羚羊女篮 vs 富士通红浪女篮|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3929726.m3u8?auth_key=1796445311-0-0-cdad3ecf63b96fac197579442a11c3af
+# 88zhibo+guazi+kafei live, updated 2026-12-05 04:54:43, 24 matches, 10 channels
+【足球】日足联 岩手盛冈仙鹤 vs 浦安矛船|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4625004.m3u8?auth_key=1796446462-0-0-8dd670d706ad538f7e65086cdd66d9a1
+【足球】日足联 VONDS市原 vs 大分红温泉|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4625005.m3u8?auth_key=1796446463-0-0-f8c915583a538034c13a01e7f93e1a16
+【足球】澳锦标 布罗德美度兰 vs 南墨尔本|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4674217.m3u8?auth_key=1796446464-0-0-798ba5c58e4a6fab843d5af537ad4f77
+【足球】日职联 千叶市原 vs 鹿岛鹿角|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4555297.m3u8?auth_key=1796446465-0-0-eab45e3997572cdc117f198ed013a0d2
+【篮球】NBA 独行侠 vs 马刺|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3961994.m3u8?auth_key=1796446465-0-0-a74bcfe4505465da933adbf01e85bf7b
+【篮球】NBA 独行侠 vs 马刺|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3961994.m3u8?auth_key=1796446465-0-0-ea28985534a0c8bfc721568e45666901
+【篮球】NBA 独行侠 vs 马刺|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3961994.m3u8?auth_key=1796446465-0-0-b8fe5bd4c8acf10cef0b92fc3199cb10
+【篮球】日篮超 神户鹳鸟 vs 千叶阿尔提里|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3934116.m3u8?auth_key=1796446466-0-0-11afc455e2afe95aafd620bc22576f41
+【篮球】日女甲 丰田羚羊女篮 vs 富士通红浪女篮|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3929726.m3u8?auth_key=1796446466-0-0-009fb372adb7e32432cf08e892f7ff62
 【篮球】NBA 马刺 vs 独行侠|咖啡·中文解说37,https://live01-cn-ali.kdptepw.cn/live/83480592_tsc.m3u8
