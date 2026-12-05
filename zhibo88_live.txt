@@ -1,8 +1,6 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-05 03:34:26, 13 matches, 7 channels
-【足球】东亚女锦U15 日本女足U15 vs 韩国女足U15|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4665669.m3u8?auth_key=1796441655-0-0-7ffa849c4866c69e27aae32e306a324a
-【篮球】NCAA 诺佛克州立大学 vs 佛罗里达农工大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3952366.m3u8?auth_key=1796441656-0-0-89c36edabb64edcc78ef369f77387672
-【篮球】NBA 独行侠 vs 马刺|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3961994.m3u8?auth_key=1796441656-0-0-95a923425237b01b5d2349497839a6f9
-【篮球】NBA 独行侠 vs 马刺|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3961994.m3u8?auth_key=1796441656-0-0-efa28cf021ed20c1535de4b24d1ae4b7
-【篮球】NBA 独行侠 vs 马刺|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3961994.m3u8?auth_key=1796441656-0-0-c52d31c10dc8d4880a156d53853f2a0a
-【篮球】日篮超 神户鹳鸟 vs 千叶阿尔提里|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3934116.m3u8?auth_key=1796441657-0-0-f928af5048405686f5b93e88243aeb7a
+# 88zhibo+guazi+kafei live, updated 2026-12-05 03:54:30, 14 matches, 5 channels
+【篮球】NBA 独行侠 vs 马刺|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3961994.m3u8?auth_key=1796442861-0-0-ba673dca92ee9e0c6afc59050459f4a5
+【篮球】NBA 独行侠 vs 马刺|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3961994.m3u8?auth_key=1796442861-0-0-7fe3e99f9fe8bd628734ac768c7547dc
+【篮球】NBA 独行侠 vs 马刺|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3961994.m3u8?auth_key=1796442861-0-0-8620b6fd3bbab71b505e55c56821e72a
+【篮球】日篮超 神户鹳鸟 vs 千叶阿尔提里|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3934116.m3u8?auth_key=1796442862-0-0-703bd932aba8b25c60c3cb9a3cc267d4
 【篮球】NBA 马刺 vs 独行侠|咖啡·中文解说37,https://live01-cn-ali.kdptepw.cn/live/83480592_tsc.m3u8
