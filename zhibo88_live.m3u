@@ -1,11 +1,17 @@
 #EXTM3U x-tvg-url=""
+#EXTINF:-1 group-title="足球",【足球】日足联 VONDS市原 vs 大分红温泉|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4625005.m3u8?auth_key=1796444051-0-0-ab88f79f1d1df5bf046f9fa8ce4cb2ce
+#EXTINF:-1 group-title="足球",【足球】日职联 千叶市原 vs 鹿岛鹿角|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4555297.m3u8?auth_key=1796444053-0-0-3beea3e8384e6325fdfe56545a5da439
 #EXTINF:-1 group-title="篮球",【篮球】NBA 独行侠 vs 马刺|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3961994.m3u8?auth_key=1796442861-0-0-ba673dca92ee9e0c6afc59050459f4a5
+https://pullgz721.qmuiw.com/live/hd-zh-2-3961994.m3u8?auth_key=1796444053-0-0-14e382eb9e7d86cf938118ffa83027a5
 #EXTINF:-1 group-title="篮球",【篮球】NBA 独行侠 vs 马刺|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3961994.m3u8?auth_key=1796442861-0-0-7fe3e99f9fe8bd628734ac768c7547dc
+https://pullgz721.qmuiw.com/live/hd-en-2-3961994.m3u8?auth_key=1796444053-0-0-cdbe1e8cdcace42f937fa87969fdb9b2
 #EXTINF:-1 group-title="篮球",【篮球】NBA 独行侠 vs 马刺|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3961994.m3u8?auth_key=1796442861-0-0-8620b6fd3bbab71b505e55c56821e72a
+https://pullgz721.qmuiw.com/live/sd-2-3961994.m3u8?auth_key=1796444053-0-0-044cadf8999f0251a65a166a0e173d27
 #EXTINF:-1 group-title="篮球",【篮球】日篮超 神户鹳鸟 vs 千叶阿尔提里|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3934116.m3u8?auth_key=1796442862-0-0-703bd932aba8b25c60c3cb9a3cc267d4
+https://pullgz721.qmuiw.com/live/sd-2-3934116.m3u8?auth_key=1796444055-0-0-199be687a349bd9e73752d2aa98f1238
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 丰田羚羊女篮 vs 富士通红浪女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3929726.m3u8?auth_key=1796444055-0-0-785e503ffae735e0505db4af15acfcbb
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 独行侠|咖啡·中文解说37
 https://live01-cn-ali.kdptepw.cn/live/83480592_tsc.m3u8
