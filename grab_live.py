@@ -413,7 +413,7 @@ def main():
     ap.add_argument("--out-m3u", default="")
     ap.add_argument("--quality", default="hd", choices=["hd", "ori", "ud", "sd", "ld"])
     ap.add_argument("--all-lines", action="store_true")
-    ap.add_argument("--verify", dest="verify", action="store_true", default=True)
+    ap.add_argument("--verify", dest="verify", action="store_true", default=False)
     ap.add_argument("--no-verify", dest="verify", action="store_false")
     args = ap.parse_args()
 
