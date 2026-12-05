@@ -419,7 +419,6 @@ def main():
 
     matches = []
     channels = []
-    keep_nv = set()
     skipped_steam = 0
     try:
         html = http_get(BASE + "/").decode("utf-8", "replace")
@@ -468,7 +467,6 @@ def main():
         for lname, url in use:
             name = "【%s】%s|%s" % (sport, title, lname)
             channels.append((sport, name, url))
-            keep_nv.add(url)
         time.sleep(0.2)
 
     gz_count = 0
@@ -483,7 +481,6 @@ def main():
         kf_count, kf_channels = kf_fetch_live()
         for sport, name, url in kf_channels:
             channels.append((sport, name, url))
-            keep_nv.add(url)
     except Exception as e:
         print("kafei section failed: %s" % e, file=sys.stderr)
 
@@ -500,7 +497,7 @@ def main():
 
     stamp = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
     if args.verify:
-        keep = [(g, n, u) for g, n, u in channels if verified.get(u) or u in keep_nv]
+        keep = [(g, n, u) for g, n, u in channels if verified.get(u)]
     else:
         keep = list(channels)
     total_matches = len(matches) + gz_count + kf_count
