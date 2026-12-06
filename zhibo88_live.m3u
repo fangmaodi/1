@@ -1,20 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 俄勒冈大学 vs 南加州大学|线路Q1
-https://hello.ooo0ooo.top/live/3952304.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 阿肯色大学 vs 奥罗尔罗伯茨大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3953098.m3u8?txSecret=c3f0c4bcc7d1464008491735d71f59a3&txTime=6B15B741
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 阿肯色大学 vs 奥罗尔罗伯茨大学|线路Q1
-https://hello.ooo0ooo.top/live/3953098.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 西北大学 vs 杨百翰大学|线路Q1
-https://hello.ooo0ooo.top/live/3951894.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他河谷大学 vs 萨克拉门托州立大学|线路Q1
-https://hello.ooo0ooo.top/live/3949944.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他河谷大学 vs 萨克拉门托州立大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3949944.m3u8?txSecret=38fd47ef349784bcb8712755d5735718&txTime=6B15CC59
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 北科罗拉多大学 vs 东华盛顿大学|线路Q1
-https://hello.ooo0ooo.top/live/3949921.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 北科罗拉多大学 vs 东华盛顿大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3949921.m3u8?txSecret=10f480b777d3181bd0b48edd03b9309e&txTime=6B15D9F0
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 圣地亚哥州立大学 vs 内华达大学拉斯维加斯分校|线路Q1
 https://hello.ooo0ooo.top/live/3952129.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 西弗吉尼亚大学 vs 弗吉尼亚理工大学|线路T1
@@ -41,45 +25,51 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4675154_gqzm.m3u8?auth_key=1796517501-0-
 https://pul-tenm.gkykp.com/live/sd-2-3953912.m3u8?txSecret=8992b2aeba15748c7eeff01a536ae62e&txTime=6B15EF08
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 波士顿学院 vs 马萨诸塞罗威尔分校|线路Q1
 https://hello.ooo0ooo.top/live/3953912.m3u8
-#EXTINF:-1 group-title="足球",【足球】委内超 塔奇拉竞技 vs 卡拉波波|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4675409.m3u8?auth_key=1796514862-0-0-93d0f3059a5d2f4e7a2db4c855f7573b
 #EXTINF:-1 group-title="足球",【足球】世女美预 牙买加女足 vs 加拿大女足|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4675154.m3u8?auth_key=1796514862-0-0-dbdd1afda3afa79fc28fd6a3aebe66bf
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 西弗吉尼亚大学 vs 弗吉尼亚理工大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952263.m3u8?auth_key=1796514863-0-0-c39662e23eae7f26f08b217a40b9420b
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 迈阿密大学 vs 斯泰森大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3951717.m3u8?auth_key=1796514864-0-0-71017b7fa57a47a88eff1fb8d972c6bf
-#EXTINF:-1 group-title="篮球",【篮球】南美篮联 弗拉门戈 vs 蒙特维多国民|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962178.m3u8?auth_key=1796514864-0-0-8d212c5b2addde4de1e79cc65dd07b41
+https://pullgz721.qmuiw.com/live/sd-1-4675154.m3u8?auth_key=1796516086-0-0-6fa1c669bcad5f6f8464f31a282ac7d1
+#EXTINF:-1 group-title="足球",【足球】加勒比杯 普莱森特法山 vs 波特莫尔联|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4673167.m3u8?auth_key=1796516087-0-0-31a202d4c5217719d6ff411b4400e175
+#EXTINF:-1 group-title="足球",【足球】尼拉甲 马那瓜 vs UNAN马纳瓜|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4674934.m3u8?auth_key=1796516087-0-0-da62d7c7d7d805c71192fa946151f194
+#EXTINF:-1 group-title="足球",【足球】哥伦甲 布卡拉曼加 vs 百万富翁|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4674956.m3u8?auth_key=1796516088-0-0-c0f10d98cf9ae14757ab33c2cd0163ba
+#EXTINF:-1 group-title="足球",【足球】哥伦甲 卡利体育会 vs 卡利美洲|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4674957.m3u8?auth_key=1796516088-0-0-e396d996ab6f267f1c784f82e7dd8e22
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 特洛伊大学 vs 阿拉巴马大学伯明翰分校|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952246.m3u8?auth_key=1796514865-0-0-a3ace350844d4edebc41d5c672c8d98a
+https://pullgz721.qmuiw.com/live/sd-2-3952246.m3u8?auth_key=1796516089-0-0-8e24024b174effc508d9e913892864a1
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 奥斯汀皮耶州立 vs 肯尼索州立|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3951657.m3u8?auth_key=1796514866-0-0-bc24e998c2d93dffaf18537a7f800a91
+https://pullgz721.qmuiw.com/live/sd-2-3951657.m3u8?auth_key=1796516089-0-0-512d5e34cb33badfeda0fbc7cf8db172
 #EXTINF:-1 group-title="篮球",【篮球】阿女LLF 佩纳罗尔LDD女篮 vs 内乌肯独立女篮|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963128.m3u8?auth_key=1796514867-0-0-0bd1f6103c925902a6e0d5901a4616c7
+https://pullgz721.qmuiw.com/live/sd-2-3963128.m3u8?auth_key=1796516089-0-0-7d0d20e1fdcc653b4f17645d66323970
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 托莱多大学 vs 肯特州立大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3951745.m3u8?auth_key=1796514867-0-0-de34501734a85db943358554662e8fe8
-#EXTINF:-1 group-title="足球",【足球】世女美预 牙买加女足 vs 加拿大女足|咖啡·直播7
-https://hello.ooo0ooo.top/live/4675154.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 斯泰森大学 vs 迈阿密大学|咖啡·直播36
-https://hello.ooo0ooo.top/live/3951717.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 阿拉巴马大学伯明翰分校 vs 特洛伊大学|咖啡·直播3
-https://hello.ooo0ooo.top/live/3952246.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 肯尼索州立 vs 奥斯汀皮耶州立|咖啡·直播5
-https://hello.ooo0ooo.top/live/3951657.m3u8
+https://pullgz721.qmuiw.com/live/sd-2-3951745.m3u8?auth_key=1796516090-0-0-c590dc4601b0b75452f75833d688d7a6
+#EXTINF:-1 group-title="篮球",【篮球】智利联 洛斯利昂 vs 康塞普西翁大学|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3960729.m3u8?auth_key=1796516090-0-0-99bf399fe5e88d71e182b1b5e1310d1e
+#EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 活塞|咖啡·中文解说13
+https://live01-cn-ali.kdptepw.cn/live/63995943_tsc.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 肯特州立大学 vs 托莱多大学|咖啡·直播8
 https://hello.ooo0ooo.top/live/3951745.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 弗吉尼亚理工大学 vs 西弗吉尼亚大学|咖啡·直播35
-https://hello.ooo0ooo.top/live/3952263.m3u8
-#EXTINF:-1 group-title="足球",【足球】委内超 塔奇拉竞技 vs 卡拉波波|咖啡·直播1
-https://hello.ooo0ooo.top/live/4675409.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 肯尼索州立 vs 奥斯汀皮耶州立|咖啡·原声6
-https://pul-tenm.gkykp.com/live/sd-2-3951657.m3u8?txSecret=fa9bafabbca5a6ef92e89a80c1c746f9&txTime=6B15F520
-#EXTINF:-1 group-title="足球",【足球】委内超 塔奇拉竞技 vs 卡拉波波|咖啡·原声39
-https://pul-tenm.gkykp.com/live/sd-1-4675409.m3u8?txSecret=b124051383d3a7e9c62305d25a79a30d&txTime=6B15F520
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 弗吉尼亚理工大学 vs 西弗吉尼亚大学|咖啡·原声35
-https://pul-tenm.gkykp.com/live/sd-2-3952263.m3u8?txSecret=c833eb7efe01087642328825d55ab3dc&txTime=6B15F520
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 肯特州立大学 vs 托莱多大学|咖啡·原声7
-https://pul-tenm.gkykp.com/live/sd-2-3951745.m3u8?txSecret=d0030ff7e70e4c9b44a2c7fa8768e922&txTime=6B15F520
+#EXTINF:-1 group-title="足球",【足球】世女美预 牙买加女足 vs 加拿大女足|咖啡·直播7
+https://hello.ooo0ooo.top/live/4675154.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 肯尼索州立 vs 奥斯汀皮耶州立|咖啡·直播5
+https://hello.ooo0ooo.top/live/3951657.m3u8
+#EXTINF:-1 group-title="足球",【足球】哥伦甲 卡利体育会 vs 卡利美洲|咖啡·直播29
+https://hello.ooo0ooo.top/live/4674957.m3u8
+#EXTINF:-1 group-title="足球",【足球】哥伦甲 布卡拉曼加 vs 百万富翁|咖啡·直播6
+https://hello.ooo0ooo.top/live/4674956.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 马萨诸塞罗威尔分校 vs 波士顿学院|咖啡·直播4
+https://hello.ooo0ooo.top/live/3953912.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 阿拉巴马大学伯明翰分校 vs 特洛伊大学|咖啡·直播3
+https://hello.ooo0ooo.top/live/3952246.m3u8
+#EXTINF:-1 group-title="足球",【足球】哥伦甲 布卡拉曼加 vs 百万富翁|咖啡·原声4
+https://pul-tenm.gkykp.com/live/sd-1-4674956.m3u8?txSecret=639dcf973a3076d50ba00cff423e1457&txTime=6B15F9D0
 #EXTINF:-1 group-title="足球",【足球】世女美预 牙买加女足 vs 加拿大女足|咖啡·原声2
-https://pul-tenm.gkykp.com/live/sd-1-4675154.m3u8?txSecret=4756a45d13d7eae60f9e1f3557445ea7&txTime=6B15F520
+https://pul-tenm.gkykp.com/live/sd-1-4675154.m3u8?txSecret=17a4cdc578d800599ff0cf3ed54b4271&txTime=6B15F9D0
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 肯尼索州立 vs 奥斯汀皮耶州立|咖啡·原声6
+https://pul-tenm.gkykp.com/live/sd-2-3951657.m3u8?txSecret=7d8cc60e4c7b89665fdd5eb2357352df&txTime=6B15F9D0
+#EXTINF:-1 group-title="足球",【足球】哥伦甲 卡利体育会 vs 卡利美洲|咖啡·原声1
+https://pul-tenm.gkykp.com/live/sd-1-4674957.m3u8?txSecret=f3e3669ad32de2bc41b6c7f2ea03c65d&txTime=6B15F9D0
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 马萨诸塞罗威尔分校 vs 波士顿学院|咖啡·原声5
+https://pul-tenm.gkykp.com/live/sd-2-3953912.m3u8?txSecret=3f84a0fb3f11707ceb7fc8cc7faf3dcc&txTime=6B15F9D0
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 肯特州立大学 vs 托莱多大学|咖啡·原声7
+https://pul-tenm.gkykp.com/live/sd-2-3951745.m3u8?txSecret=34339634d9726239404fc703bbd04add&txTime=6B15F9D0
