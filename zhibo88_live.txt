@@ -1,8 +1,14 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-08 23:14:22, 5 matches, 7 channels
-【足球】国际友谊 波多黎各U16 vs 巴拿马U16|线路Q1,https://hello.ooo0ooo.top/live/4675149.m3u8
-【足球】哥伦乙 卡塔根纳 vs 恩维加多|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4674511.m3u8?auth_key=1796771660-0-0-a32b6833f15c3caf80e41e6bfd426a0f
-【足球】秘鲁甲 秘鲁体育大学 vs 利马联盟|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4676095.m3u8?auth_key=1796771661-0-0-a073f1be17bb84afec77b26e4cba5b68
+# 88zhibo+guazi+kafei live, updated 2026-12-08 23:34:11, 10 matches, 13 channels
+【篮球】NCAA 休斯顿大学 vs 阿拉巴马大学|线路Q1,https://hello.ooo0ooo.top/live/3951994.m3u8
+【篮球】NCAA 圣约翰大学 vs 瓦格纳大学|线路Q1,https://hello.ooo0ooo.top/live/3952344.m3u8
+【足球】阿后备 CA塔勒瑞斯后备队 vs 博卡青年后备队|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4676190.m3u8?auth_key=1796772848-0-0-e87a9fddebd4d742626269bc8f519f79
+【足球】哥伦乙 卡塔根纳 vs 恩维加多|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4674511.m3u8?auth_key=1796772849-0-0-8d9cd7d304a6ac5c4d608343e5fafb51
+【足球】秘鲁甲 秘鲁体育大学 vs 利马联盟|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4676095.m3u8?auth_key=1796772850-0-0-53d240530d60855d82f01632377304f9
+【篮球】巴西甲 奥萨斯科 vs 尤尼奥科林蒂安|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3939549.m3u8?auth_key=1796772850-0-0-fa6b343880f24e71427dba3454f4500f
 【足球】秘鲁甲 秘鲁体育大学 vs 利马联盟|咖啡·直播1,https://hello.ooo0ooo.top/live/4676095.m3u8
+【篮球】NCAA 阿拉巴马大学 vs 休斯顿大学|咖啡·直播13,https://hello.ooo0ooo.top/live/3951994.m3u8
 【足球】哥伦乙 卡塔根纳 vs 恩维加多|咖啡·直播11,https://hello.ooo0ooo.top/live/4674511.m3u8
-【足球】哥伦乙 卡塔根纳 vs 恩维加多|咖啡·原声2,https://pul-tenm.gkykp.com/live/sd-1-4674511.m3u8?txSecret=9167804c9d178e61d8ff714b52689af5&txTime=6B19E040
-【足球】秘鲁甲 秘鲁体育大学 vs 利马联盟|咖啡·原声3,https://pul-tenm.gkykp.com/live/sd-1-4676095.m3u8?txSecret=dc4a94d4798c92e07d6d403893299f32&txTime=6B19E040
+【足球】巴西甲 奥萨斯科 vs 尤尼奥科林蒂安|咖啡·直播4,https://hello.ooo0ooo.top/live/3939549.m3u8
+【足球】哥伦乙 卡塔根纳 vs 恩维加多|咖啡·原声2,https://pul-tenm.gkykp.com/live/sd-1-4674511.m3u8?txSecret=a22a2d9b429d95694e3e89ba9894ed4a&txTime=6B19E568
+【足球】巴西甲 奥萨斯科 vs 尤尼奥科林蒂安|咖啡·原声4,https://pul-tenm.gkykp.com/live/sd-2-3939549.m3u8?txSecret=d89b62266d3210dee03c28f32d7530fa&txTime=6B19E568
+【足球】秘鲁甲 秘鲁体育大学 vs 利马联盟|咖啡·原声3,https://pul-tenm.gkykp.com/live/sd-1-4676095.m3u8?txSecret=2f62e4adf43d59dc6b00491886694296&txTime=6B19E568
