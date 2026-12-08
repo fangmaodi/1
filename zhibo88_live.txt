@@ -1,19 +1,8 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-08 03:54:11, 9 matches, 18 channels
-【篮球】NBA 鹈鹕 vs 勇士|线路T1,https://pul-tenm.gkykp.com/live/hd-en-2-3962050.m3u8?txSecret=f8f7cb7fe1d2acf6ccfac820138eff4f&txTime=6B189280
-【篮球】NBA 鹈鹕 vs 勇士|线路Q1,https://hello.ooo0ooo.top/live/3962050.m3u8
-【篮球】NBA 鹈鹕 vs 勇士|腾讯超清4,https://www.rtmpcdn.com/live/qq4.m3u8
-【篮球】NBA 鹈鹕 vs 勇士|线路X1,https://www.rtmpcdn.com/live/110ca89a-6097-4de5-b24f-594611c499f5.m3u8
-【篮球】NBA 鹈鹕 vs 勇士|原声直播1,https://www.rtmpcdn.com/live/09186048-6ab1-4239-9796-606153c0eeb5.m3u8
-【篮球】NBA 公牛 vs 篮网|线路T1,https://pul-tenm.gkykp.com/live/hd-en-2-3962045.m3u8?txSecret=b4ed3370845b5891a21b5d0d6279cf71&txTime=6B189280
-【篮球】NBA 公牛 vs 篮网|腾讯超清3,https://www.rtmpcdn.com/live/qq3.m3u8
-【篮球】NBA 公牛 vs 篮网|线路X1,https://www.rtmpcdn.com/live/eb3d35a0-0d41-4fcf-ab91-937407ce3c7f.m3u8
-【篮球】NBA 公牛 vs 篮网|原声直播1,https://www.rtmpcdn.com/live/ef823809-41fe-4417-883e-4a850beb6abd.m3u8
-【篮球】NBA 公牛 vs 篮网|线路Q1,https://hello.ooo0ooo.top/live/3962045.m3u8
-【篮球】NCAA 密西西比大学 vs 威廉玛丽大学|线路Q1,https://hello.ooo0ooo.top/live/3952651.m3u8
+# 88zhibo+guazi+kafei live, updated 2026-12-08 04:14:10, 6 matches, 7 channels
 【篮球】NCAA 蒙大拿州立大学 vs 西海岸浸信|线路Q1,https://hello.ooo0ooo.top/live/3953666.m3u8
 【篮球】NCAA 俄克拉荷马大学 vs 阿拉巴马州立大学|线路Q1,https://hello.ooo0ooo.top/live/3952521.m3u8
 【篮球】NCAA 俄克拉荷马大学 vs 阿拉巴马州立大学|线路T1,https://pul-tenm.gkykp.com/live/sd-2-3952521.m3u8?txSecret=4c30e2d76e2847b9cf7126150c28e9ca&txTime=6B18B5A8
-【篮球】NCAA 俄克拉荷马大学 vs 阿拉巴马州立大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3952521.m3u8?auth_key=1796702050-0-0-e4bb03423fde0900870825f89b87c432
-【篮球】中台大专联 台北市立大学 vs 台钢科技大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960881.m3u8?auth_key=1796702050-0-0-144d71ff27d3b20131365536359dbf27
+【篮球】中台大专联 台北市立大学 vs 台钢科技大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960881.m3u8?auth_key=1796703248-0-0-ec140de4b725a97f0f25611d8cbb1f75
+【篮球】韩发展联 釜山宙斯盾后备 vs 尚武二队|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3963512.m3u8?auth_key=1796703249-0-0-344a1c021fa016cdd2b9d060c4adf90d
 【篮球】NCAA 阿拉巴马州立大学 vs 俄克拉荷马大学|咖啡·直播3,https://hello.ooo0ooo.top/live/3952521.m3u8
-【篮球】NCAA 阿拉巴马州立大学 vs 俄克拉荷马大学|咖啡·原声7,https://pul-tenm.gkykp.com/live/sd-2-3952521.m3u8?txSecret=f72f7535e12b8c687b6e48624a8da274&txTime=6B18D060
+【篮球】NCAA 阿拉巴马州立大学 vs 俄克拉荷马大学|咖啡·原声7,https://pul-tenm.gkykp.com/live/sd-2-3952521.m3u8?txSecret=d243050bd825d578317b8b7d6d67a4b6&txTime=6B18D510
