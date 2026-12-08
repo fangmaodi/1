@@ -1,9 +1,7 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 蒙大拿州立大学 vs 西海岸浸信|线路Q1
-https://hello.ooo0ooo.top/live/3953666.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 俄克拉荷马大学 vs 阿拉巴马州立大学|线路Q1
-https://hello.ooo0ooo.top/live/3952521.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 俄克拉荷马大学 vs 阿拉巴马州立大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3952521.m3u8?txSecret=4c30e2d76e2847b9cf7126150c28e9ca&txTime=6B18B5A8
+#EXTINF:-1 group-title="足球",【足球】印度丙 尼罗卡 vs 卡纳塔卡启动|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4676835.m3u8?auth_key=1796706844-0-0-da2ea85a0d600127989a0b47bf727caa
 #EXTINF:-1 group-title="篮球",【篮球】韩发展联 釜山宙斯盾后备 vs 尚武二队|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963512.m3u8?auth_key=1796705646-0-0-2a5616b6869eff4674cf00a212bac51b
+https://pullgz721.qmuiw.com/live/sd-2-3963512.m3u8?auth_key=1796706868-0-0-22090e688025952cf090460a2645228f
+#EXTINF:-1 group-title="篮球",【篮球】中台大专联 辅仁大学 vs 中信学院|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3960882.m3u8?auth_key=1796706869-0-0-344764b7f2fb1f7d258e9765af368519
