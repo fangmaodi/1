@@ -1,16 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 佐治亚大学 vs 杜克大学|线路Q1
-https://hello.ooo0ooo.top/live/3953305.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 德保罗大学 vs 缅因大学|线路Q1
-https://hello.ooo0ooo.top/live/3953613.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 德保罗大学 vs 缅因大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3953613.m3u8?txSecret=44d76afecba7d639b430c2d0be8915c0&txTime=6B1A0DB8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 阿肯色大学 vs 奥克兰大学|线路Q1
-https://hello.ooo0ooo.top/live/3951734.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA发展联盟 撕裂之城混音 vs 科切拉谷湖人|线路Q1
-https://hello.ooo0ooo.top/live/3958721.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA发展联盟 撕裂之城混音 vs 科切拉谷湖人|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3958721.m3u8?txSecret=97875ed174eafba092912c7f40db7a93&txTime=6B1A1538
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|线路D1
 https://hello.ooo0ooo.top/live/3963278.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|线路T1
@@ -33,37 +21,17 @@ https://hello.ooo0ooo.top/live/3953699.m3u8
 https://hello.ooo0ooo.top/live/3953344.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 亚利桑那州立大学 vs 莫瑟尔|线路T1
 https://pul-tenm.gkykp.com/live/sd-2-3952798.m3u8?txSecret=65b001fbb9772c6bf0c0dbf8767986f4&txTime=6B1A1BC8
-#EXTINF:-1 group-title="足球",【足球】日女职 神户雌狮女足 vs 新潟天鹅女足|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4602939.m3u8?auth_key=1796792049-0-0-5430d218c72c015a2913436abc17663e
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3963278.m3u8?auth_key=1796792049-0-0-1292d7a4e187a6103828c95d07916954
+https://pullgz721.qmuiw.com/live/hd-zh-2-3963278.m3u8?auth_key=1796793247-0-0-3924ad987915f0089dfa2efc05326d73
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3963278.m3u8?auth_key=1796792049-0-0-bdd5ad321ddf4607ff442fad4ffaae37
+https://pullgz721.qmuiw.com/live/hd-en-2-3963278.m3u8?auth_key=1796793247-0-0-fedcdf81f701fd6054ddf7abbbe8a0fd
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963278.m3u8?auth_key=1796792049-0-0-45973292ccc5e7a79d4d3a9684bec913
-#EXTINF:-1 group-title="篮球",【篮球】WNCAA 南加州大学女篮 vs 格兰布林州立女篮|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963694.m3u8?auth_key=1796792050-0-0-b8b725c63b846b60d3b3a347b3bb0eb2
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 亚利桑那州立大学 vs 莫瑟尔|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952798.m3u8?auth_key=1796792050-0-0-5e18407de768d1748fc1302200c47dcc
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 华盛顿大学 vs 南犹他大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3953699.m3u8?auth_key=1796792050-0-0-f6a4baedf4197976c3731ec0c706bc0f
+https://pullgz721.qmuiw.com/live/sd-2-3963278.m3u8?auth_key=1796793247-0-0-4bf737f8f811de7a69dc5de099839c9e
 #EXTINF:-1 group-title="篮球",【篮球】韩发展联 首尔SK骑士后备 vs 尚武二队|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963656.m3u8?auth_key=1796792051-0-0-8d1c0b3fc31c1d3bf1a5bb653900e4f0
+https://pullgz721.qmuiw.com/live/sd-2-3963656.m3u8?auth_key=1796793247-0-0-43762891d073f3f8cdcf6ab4db0ccc09
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 灰熊|咖啡·中文解说16
 https://hdl4.hzzdkj.cn/live/35531012.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 灰熊|咖啡·直播6
 https://hello.ooo0ooo.top/live/3963278.m3u8
-#EXTINF:-1 group-title="足球",【足球】日女联 神户雌狮女足 vs 新潟天鹅女足|咖啡·直播1
-https://hello.ooo0ooo.top/live/4602939.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 莫瑟尔 vs 亚利桑那州立大学|咖啡·直播3
-https://hello.ooo0ooo.top/live/3952798.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南犹他大学 vs 华盛顿大学|咖啡·直播13
-https://hello.ooo0ooo.top/live/3953699.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 灰熊|咖啡·原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3963278.m3u8?txSecret=d4470182838e85d598ea92e83a262e74&txTime=6B1A2FF0
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 莫瑟尔 vs 亚利桑那州立大学|咖啡·原声10
-https://pul-tenm.gkykp.com/live/sd-2-3952798.m3u8?txSecret=06ac971a0998d461125fe112ad44ee4c&txTime=6B1A2FF0
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南犹他大学 vs 华盛顿大学|咖啡·原声9
-https://pul-tenm.gkykp.com/live/sd-2-3953699.m3u8?txSecret=d595b2ae4fc64ad7b3277cea259be821&txTime=6B1A2FF0
-#EXTINF:-1 group-title="足球",【足球】日女联 神户雌狮女足 vs 新潟天鹅女足|咖啡·原声5
-https://pul-tenm.gkykp.com/live/sd-1-4602939.m3u8?txSecret=ecc4d04956f31044d586eb6a93e4d7d7&txTime=6B1A2FF0
+https://pul-tenm.gkykp.com/live/hd-en-2-3963278.m3u8?txSecret=741380f86194d6c083fb075a7fcf30b6&txTime=6B1A34A0
