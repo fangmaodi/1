@@ -27,6 +27,25 @@
 #   A Guazi failure must never break the 88zhibo output: the whole section is
 #   fail-soft and only ever adds channels.
 
+# Site 3: Kafei live API https://kafeizhibo.cc/api/v1/archor
+#   list:   GET, returns {"data": [{title, name, match_id, stream_url}]}
+#           stream_url is a direct m3u8; no auth params.
+
+# Site 4: 9580 Kanqiu https://www.9580.cc/
+#   list:   GET /api/matches.php?t=<ms> (Referer: homepage)
+#           -> {"ok":true,"updated":"...","count":N,"matches":[
+#               {id, league, home, away, start, end, sport, score,
+#                lines:[{name, url, type}]}]}
+#           start/end are Beijing wall-clock times ("YYYY-MM-DD HH:MM",
+#           end with seconds). No status field: the site itself treats a
+#           match as live when start <= now < end (earlyMinutes is 0 in
+#           config.js), so the same window rule is used here.
+#   lines:  line 1 is a plain m3u8 on hello.ooo0ooo.top (no params);
+#           some matches add a second line on pul-tenm.gkykp.com with
+#           txSecret/txTime query params, re-signed on every API call
+#           (txTime is about 24h ahead of fetch time), so re-run to refresh.
+#   A 9580 failure must never break the other sources: fail-soft, adds only.
+
 # Output: txt (name,url per line, TVBox live format) and m3u.
 
 # Usage:
@@ -35,6 +54,7 @@
 
 import argparse
 import base64
+import calendar
 import gzip
 import json
 import re
@@ -51,6 +71,7 @@ BASKETBALL_LEAGUES = ("NBA", "CBA", "NCAA", "WNBA", "NBL", "韩篮", "澳篮", "
 
 GUAZI_API = "https://api.46d5umpk.com"
 KAFEI_API = "https://kafeizhibo.cc/api/v1/archor"
+KX9580_API = "https://www.9580.cc/api/matches.php"
 GUAZI_KEY = b"KANGEQIU@8868!~."
 GUAZI_IV = b"0200010900030207"
 GUAZI_HEADERS = {
@@ -405,6 +426,66 @@ def kf_fetch_live():
     return len(matches), channels
 
 
+def kx9580_fetch_live(all_lines):
+    """Return (live_match_count, [(sport, name, url), ...]) for live matches."""
+    raw = http_get(KX9580_API + "?t=%d" % int(time.time() * 1000),
+                   referer="https://www.9580.cc/")
+    data = json.loads(raw.decode("utf-8", "replace"))
+    if not data.get("ok"):
+        raise ValueError("9580 api ok=%s" % data.get("ok"))
+    items = data.get("matches") or []
+    now_bj = time.time() + 8 * 3600
+    live = []
+    for m in items:
+        start = _bj_epoch(m.get("start"))
+        end = _bj_epoch(m.get("end"))
+        if start is None:
+            continue
+        if end is None:
+            end = start + 150 * 60
+        if not (start <= now_bj < end):
+            continue
+        home = clean_name(m.get("home"))
+        away = clean_name(m.get("away"))
+        if not home or not away:
+            continue
+        sport = "篮球" if m.get("sport") == "basketball" else "足球"
+        title = clean_name("%s %s vs %s" % (m.get("league") or "", home, away))
+        live.append((sport, title, m.get("lines") or []))
+    print("9580 live matches: %d (of %d listed)" % (len(live), len(items)))
+    channels = []
+    for sport, title, lines in live:
+        cands = []
+        seen_urls = set()
+        for ln in lines:
+            url = (ln.get("url") or "").strip()
+            if not url.startswith("http") or ".m3u8" not in url:
+                continue
+            if url in seen_urls:
+                continue
+            seen_urls.add(url)
+            cands.append((clean_name(ln.get("name") or "线路"), url))
+        if not cands:
+            print("9580 no lines (%s)" % title, file=sys.stderr)
+            continue
+        use = cands if all_lines else cands[:1]
+        for lname, url in use:
+            channels.append((sport, "【%s】%s|9580·%s" % (sport, title, lname), url))
+    return len(live), channels
+
+
+def _bj_epoch(s):
+    if not s:
+        return None
+    s = str(s).strip()
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M"):
+        try:
+            return calendar.timegm(time.strptime(s, fmt))
+        except Exception:
+            continue
+    return None
+
+
 # --- main ---
 
 def main():
@@ -484,6 +565,14 @@ def main():
     except Exception as e:
         print("kafei section failed: %s" % e, file=sys.stderr)
 
+    kx_count = 0
+    try:
+        kx_count, kx_channels = kx9580_fetch_live(args.all_lines)
+        for sport, name, url in kx_channels:
+            channels.append((sport, name, url))
+    except Exception as e:
+        print("9580 section failed: %s" % e, file=sys.stderr)
+
     ok = 0
     verified = {}
     if args.verify:
@@ -500,10 +589,10 @@ def main():
         keep = [(g, n, u) for g, n, u in channels if verified.get(u)]
     else:
         keep = list(channels)
-    total_matches = len(matches) + gz_count + kf_count
+    total_matches = len(matches) + gz_count + kf_count + kx_count
     if args.out_txt:
         with open(args.out_txt, "w", encoding="utf-8") as f:
-            f.write("# 88zhibo+guazi+kafei live, updated %s, %d matches, %d channels\n" % (stamp, total_matches, len(keep)))
+            f.write("# 88zhibo+guazi+kafei+9580 live, updated %s, %d matches, %d channels\n" % (stamp, total_matches, len(keep)))
             for _g, name, url in keep:
                 f.write("%s,%s\n" % (name, url))
     if args.out_m3u:
@@ -512,8 +601,8 @@ def main():
             for g, name, url in keep:
                 f.write('#EXTINF:-1 group-title="%s",%s\n%s\n' % (g, name, url))
 
-    print("matches: %d (88zhibo %d + guazi %d + kafei %d), channels: %d, verified OK: %d/%d, steam368 skipped: %d"
-          % (total_matches, len(matches), gz_count, kf_count, len(channels), ok, len(channels), skipped_steam))
+    print("matches: %d (88zhibo %d + guazi %d + kafei %d + 9580 %d), channels: %d, verified OK: %d/%d, steam368 skipped: %d"
+          % (total_matches, len(matches), gz_count, kf_count, kx_count, len(channels), ok, len(channels), skipped_steam))
     return 0 if channels else 1
 
 
