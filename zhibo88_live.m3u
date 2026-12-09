@@ -1,213 +1,291 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="足球",【足球】欧青联 凯拉特U19 vs 赫拉德茨克拉洛韦U19|线路Q1
-https://hello.ooo0ooo.top/live/4670590.m3u8
-#EXTINF:-1 group-title="足球",【足球】韩K联 首尔衣恋 vs 光州市民|线路D1
-https://hello.ooo0ooo.top/live/4676374.m3u8
-#EXTINF:-1 group-title="足球",【足球】韩K联 首尔衣恋 vs 光州市民|线路X1
-https://www.rtmpcdn.com/live/8314525f-168f-4fce-8db9-334ed70b0d47.m3u8
-#EXTINF:-1 group-title="足球",【足球】韩K联 首尔衣恋 vs 光州市民|原声直播1
-https://www.rtmpcdn.com/live/5ec5e27f-79b7-467f-88ca-7f2dad2f221d.m3u8
-#EXTINF:-1 group-title="足球",【足球】韩K联 首尔衣恋 vs 光州市民|线路T1
-https://pul-tenm.gkykp.com/live/sd-1-4676374.m3u8?txSecret=e6a5b667bb33204bacee929493999a0b&txTime=6B1A85B8
-#EXTINF:-1 group-title="足球",【足球】欧青联 超级星U19 vs 华沙莱吉亚U19|线路Q1
-https://hello.ooo0ooo.top/live/4672491.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】中国篮球发展联赛 山西汾酒股份后备队 vs 山东高速后备队|线路Q1
 https://hello.ooo0ooo.top/live/3962862.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】WCBA 江苏南钢 vs 山东赤水河酒|线路T1
 https://pul-tenm.gkykp.com/live/sd-2-3958943.m3u8?txSecret=34b52b9d7848046deddbac348e5f3627&txTime=6B1A85B8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 江苏南钢 vs 山东赤水河酒|线路Q1
+https://hello.ooo0ooo.top/live/3958943.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 江苏南钢 vs 山东赤水河酒|线路X1
+https://www.rtmpcdn.com/live/5e812f5b-c439-4ace-a0e1-2b3dadd13d2d.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 江苏南钢 vs 山东赤水河酒|原声直播1
+https://www.rtmpcdn.com/live/1508c511-a462-408f-a82c-470201b726fa.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 豫光金铅 vs 大连文体旅|线路Q1
+https://hello.ooo0ooo.top/live/3958944.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 豫光金铅 vs 大连文体旅|线路X1
+https://www.rtmpcdn.com/live/fd25ce63-2df0-4886-a610-3d5aa672239b.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】WCBA 四川远达美乐 vs 山西竹叶青酒|线路T1
 https://pul-tenm.gkykp.com/live/sd-2-3958945.m3u8?txSecret=ac0b0c9d2a9b446052356ce13cd56573&txTime=6B1A85B8
-#EXTINF:-1 group-title="足球",【足球】天皇杯 大阪钢巴 vs 浦和红钻|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4659015.m3u8?auth_key=1796815244-0-0-455e62e6768556ead720de3010818e56
-#EXTINF:-1 group-title="足球",【足球】天皇杯 町田泽维亚 vs 东京绿茵|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4659013.m3u8?auth_key=1796815244-0-0-28eded85cde85fb678210227cee0abf0
-#EXTINF:-1 group-title="足球",【足球】韩K联 首尔衣恋 vs 光州FC|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4676374.m3u8?auth_key=1796815245-0-0-4a5741b732bbfeafed5de1579dca394f
-#EXTINF:-1 group-title="足球",【足球】乌兹超 特尔梅兹 vs 缔造者|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4676729.m3u8?auth_key=1796815245-0-0-ea8bddf409384fc120e95f3fb431c49d
-#EXTINF:-1 group-title="足球",【足球】阿塞甲 卡云艾夫拉克 vs 古萨尔|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4643242.m3u8?auth_key=1796815246-0-0-234506cb1e4c4ad3fbe722b2dc4d54a4
-#EXTINF:-1 group-title="足球",【足球】阿塞甲 明盖恰韦尔 vs 萨拜FC|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4643244.m3u8?auth_key=1796815246-0-0-12e28890f007a90351d7b9e63cd62623
-#EXTINF:-1 group-title="足球",【足球】天皇杯 柏太阳神 vs 冈山绿雉|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4659014.m3u8?auth_key=1796815247-0-0-14da4c851c3a645a7b16b47a9dd4eeb1
-#EXTINF:-1 group-title="足球",【足球】天皇杯 川崎前锋 vs 横滨水手|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4659016.m3u8?auth_key=1796815247-0-0-7db9f7b5fb3b3adf3c33dbeff3b89104
-#EXTINF:-1 group-title="足球",【足球】天皇杯 鹿岛鹿角 vs 大阪樱花|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4659018.m3u8?auth_key=1796815248-0-0-0e8c5c287cd7a848cd15f27a9f3e8047
-#EXTINF:-1 group-title="足球",【足球】天皇杯 横滨FC vs FC东京|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4659019.m3u8?auth_key=1796815248-0-0-efc298f2dcb62d81c16e91626da87977
-#EXTINF:-1 group-title="足球",【足球】天皇杯 神户胜利船 vs 清水心跳|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4659020.m3u8?auth_key=1796815249-0-0-d3d747913669698fcadf0b58e51aceb5
-#EXTINF:-1 group-title="篮球",【篮球】菲州长杯 基尼巴国王 vs 菲律宾电信TNT|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3960514.m3u8?auth_key=1796815249-0-0-a5a32f676d37798f8a5ef7503059cac9
-#EXTINF:-1 group-title="篮球",【篮球】VTB联赛 海参崴迪纳摩 vs MBA莫斯科|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3936464.m3u8?auth_key=1796815250-0-0-c5a49fd9a8fe6c465f7e4dcd84bdab95
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 东京地球之友 vs 岩手大公牛|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3935468.m3u8?auth_key=1796815250-0-0-321abee6746576c1c0ca1fe434a9865e
-#EXTINF:-1 group-title="篮球",【篮球】TAT联赛 琅勃拉邦世界遗产城市 vs 泰国暹罗风暴|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963595.m3u8?auth_key=1796815251-0-0-c29781157a89b55a409ab1be8b3cb0af
-#EXTINF:-1 group-title="篮球",【篮球】韩女甲 BNK釜山萨姆女篮 vs 富川KEB女篮|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3946170.m3u8?auth_key=1796815251-0-0-c676b4969a93a3a3db36d66048a7a458
-#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 首尔三星雷电 vs 釜山宙斯盾|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3933446.m3u8?auth_key=1796815252-0-0-4def4dfe50c9465aacbde5d0ddee755e
-#EXTINF:-1 group-title="篮球",【篮球】CBDL 浙江浙商证券后备队 vs 浙江稠州银行后备队|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962860.m3u8?auth_key=1796815252-0-0-99cee3379b5374e7a52f1990e66015c1
-#EXTINF:-1 group-title="篮球",【篮球】CBDL 吉林长白山恩都里后备队 vs 辽宁本钢后备队|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962861.m3u8?auth_key=1796815253-0-0-4ced4380d02966ccacc93348cccc3e9d
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 熊本火山 vs 东京八王子市火车|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3934871.m3u8?auth_key=1796815253-0-0-187b48fcf7cc2d85916ed5bf72a34a41
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 德岛甘巴罗斯 vs 静冈顶点|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3934990.m3u8?auth_key=1796815254-0-0-bbb45efd7e05e580b97b61624da8574e
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 金泽武士团 vs 爱媛维京人|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3935020.m3u8?auth_key=1796815254-0-0-b1ddc7fa8032fc2d5804dd52227afc79
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 横滨卓越 vs 福冈新锐|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3934691.m3u8?auth_key=1796815255-0-0-2a42cadbad4d62aad3c69f88b43ad845
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 名古屋战鹰 vs 越谷阿尔法|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3934721.m3u8?auth_key=1796815255-0-0-cc99ee725c8ed4a054c15b456ca9c76a
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 山形飞龙 vs 福井吹风|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3934841.m3u8?auth_key=1796815256-0-0-d33e37448642bf24a3e72fefa9989df6
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 立川骰子 vs 东京联合|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3935139.m3u8?auth_key=1796815256-0-0-eb82eed918d477f51de8afe72ec7e0de
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 香川五箭 vs 冈山三环|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3935169.m3u8?auth_key=1796815257-0-0-91e7c61b8b26ef1b6ba024337a846d48
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 埼玉野马 vs 岐阜猛扑|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3935288.m3u8?auth_key=1796815257-0-0-b97979445532298c16ec9602420a384a
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 青森热力 vs 鹿儿岛列布尼斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3935318.m3u8?auth_key=1796815258-0-0-44a184e5bedee3657f1627660cbc4dec
-#EXTINF:-1 group-title="篮球",【篮球】日篮甲 新潟天鹅 vs 奈良雄心|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3935438.m3u8?auth_key=1796815258-0-0-306ac25e61aa32a2d2b2097969f21677
-#EXTINF:-1 group-title="篮球",【篮球】东亚超 高阳索诺天枪 vs 东京电击|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963596.m3u8?auth_key=1796815259-0-0-6dfaeeb2d0471a3830b03e9b606e47a2
-#EXTINF:-1 group-title="足球",【足球】天皇杯 町田泽维亚 vs 东京绿茵|咖啡·直播17
-https://hello.ooo0ooo.top/live/4659013.m3u8
-#EXTINF:-1 group-title="足球",【足球】天皇杯 川崎前锋 vs 横滨水手|咖啡·直播24
-https://hello.ooo0ooo.top/live/4659016.m3u8
-#EXTINF:-1 group-title="足球",【足球】波兰杯 斯亚卡 vs 斯塔泽舒夫|咖啡·直播1
-https://hello.ooo0ooo.top/live/4666183.m3u8
-#EXTINF:-1 group-title="足球",【足球】天皇杯 鹿岛鹿角 vs 大阪樱花|咖啡·直播58
-https://hello.ooo0ooo.top/live/4659018.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 四川远达美乐 vs 山西竹叶青酒|线路Q1
+https://hello.ooo0ooo.top/live/3958945.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 四川远达美乐 vs 山西竹叶青酒|线路X1
+https://www.rtmpcdn.com/live/3bf6308a-11dd-4425-89c2-74779d05c23e.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 四川远达美乐 vs 山西竹叶青酒|原声直播1
+https://www.rtmpcdn.com/live/392052c5-4beb-4e8e-952c-bd77b738df46.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】中国篮球发展联赛 深圳马可波罗后备队 vs 广东东阳光后备队|线路Q1
+https://hello.ooo0ooo.top/live/3962863.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 山西汾酒 vs 四川丰谷|线路C4
+https://rrty-sound.hunbiad.cn/rrty/sd-2-3958945_gqzm.m3u8?auth_key=1796819074-0-0-0c49069d9f21de923c13f948d4d04ed4
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 大连英博 vs 河南队|线路C5
+https://rrty-sound.hunbiad.cn/rrty/sd-2-3958944_gqzm.m3u8?auth_key=1796819137-0-0-ad3884f1eb4ab54d31e782f54429d72c
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 山东高速 vs 江苏肯帝亚|线路C4
+https://rrty-sound.hunbiad.cn/rrty/sd-2-3958943_gqzm.m3u8?auth_key=1796820033-0-0-ae7216ca2328be147f065cd3df51b772
+#EXTINF:-1 group-title="篮球",【篮球】CBA 浙江稠州金租 vs 宁波町渥|线路Q1
+https://hello.ooo0ooo.top/live/3941140.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 浙江稠州金租 vs 宁波町渥|线路migu
+https://www.rtmpcdn.com/live/migu1.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 浙江稠州金租 vs 宁波町渥|线路X1
+https://www.rtmpcdn.com/live/08250588-690c-4777-9482-2ab574ea84eb.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 浙江稠州金租 vs 宁波町渥|线路T1
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941140.m3u8?txSecret=4e7de9df1f17a269dc1383ee39e72c08&txTime=6B1A85B8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 浙江稠州金租 vs 宁波町渥|原声直播1
+https://www.rtmpcdn.com/live/1fb37232-51c5-40c4-82d8-d3a85e261604.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 浙江稠州金租 vs 宁波町渥|线路C4
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941140_gqzm.m3u8?auth_key=1796819399-0-0-2ed96d382177a699094939299d569fad
+#EXTINF:-1 group-title="篮球",【篮球】CBA 上海久事 vs 山西汾酒|线路Q1
+https://hello.ooo0ooo.top/live/3941145.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 上海久事 vs 山西汾酒|线路T1
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941145.m3u8?txSecret=9e202dc1d218e19ffd0ef16880412366&txTime=6B1A85B8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 上海久事 vs 山西汾酒|线路migu
+https://www.rtmpcdn.com/live/migu6.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 上海久事 vs 山西汾酒|线路X1
+https://www.rtmpcdn.com/live/e9dbe1af-c2b1-49dc-91b1-bda112bfa8f1.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 上海久事 vs 山西汾酒|原声直播1
+https://www.rtmpcdn.com/live/e26d4c8a-056a-4305-afcc-28671a973af5.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 上海久事 vs 山西汾酒|线路C4
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941145_gqzm.m3u8?auth_key=1796819219-0-0-c2cfd77de2d65cb64f4316f13fd0bbd2
+#EXTINF:-1 group-title="篮球",【篮球】CBA 四川丰谷 vs 广东东阳光|线路Q1
+https://hello.ooo0ooo.top/live/3941146.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 四川丰谷 vs 广东东阳光|线路T1
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941146.m3u8?txSecret=76dbed8369501fa8df286f28b0bcbe83&txTime=6B1A85B8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 四川丰谷 vs 广东东阳光|线路migu
+https://www.rtmpcdn.com/live/migu7.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 四川丰谷 vs 广东东阳光|线路X1
+https://www.rtmpcdn.com/live/831fb06c-6b7c-4524-a423-3f9aceb9e36f.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 四川丰谷 vs 广东东阳光|原声直播1
+https://www.rtmpcdn.com/live/3b626429-12f0-4011-9f02-e2e538c82256.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 四川丰谷 vs 广东东阳光|线路C4
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941146_gqzm.m3u8?auth_key=1796819086-0-0-dc7dbef2045e5909653b5a4f575eb8dc
+#EXTINF:-1 group-title="篮球",【篮球】CBA 北京控股 vs 福建晋江|线路Q1
+https://hello.ooo0ooo.top/live/3941142.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 北京控股 vs 福建晋江|线路T1
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941142.m3u8?txSecret=d58df0a2eee8ccd061f173fc8bc0e21c&txTime=6B1A85B8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 北京控股 vs 福建晋江|线路migu
+https://www.rtmpcdn.com/live/migu3.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 北京控股 vs 福建晋江|线路X1
+https://www.rtmpcdn.com/live/39a52815-7bad-4962-98eb-a9b5d5d2a261.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 北京控股 vs 福建晋江|原声直播1
+https://www.rtmpcdn.com/live/3201eddd-0863-4250-9bb5-121cda5e1909.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 北京控股 vs 福建晋江|线路C4
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941142_gqzm.m3u8?auth_key=1796819096-0-0-5430f8e93f306e6c22bcc81ce5f39b87
+#EXTINF:-1 group-title="篮球",【篮球】CBA 青岛国信 vs 南京头排苏酒|线路Q1
+https://hello.ooo0ooo.top/live/3941144.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 青岛国信 vs 南京头排苏酒|线路T1
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941144.m3u8?txSecret=78d32254952edb041f31177bfbfd4e5e&txTime=6B1A85B8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 青岛国信 vs 南京头排苏酒|线路migu
+https://www.rtmpcdn.com/live/migu5.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 青岛国信 vs 南京头排苏酒|线路X1
+https://www.rtmpcdn.com/live/e6d2e1f1-a990-44dc-ae38-79b051cff72f.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 青岛国信 vs 南京头排苏酒|原声直播1
+https://www.rtmpcdn.com/live/d97cfe30-4553-410f-8c52-01d608b928f4.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 青岛国信 vs 南京头排苏酒|线路C4
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941144_gqzm.m3u8?auth_key=1796819189-0-0-dc9fd7b8c070e64e4613a32aaba87097
+#EXTINF:-1 group-title="篮球",【篮球】CBA 广州 vs 新疆伊力特|线路Q1
+https://hello.ooo0ooo.top/live/3941143.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 广州 vs 新疆伊力特|线路T1
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941143.m3u8?txSecret=9dd399119b34d6763a5085415d20a125&txTime=6B1A85B8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 广州 vs 新疆伊力特|线路migu
+https://www.rtmpcdn.com/live/migu4.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 广州 vs 新疆伊力特|线路X1
+https://www.rtmpcdn.com/live/bf90d258-793b-49fb-ace6-2f24fb7bf6e5.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 广州 vs 新疆伊力特|原声直播1
+https://www.rtmpcdn.com/live/a8df33cc-c232-42ab-9008-03734db930e8.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 广州 vs 新疆伊力特|线路C4
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941143_gqzm.m3u8?auth_key=1796819087-0-0-b8412fde6411f4445300eafd565f174e
+#EXTINF:-1 group-title="篮球",【篮球】CBA 深圳 vs 江苏肯帝亚|线路Q1
+https://hello.ooo0ooo.top/live/3941141.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 深圳 vs 江苏肯帝亚|线路migu
+https://www.rtmpcdn.com/live/migu2.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 深圳 vs 江苏肯帝亚|线路X1
+https://www.rtmpcdn.com/live/35fa399c-a9df-48fe-b375-0ca6600e205b.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 深圳 vs 江苏肯帝亚|线路T1
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941141.m3u8?txSecret=a88eff2a2060e7395437140012b69eeb&txTime=6B1A85B8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 深圳 vs 江苏肯帝亚|原声直播1
+https://www.rtmpcdn.com/live/4c3698c0-da73-47d6-9453-c130dd29b00e.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 深圳 vs 江苏肯帝亚|线路C4
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941141_gqzm.m3u8?auth_key=1796820186-0-0-51384f57bbcef80adb754c11b5d01525
+#EXTINF:-1 group-title="足球",【足球】欧青联 布拉迪斯拉发U19 vs 顿涅茨克矿工U19|线路Q1
+https://hello.ooo0ooo.top/live/4638871.m3u8
+#EXTINF:-1 group-title="足球",【足球】欧青联 皇家贝蒂斯U19 vs 科莫U19|线路Q1
+https://hello.ooo0ooo.top/live/4640012.m3u8
+#EXTINF:-1 group-title="足球",【足球】欧青联 贝尔格莱德红星U19 vs 萨尔茨堡U19|线路Q1
+https://hello.ooo0ooo.top/live/4670587.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】中国篮球发展联赛 福建晋江文旅后备队 vs 宁波富邦后备队|线路Q1
+https://hello.ooo0ooo.top/live/3962864.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】中国篮球发展联赛 北京首钢后备队 vs 天津先行者后备队|线路Q1
+https://hello.ooo0ooo.top/live/3962865.m3u8
+#EXTINF:-1 group-title="足球",【足球】欧青联 LASK林茨U19 vs 费内巴切U19|线路Q1
+https://hello.ooo0ooo.top/live/4638867.m3u8
+#EXTINF:-1 group-title="足球",【足球】欧青联 阿森纳U19 vs 皇家马德里U19|线路T1
+https://pul-tenm.gkykp.com/live/sd-1-4638865.m3u8?txSecret=61d2b1e6cf1cd2acde65ae25a108b4ac&txTime=6B1A8CC0
+#EXTINF:-1 group-title="足球",【足球】欧青联 阿森纳U19 vs 皇家马德里U19|线路Q1
+https://hello.ooo0ooo.top/live/4638865.m3u8
+#EXTINF:-1 group-title="足球",【足球】欧青联 多特蒙德U19 vs 国际米兰U19|线路Q1
+https://hello.ooo0ooo.top/live/4638866.m3u8
+#EXTINF:-1 group-title="足球",【足球】欧青联 朗斯U19 vs 博德闪耀U19|线路Q1
+https://hello.ooo0ooo.top/live/4638868.m3u8
+#EXTINF:-1 group-title="足球",【足球】泰联杯 宋卡 vs 北大年府|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4673700.m3u8?auth_key=1796821174-0-0-fdaf3723e87f18840625135bac8d80a7
+#EXTINF:-1 group-title="足球",【足球】葡U23 埃斯托里尔U23 vs 埃什特雷拉U23|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4609547.m3u8?auth_key=1796821174-0-0-1cb98a44ab58a3ff97f4056b36bffc2b
+#EXTINF:-1 group-title="足球",【足球】印度超 奥里萨 vs FC果阿|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4655885.m3u8?auth_key=1796821175-0-0-a5e12b3bd9be90870400f7bcacdbfcc1
+#EXTINF:-1 group-title="足球",【足球】东盟锦标 古晋城 vs 婆罗洲FC|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4561877.m3u8?auth_key=1796821175-0-0-60e91ff301afa2f4e4409466d6bbc873
+#EXTINF:-1 group-title="篮球",【篮球】东亚超 富邦勇士 vs 长崎维尔卡|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3963598.m3u8?auth_key=1796821176-0-0-5372da3770136f8d15a0c578faccc35d
+#EXTINF:-1 group-title="篮球",【篮球】菲州长杯 汇众光纤 vs 公路勇士|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3960516.m3u8?auth_key=1796821176-0-0-c13b3778e54e376f396a65fd23fd9e44
+#EXTINF:-1 group-title="篮球",【篮球】中NBL 湖北文旅 vs 江西大谦|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3960586.m3u8?auth_key=1796821176-0-0-7a72e41eebc5d8f8c5806f083ee66823
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 江苏南钢女篮 vs 山东赤水河酒女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3958943.m3u8?auth_key=1796821177-0-0-ff305617d4b93505b0503401a9e7bd3f
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 河南豫光金铅女篮 vs 大连文体旅女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3958944.m3u8?auth_key=1796821177-0-0-8370b3b49c5c6392b4ebcd2325531954
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 四川远达美乐女篮 vs 山西竹叶青酒女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3958945.m3u8?auth_key=1796821178-0-0-943c4a43dd54403c4e386dff98d3256c
+#EXTINF:-1 group-title="篮球",【篮球】CBA 浙江 vs 宁波|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3941140.m3u8?auth_key=1796821178-0-0-015d433da146cf8de0c3746c09a6ae06
+#EXTINF:-1 group-title="篮球",【篮球】CBA 浙江 vs 宁波|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3941140.m3u8?auth_key=1796821178-0-0-bd8f30c570eed1e1ab9cb788eab33054
+#EXTINF:-1 group-title="篮球",【篮球】CBA 深圳 vs 江苏|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3941141.m3u8?auth_key=1796821179-0-0-c55940c4da44c6eefff65b70de6c9743
+#EXTINF:-1 group-title="篮球",【篮球】CBA 深圳 vs 江苏|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3941141.m3u8?auth_key=1796821179-0-0-a5f94a5092114f081f2adb21ddc72089
+#EXTINF:-1 group-title="篮球",【篮球】CBA 北控 vs 福建|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3941142.m3u8?auth_key=1796821179-0-0-f9ab67242ebc866c6fdedd4f49a50745
+#EXTINF:-1 group-title="篮球",【篮球】CBA 北控 vs 福建|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3941142.m3u8?auth_key=1796821179-0-0-e2140a4af052ea92f0ca476444aafbfd
+#EXTINF:-1 group-title="篮球",【篮球】CBA 广州 vs 新疆|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3941143.m3u8?auth_key=1796821180-0-0-d28760b4a8bdc49fe9be9a5dfb6402f5
+#EXTINF:-1 group-title="篮球",【篮球】CBA 广州 vs 新疆|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3941143.m3u8?auth_key=1796821180-0-0-6883053486a429a14e7c7208647fd987
+#EXTINF:-1 group-title="篮球",【篮球】CBA 青岛 vs 同曦|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3941144.m3u8?auth_key=1796821180-0-0-3acfb24091868dd2d6d49b90dd42c205
+#EXTINF:-1 group-title="篮球",【篮球】CBA 青岛 vs 同曦|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3941144.m3u8?auth_key=1796821180-0-0-acbf5bf7a7be856b63d54a52a3ab54ec
+#EXTINF:-1 group-title="篮球",【篮球】CBA 上海 vs 山西|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3941145.m3u8?auth_key=1796821181-0-0-14eb7172afe0c996c3667ba4ae23ab54
+#EXTINF:-1 group-title="篮球",【篮球】CBA 上海 vs 山西|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3941145.m3u8?auth_key=1796821181-0-0-6cc0f4077980b064753fa7303b2f51de
+#EXTINF:-1 group-title="篮球",【篮球】CBA 四川 vs 广东|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3941146.m3u8?auth_key=1796821181-0-0-dd6d506b9586107990ee14b6aa152b87
+#EXTINF:-1 group-title="篮球",【篮球】CBA 四川 vs 广东|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3941146.m3u8?auth_key=1796821181-0-0-96522fd17567ccc9bab67d520e2730ef
+#EXTINF:-1 group-title="篮球",【篮球】TAT联赛 泰国黑南方巨兽龙 vs 澳门黑骑士|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3963708.m3u8?auth_key=1796821182-0-0-75df5173192c918bf5ecdcf91f64c08b
+#EXTINF:-1 group-title="篮球",【篮球】CBDL 福建晋江文旅后备队 vs 宁波町渥后备队|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3962864.m3u8?auth_key=1796821182-0-0-5dd28f08d6b99cd28d4ee67d88866f43
+#EXTINF:-1 group-title="篮球",【篮球】CBDL 北京首钢后备队 vs 天津荣钢后备队|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3962865.m3u8?auth_key=1796821182-0-0-37f8edbfc0e34e9e43d8e7e194aed21e
+#EXTINF:-1 group-title="篮球",【篮球】CBA 上海 vs 山西|咖啡·直播46
+https://hello.ooo0ooo.top/live/3941145.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 四川 vs 广东|咖啡·直播45
+https://hello.ooo0ooo.top/live/3941146.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 深圳 vs 江苏|咖啡·直播50
+https://hello.ooo0ooo.top/live/3941141.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 北控 vs 福建|咖啡·直播49
+https://hello.ooo0ooo.top/live/3941142.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 广州 vs 新疆|咖啡·直播48
+https://hello.ooo0ooo.top/live/3941143.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 青岛 vs 同曦|咖啡·直播47
+https://hello.ooo0ooo.top/live/3941144.m3u8
+#EXTINF:-1 group-title="足球",【足球】泰联杯 蒙通联 vs 南奔勇士|咖啡·直播68
+https://hello.ooo0ooo.top/live/4673705.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】中NBL 湖北文旅 vs 江西大谦|咖啡·直播40
+https://hello.ooo0ooo.top/live/3960586.m3u8
+#EXTINF:-1 group-title="足球",【足球】VTB 叶尼塞 vs 库班火车头|咖啡·直播3
+https://hello.ooo0ooo.top/live/3936383.m3u8
+#EXTINF:-1 group-title="足球",【足球】东盟锦 古晋城 vs 婆罗洲FC|咖啡·直播23
+https://hello.ooo0ooo.top/live/4561877.m3u8
+#EXTINF:-1 group-title="足球",【足球】印度超 奥里萨 vs FC果阿|咖啡·直播7
+https://hello.ooo0ooo.top/live/4655885.m3u8
 #EXTINF:-1 group-title="足球",【足球】葡U23 埃斯托里尔U23 vs 埃什特雷拉U23|咖啡·直播60
 https://hello.ooo0ooo.top/live/4609547.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 埼玉野马 vs 岐阜猛扑|咖啡·直播32
-https://hello.ooo0ooo.top/live/3935288.m3u8
-#EXTINF:-1 group-title="足球",【足球】天皇杯 柏太阳神 vs 冈山绿雉|咖啡·直播57
-https://hello.ooo0ooo.top/live/4659014.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】WCBA 四川远达美乐女篮 vs 山西竹叶青酒女篮|咖啡·直播41
-https://hello.ooo0ooo.top/live/3958945.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 东京地球之友 vs 岩手大公牛|咖啡·直播26
-https://hello.ooo0ooo.top/live/3935468.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 山形飞龙 vs 福井吹风|咖啡·直播37
-https://hello.ooo0ooo.top/live/3934841.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 首尔三星雷电 vs 釜山宙斯盾|咖啡·直播28
-https://hello.ooo0ooo.top/live/3933446.m3u8
-#EXTINF:-1 group-title="足球",【足球】天皇杯 神户胜利船 vs 清水心跳|咖啡·直播54
-https://hello.ooo0ooo.top/live/4659020.m3u8
-#EXTINF:-1 group-title="足球",【足球】天皇杯 横滨FC vs FC东京|咖啡·直播59
-https://hello.ooo0ooo.top/live/4659019.m3u8
-#EXTINF:-1 group-title="足球",【足球】天皇杯 大阪钢巴 vs 浦和红钻|咖啡·直播15
-https://hello.ooo0ooo.top/live/4659015.m3u8
-#EXTINF:-1 group-title="足球",【足球】菲州长杯 基尼巴国王 vs 菲律宾电信TNT|咖啡·直播18
-https://hello.ooo0ooo.top/live/3960514.m3u8
-#EXTINF:-1 group-title="足球",【足球】泰联杯 曼谷FC vs 武里南联|咖啡·直播62
-https://hello.ooo0ooo.top/live/4673698.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 金泽武士团 vs 爱媛维京人|咖啡·直播35
-https://hello.ooo0ooo.top/live/3935020.m3u8
-#EXTINF:-1 group-title="足球",【足球】VTB 海参崴迪纳摩 vs MBA莫斯科|咖啡·直播25
-https://hello.ooo0ooo.top/live/3936464.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 熊本火山 vs 东京八王子市火车|咖啡·直播29
-https://hello.ooo0ooo.top/live/3934871.m3u8
-#EXTINF:-1 group-title="足球",【足球】韩K联 首尔衣恋 vs 光州FC|咖啡·直播5
-https://hello.ooo0ooo.top/live/4676374.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 德岛甘巴罗斯 vs 静冈顶点|咖啡·直播36
-https://hello.ooo0ooo.top/live/3934990.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 新潟天鹅 vs 奈良雄心|咖啡·直播30
-https://hello.ooo0ooo.top/live/3935438.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 横滨卓越 vs 福冈新锐|咖啡·直播38
-https://hello.ooo0ooo.top/live/3934691.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 香川五箭 vs 冈山三环|咖啡·直播33
-https://hello.ooo0ooo.top/live/3935169.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 名古屋战鹰 vs 越谷阿尔法|咖啡·直播39
-https://hello.ooo0ooo.top/live/3934721.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 立川骰子 vs 东京联合|咖啡·直播34
-https://hello.ooo0ooo.top/live/3935139.m3u8
-#EXTINF:-1 group-title="足球",【足球】天皇杯 京都不死鸟 vs 广岛三箭|咖啡·直播53
-https://hello.ooo0ooo.top/live/4659017.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】韩女甲 BNK釜山萨姆女篮 vs 富川KEB女篮|咖啡·直播27
-https://hello.ooo0ooo.top/live/3946170.m3u8
+#EXTINF:-1 group-title="足球",【足球】菲州长杯 汇众光纤 vs 公路勇士|咖啡·直播44
+https://hello.ooo0ooo.top/live/3960516.m3u8
+#EXTINF:-1 group-title="足球",【足球】印尼甲 巴杨卡拉泗水联 vs 加鲁达亚克萨|咖啡·直播13
+https://hello.ooo0ooo.top/live/4614448.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】WCBA 河南豫光金铅女篮 vs 大连文体旅女篮|咖啡·直播42
 https://hello.ooo0ooo.top/live/3958944.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】WCBA 江苏南钢女篮 vs 山东赤水河酒女篮|咖啡·直播43
-https://hello.ooo0ooo.top/live/3958943.m3u8
-#EXTINF:-1 group-title="足球",【足球】乌兹超 特尔梅兹 vs 缔造者|咖啡·直播19
-https://hello.ooo0ooo.top/live/4676729.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 浙江 vs 宁波|咖啡·直播51
+https://hello.ooo0ooo.top/live/3941140.m3u8
+#EXTINF:-1 group-title="足球",【足球】东盟锦 淡滨尼流浪者 vs 胡志明市公安|咖啡·直播8
+https://hello.ooo0ooo.top/live/4638921.m3u8
+#EXTINF:-1 group-title="足球",【足球】泰联杯 孔敬联 vs 四色菊联|咖啡·直播67
+https://hello.ooo0ooo.top/live/4673704.m3u8
+#EXTINF:-1 group-title="足球",【足球】泰联杯 廊莫那浦府 vs 乌泰他尼森林|咖啡·直播66
+https://hello.ooo0ooo.top/live/4673703.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 四川远达美乐女篮 vs 山西竹叶青酒女篮|咖啡·直播41
+https://hello.ooo0ooo.top/live/3958945.m3u8
+#EXTINF:-1 group-title="足球",【足球】泰联杯 佛统联 vs 大城联|咖啡·直播65
+https://hello.ooo0ooo.top/live/4673702.m3u8
+#EXTINF:-1 group-title="足球",【足球】欧青联 阿森纳U19 vs 皇家马德里U19|咖啡·直播14
+https://hello.ooo0ooo.top/live/4638865.m3u8
+#EXTINF:-1 group-title="足球",【足球】印尼甲 帕尔斯巴亚 vs 德瓦|咖啡·直播9
+https://hello.ooo0ooo.top/live/4614449.m3u8
+#EXTINF:-1 group-title="足球",【足球】东盟锦 拉查武里 vs 马尼拉挖掘者|咖啡·直播10
+https://hello.ooo0ooo.top/live/4645748.m3u8
 #EXTINF:-1 group-title="足球",【足球】泰联杯 宋卡 vs 北大年府|咖啡·直播64
 https://hello.ooo0ooo.top/live/4673700.m3u8
-#EXTINF:-1 group-title="足球",【足球】泰联杯 玛哈沙拉堪联 vs 清莱联|咖啡·直播63
-https://hello.ooo0ooo.top/live/4673699.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 青森热力 vs 鹿儿岛列布尼斯|咖啡·直播31
-https://hello.ooo0ooo.top/live/3935318.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 名古屋战鹰 vs 越谷阿尔法|咖啡·原声29
-https://pul-tenm.gkykp.com/live/sd-2-3934721.m3u8?txSecret=0cd1590e6a33cc767f997d01399e6d7d&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】韩K联 首尔衣恋 vs 光州FC|咖啡·原声16
-https://pul-tenm.gkykp.com/live/sd-1-4676374.m3u8?txSecret=511bf93447ec17e58a9da88b55b24679&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】天皇杯 横滨FC vs FC东京|咖啡·原声27
-https://pul-tenm.gkykp.com/live/sd-1-4659019.m3u8?txSecret=99a96b30dbab209951c47c827aac3472&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 金泽武士团 vs 爱媛维京人|咖啡·原声33
-https://pul-tenm.gkykp.com/live/sd-2-3935020.m3u8?txSecret=123b890d1815a02ce8c73dbd7123a245&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 青森热力 vs 鹿儿岛列布尼斯|咖啡·原声37
-https://pul-tenm.gkykp.com/live/sd-2-3935318.m3u8?txSecret=0b88f76ca1f139d5627f4f7c3408e6a6&txTime=6B1A8AE0
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 江苏南钢女篮 vs 山东赤水河酒女篮|咖啡·直播43
+https://hello.ooo0ooo.top/live/3958943.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 上海 vs 山西|咖啡·原声56
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941145.m3u8?txSecret=94678a2fc23cc0956fe97705c788160d&txTime=6B1AA1D8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 广州 vs 新疆|咖啡·原声54
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941143.m3u8?txSecret=e680b1babe60109d3c6807bb23813eeb&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】泰联杯 佛统联 vs 大城联|咖啡·原声49
+https://pul-tenm.gkykp.com/live/sd-1-4673702.m3u8?txSecret=aeda8b53dbf02e2721285e6157ad13a2&txTime=6B1A9C38
+#EXTINF:-1 group-title="篮球",【篮球】CBA 浙江 vs 宁波|咖啡·原声51
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941140.m3u8?txSecret=254f6f6b6f9e48ba8b48668af03b1a5b&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】欧青联 阿森纳U19 vs 皇家马德里U19|咖啡·原声3
+https://pul-tenm.gkykp.com/live/sd-1-4638865.m3u8?txSecret=69049004c07642da7c43d4bb5f597987&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】东盟锦 淡滨尼流浪者 vs 胡志明市公安|咖啡·原声4
+https://pul-tenm.gkykp.com/live/sd-1-4638921.m3u8?txSecret=940064553e1773843c7618834a53e0f9&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】印尼甲 帕尔斯巴亚 vs 德瓦|咖啡·原声58
+https://pul-tenm.gkykp.com/live/sd-1-4614449.m3u8?txSecret=e58b60868140891d04189201413a8404&txTime=6B1AA1D8
 #EXTINF:-1 group-title="足球",【足球】葡U23 埃斯托里尔U23 vs 埃什特雷拉U23|咖啡·原声7
-https://pul-tenm.gkykp.com/live/sd-1-4609547.m3u8?txSecret=79d7260695b810c44839cc2b83755df0&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 埼玉野马 vs 岐阜猛扑|咖啡·原声36
-https://pul-tenm.gkykp.com/live/sd-2-3935288.m3u8?txSecret=53eabf659872c5bb8ff7b37c83d9a282&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】天皇杯 神户胜利船 vs 清水心跳|咖啡·原声24
-https://pul-tenm.gkykp.com/live/sd-1-4659020.m3u8?txSecret=8cfeadfcdd2f286d8c1c9d794b935040&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 东京地球之友 vs 岩手大公牛|咖啡·原声12
-https://pul-tenm.gkykp.com/live/sd-2-3935468.m3u8?txSecret=d473af9354e7880af97c1a40c7745906&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 首尔三星雷电 vs 釜山宙斯盾|咖啡·原声21
-https://pul-tenm.gkykp.com/live/sd-2-3933446.m3u8?txSecret=a7bf3b5a9580a63543e1d2ba0f856997&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】天皇杯 大阪钢巴 vs 浦和红钻|咖啡·原声8
-https://pul-tenm.gkykp.com/live/sd-1-4659015.m3u8?txSecret=8d97d5b39094b5df333c776eff73b321&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 香川五箭 vs 冈山三环|咖啡·原声35
-https://pul-tenm.gkykp.com/live/sd-2-3935169.m3u8?txSecret=9f51a2a6e2c2616eb3cf3e987a3722b1&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】泰联杯 曼谷FC vs 武里南联|咖啡·原声43
-https://pul-tenm.gkykp.com/live/sd-1-4673698.m3u8?txSecret=005a28cea2ff60b577cd5068b6b4d1cb&txTime=6B1A8889
-#EXTINF:-1 group-title="足球",【足球】泰联杯 玛哈沙拉堪联 vs 清莱联|咖啡·原声44
-https://pul-tenm.gkykp.com/live/sd-1-4673699.m3u8?txSecret=c9f3208b8a442ac68f79eae80c30a702&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】天皇杯 鹿岛鹿角 vs 大阪樱花|咖啡·原声26
-https://pul-tenm.gkykp.com/live/sd-1-4659018.m3u8?txSecret=60663847fc677e3bdb6d01995ee1aa06&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】天皇杯 町田泽维亚 vs 东京绿茵|咖啡·原声10
-https://pul-tenm.gkykp.com/live/sd-1-4659013.m3u8?txSecret=e23de71bdc6b0c95d5b21d9d8884e16d&txTime=6B1A8AE0
+https://pul-tenm.gkykp.com/live/sd-1-4609547.m3u8?txSecret=43e6be8691557eefafebce6978ff7bd3&txTime=6B1AA1D8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 北控 vs 福建|咖啡·原声53
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941142.m3u8?txSecret=fb1ff789500692435f094cb0d7340892&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】印度超 奥里萨 vs FC果阿|咖啡·原声5
+https://pul-tenm.gkykp.com/live/sd-1-4655885.m3u8?txSecret=0fb5be29b336c1a80fab9500ca91bba6&txTime=6B1AA1D8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 四川 vs 广东|咖啡·原声57
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941146.m3u8?txSecret=286eabc1cc0a795acbd664ced3296d19&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】东盟锦 古晋城 vs 婆罗洲FC|咖啡·原声6
+https://pul-tenm.gkykp.com/live/sd-1-4561877.m3u8?txSecret=6aeee7550fd0899841f004906dd0e1cf&txTime=6B1AA1D8
+#EXTINF:-1 group-title="篮球",【篮球】中NBL 湖北文旅 vs 江西大谦|咖啡·原声48
+https://pul-tenm.gkykp.com/live/sd-2-3960586.m3u8?txSecret=25d6198bb08780563052b2e6bb251178&txTime=6B1AA1D8
+#EXTINF:-1 group-title="篮球",【篮球】CBA 深圳 vs 江苏|咖啡·原声52
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941141.m3u8?txSecret=4c8b679e7dc622995242d0e900e40978&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】印尼甲 巴杨卡拉泗水联 vs 加鲁达亚克萨|咖啡·原声39
+https://pul-tenm.gkykp.com/live/sd-1-4614448.m3u8?txSecret=1a265eaac472c71076c06903667f3d17&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】菲州长杯 汇众光纤 vs 公路勇士|咖啡·原声13
+https://pul-tenm.gkykp.com/live/sd-2-3960516.m3u8?txSecret=d7506f400c88fda3cf96d20a903277ca&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】泰联杯 蒙通联 vs 南奔勇士|咖啡·原声64
+https://pul-tenm.gkykp.com/live/sd-1-4673705.m3u8?txSecret=27d58fa3b26f58983f32e7d7d9884bc8&txTime=6B1A9C38
 #EXTINF:-1 group-title="足球",【足球】泰联杯 宋卡 vs 北大年府|咖啡·原声45
-https://pul-tenm.gkykp.com/live/sd-1-4673700.m3u8?txSecret=ac0c91dae47264c7a84055a245dae9bc&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】菲州长杯 基尼巴国王 vs 菲律宾电信TNT|咖啡·原声9
-https://pul-tenm.gkykp.com/live/sd-2-3960514.m3u8?txSecret=5862c8da81144c06edfeb6e70cea2620&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 德岛甘巴罗斯 vs 静冈顶点|咖啡·原声32
-https://pul-tenm.gkykp.com/live/sd-2-3934990.m3u8?txSecret=3fdb5b65b38255ab0b3061e7a66930b1&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】天皇杯 京都不死鸟 vs 广岛三箭|咖啡·原声23
-https://pul-tenm.gkykp.com/live/sd-1-4659017.m3u8?txSecret=64ce02304edadb1fd93826c7d572810a&txTime=6B1A86A8
-#EXTINF:-1 group-title="足球",【足球】乌兹超 特尔梅兹 vs 缔造者|咖啡·原声19
-https://pul-tenm.gkykp.com/live/sd-1-4676729.m3u8?txSecret=b9d74fe029ce392693b37be974b7813d&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】天皇杯 川崎前锋 vs 横滨水手|咖啡·原声20
-https://pul-tenm.gkykp.com/live/sd-1-4659016.m3u8?txSecret=f02dd151a628b1d2e6d4c21c923be24d&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 横滨卓越 vs 福冈新锐|咖啡·原声28
-https://pul-tenm.gkykp.com/live/sd-2-3934691.m3u8?txSecret=d6025ab3bd1689c8c12362e72a9840d1&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 熊本火山 vs 东京八王子市火车|咖啡·原声31
-https://pul-tenm.gkykp.com/live/sd-2-3934871.m3u8?txSecret=cc86f60e45677f6c663d7d384d37c689&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 新潟天鹅 vs 奈良雄心|咖啡·原声38
-https://pul-tenm.gkykp.com/live/sd-2-3935438.m3u8?txSecret=13c134de15edb444798459c46b15926d&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】WCBA 四川远达美乐女篮 vs 山西竹叶青酒女篮|咖啡·原声47
-https://pul-tenm.gkykp.com/live/sd-2-3958945.m3u8?txSecret=8f2ac0ed312437e3ea07c23b17162c27&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 立川骰子 vs 东京联合|咖啡·原声34
-https://pul-tenm.gkykp.com/live/sd-2-3935139.m3u8?txSecret=d39b5c83a637c5e7d53af2e32dbd37b5&txTime=6B1A8AE0
+https://pul-tenm.gkykp.com/live/sd-1-4673700.m3u8?txSecret=00b5fb3e32a886b64f268d4ebfc4e177&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】东盟锦 拉查武里 vs 马尼拉挖掘者|咖啡·原声61
+https://pul-tenm.gkykp.com/live/sd-1-4645748.m3u8?txSecret=0baa7e86af6b2c9a48fd189564b892bb&txTime=6B1AA1D8
 #EXTINF:-1 group-title="篮球",【篮球】WCBA 江苏南钢女篮 vs 山东赤水河酒女篮|咖啡·原声14
-https://pul-tenm.gkykp.com/live/sd-2-3958943.m3u8?txSecret=e9aa1abee90e0c0af7d9ff0548d3444d&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】天皇杯 柏太阳神 vs 冈山绿雉|咖啡·原声25
-https://pul-tenm.gkykp.com/live/sd-1-4659014.m3u8?txSecret=ef651f1751f86e18f020d2697f491ac8&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】日篮B2 山形飞龙 vs 福井吹风|咖啡·原声30
-https://pul-tenm.gkykp.com/live/sd-2-3934841.m3u8?txSecret=bef39490c2e92b7f3f104c9633a78e31&txTime=6B1A8AE0
-#EXTINF:-1 group-title="足球",【足球】VTB 海参崴迪纳摩 vs MBA莫斯科|咖啡·原声11
-https://pul-tenm.gkykp.com/live/sd-2-3936464.m3u8?txSecret=ef0882be37f69aa782ead73eb0606a3f&txTime=6B1A8AE0
-#EXTINF:-1 group-title="篮球",【篮球】韩女甲 BNK釜山萨姆女篮 vs 富川KEB女篮|咖啡·原声22
-https://pul-tenm.gkykp.com/live/sd-2-3946170.m3u8?txSecret=51d4f54e018161d13b497d6eab5dc046&txTime=6B1A8AE0
+https://pul-tenm.gkykp.com/live/sd-2-3958943.m3u8?txSecret=4f4dbd973b2c93790309e9d2396dbdc1&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】VTB 叶尼塞 vs 库班火车头|咖啡·原声10
+https://pul-tenm.gkykp.com/live/sd-2-3936383.m3u8?txSecret=d6133f80ae791b091dfeac3e2af28dbf&txTime=6B1A9BC0
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 四川远达美乐女篮 vs 山西竹叶青酒女篮|咖啡·原声47
+https://pul-tenm.gkykp.com/live/sd-2-3958945.m3u8?txSecret=fec0c9e861fbbb1a4a892334c2a08fa9&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】泰联杯 孔敬联 vs 四色菊联|咖啡·原声63
+https://pul-tenm.gkykp.com/live/sd-1-4673704.m3u8?txSecret=1cabea3e3519558d5de0c6debd55a230&txTime=6B1A9C38
+#EXTINF:-1 group-title="篮球",【篮球】CBA 青岛 vs 同曦|咖啡·原声55
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941144.m3u8?txSecret=b43be33f486153fd6a99559a50b02ec5&txTime=6B1AA1D8
+#EXTINF:-1 group-title="足球",【足球】泰联杯 廊莫那浦府 vs 乌泰他尼森林|咖啡·原声50
+https://pul-tenm.gkykp.com/live/sd-1-4673703.m3u8?txSecret=c641a4b1cd53424cfcb7d2835f3f2a55&txTime=6B1A9C38
