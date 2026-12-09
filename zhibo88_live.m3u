@@ -1,18 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|线路D1
-https://hello.ooo0ooo.top/live/3963278.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|线路T1
-https://pul-tenm.gkykp.com/live/hd-en-2-3963278.m3u8?txSecret=232400169283ea1ee25ce1594e1b72d0&txTime=6B1A06B0
-#EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|腾讯超清2
-https://www.rtmpcdn.com/live/qq2.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|CCTV
-https://www.rtmpcdn.com/live/cctv5.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|线路X1
-https://www.rtmpcdn.com/live/71bfa2f3-6487-4ec4-abdd-cf5f2569fd33.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|原声直播1
-https://www.rtmpcdn.com/live/91f736b8-9be5-4c88-96b9-abea9fd4a39e.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 圣地亚戈大学 vs 南加州大学|线路Q1
-https://hello.ooo0ooo.top/live/3952307.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 华盛顿大学 vs 南犹他大学|线路T1
 https://pul-tenm.gkykp.com/live/sd-2-3953699.m3u8?txSecret=936d91339cd5de0a8c3652659e7bd85d&txTime=6B1A0DB8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 华盛顿大学 vs 南犹他大学|线路Q1
@@ -21,17 +7,5 @@ https://hello.ooo0ooo.top/live/3953699.m3u8
 https://hello.ooo0ooo.top/live/3953344.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 亚利桑那州立大学 vs 莫瑟尔|线路T1
 https://pul-tenm.gkykp.com/live/sd-2-3952798.m3u8?txSecret=65b001fbb9772c6bf0c0dbf8767986f4&txTime=6B1A1BC8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3963278.m3u8?auth_key=1796793247-0-0-3924ad987915f0089dfa2efc05326d73
-#EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3963278.m3u8?auth_key=1796793247-0-0-fedcdf81f701fd6054ddf7abbbe8a0fd
-#EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963278.m3u8?auth_key=1796793247-0-0-4bf737f8f811de7a69dc5de099839c9e
 #EXTINF:-1 group-title="篮球",【篮球】韩发展联 首尔SK骑士后备 vs 尚武二队|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963656.m3u8?auth_key=1796793247-0-0-43762891d073f3f8cdcf6ab4db0ccc09
-#EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 灰熊|咖啡·中文解说16
-https://hdl4.hzzdkj.cn/live/35531012.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 灰熊|咖啡·直播6
-https://hello.ooo0ooo.top/live/3963278.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 灰熊|咖啡·原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3963278.m3u8?txSecret=741380f86194d6c083fb075a7fcf30b6&txTime=6B1A34A0
+https://pullgz721.qmuiw.com/live/sd-2-3963656.m3u8?auth_key=1796794505-0-0-432bc095c06a689373b08a3d245fe22e
