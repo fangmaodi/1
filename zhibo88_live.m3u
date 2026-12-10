@@ -1,8 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 马里兰大学 vs 密歇根州立大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3952143.m3u8?txSecret=6e7488a51bcfdbb461d3fa0873786a74&txTime=6B1B3C10
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 马里兰大学 vs 密歇根州立大学|线路Q1
-https://hello.ooo0ooo.top/live/3952143.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 波士顿学院 vs 东北大学|线路T1
 https://pul-tenm.gkykp.com/live/sd-2-3953959.m3u8?txSecret=4ac52a77f3aa9f3ea9c1c5ac862df903&txTime=6B1B4318
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 波士顿学院 vs 东北大学|线路Q1
@@ -24,26 +20,16 @@ https://hello.ooo0ooo.top/live/3951895.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 加州圣玛丽大学 vs 新墨西哥州立大学|线路Q1
 https://hello.ooo0ooo.top/live/3952682.m3u8
 #EXTINF:-1 group-title="足球",【足球】印度丙 尼罗卡 vs 萨尔高卡|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4677145.m3u8?auth_key=1796876049-0-0-00388903877dd01dc05360d191212a83
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州州立弗雷斯诺分校 vs 加州州立北岭分校|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952062.m3u8?auth_key=1796876049-0-0-b9df0b06f88c61d9007ff53a8d29f9d2
+https://pullgz721.qmuiw.com/live/sd-1-4677145.m3u8?auth_key=1796877250-0-0-c8bb09170b6d87f1bb79d4d9fcdc4d64
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 杨百翰大学 vs 犹他州立大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3951895.m3u8?auth_key=1796876050-0-0-3c587dbae6dfbcbce79bd636dded5113
+https://pullgz721.qmuiw.com/live/sd-2-3951895.m3u8?auth_key=1796877251-0-0-7675f7ea55bd3fc76d7ce4619829d46e
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他州立大学 vs 杨百翰大学|咖啡·直播6
 https://hello.ooo0ooo.top/live/3951895.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州州立北岭分校 vs 加州州立弗雷斯诺分校|咖啡·直播2
-https://hello.ooo0ooo.top/live/3952062.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他州立大学 vs 杨百翰大学|咖啡·原声10
-https://pul-tenm.gkykp.com/live/sd-2-3951895.m3u8?txSecret=1432b4627aa5c352fa3dfc6f31dfde12&txTime=6B1B7888
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州州立北岭分校 vs 加州州立弗雷斯诺分校|咖啡·原声3
-https://pul-tenm.gkykp.com/live/sd-2-3952062.m3u8?txSecret=80cef1a69f60379cddee7c695dfc930a&txTime=6B1B7888
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州州立弗雷斯诺分校 vs 加州州立北岭分校|9580·线路1
-https://hello.ooo0ooo.top/live/3952062.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州州立弗雷斯诺分校 vs 加州州立北岭分校|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3952062.m3u8?txSecret=d66611f3ca925cb4dfb88da7c97ec21d&txTime=6B1B7810
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州圣玛丽大学 vs 新墨西哥州立大学|9580·线路1
-https://hello.ooo0ooo.top/live/3952682.m3u8
+https://pul-tenm.gkykp.com/live/sd-2-3951895.m3u8?txSecret=70cf1df0dadd97c3a92776ace9070739&txTime=6B1B7CC1
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 杨百翰大学 vs 犹他州立大学|9580·线路1
 https://hello.ooo0ooo.top/live/3951895.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 杨百翰大学 vs 犹他州立大学|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3951895.m3u8?txSecret=e9f6f45d6829cf1fdb9caacb2776eb24&txTime=6B1B7810
+https://pul-tenm.gkykp.com/live/sd-2-3951895.m3u8?txSecret=70cf1df0dadd97c3a92776ace9070739&txTime=6B1B7CC1
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州圣玛丽大学 vs 新墨西哥州立大学|9580·线路1
+https://hello.ooo0ooo.top/live/3952682.m3u8
