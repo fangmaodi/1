@@ -1,18 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 波士顿学院 vs 东北大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3953959.m3u8?txSecret=4ac52a77f3aa9f3ea9c1c5ac862df903&txTime=6B1B4318
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 波士顿学院 vs 东北大学|线路Q1
-https://hello.ooo0ooo.top/live/3953959.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他大学 vs 加州浸信大学|线路Q1
-https://hello.ooo0ooo.top/live/3951430.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 冈萨加大学 vs 红雀医学院|线路Q1
-https://hello.ooo0ooo.top/live/3951711.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 冈萨加大学 vs 红雀医学院|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3951711.m3u8?txSecret=2e57ed2a1dbfa88abb72d4c158187bef&txTime=6B1B5F39
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州州立弗雷斯诺分校 vs 加州州立北岭分校|线路Q1
-https://hello.ooo0ooo.top/live/3952062.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州州立弗雷斯诺分校 vs 加州州立北岭分校|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3952062.m3u8?txSecret=c067b6dac4ac265273bbd86ef5bc6630&txTime=6B1B6D48
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 杨百翰大学 vs 犹他州立大学|线路T1
 https://pul-tenm.gkykp.com/live/sd-2-3951895.m3u8?txSecret=33d1a1f6edcf9d9d9ee7004e16555f83&txTime=6B1B5129
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 杨百翰大学 vs 犹他州立大学|线路Q1
@@ -20,16 +6,4 @@ https://hello.ooo0ooo.top/live/3951895.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 加州圣玛丽大学 vs 新墨西哥州立大学|线路Q1
 https://hello.ooo0ooo.top/live/3952682.m3u8
 #EXTINF:-1 group-title="足球",【足球】印度丙 尼罗卡 vs 萨尔高卡|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4677145.m3u8?auth_key=1796878442-0-0-3d317594dfaf77670cb1d3c03f6f2dc4
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 杨百翰大学 vs 犹他州立大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3951895.m3u8?auth_key=1796878442-0-0-38d8d44f923761cf405fa28e7006b26b
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他州立大学 vs 杨百翰大学|咖啡·直播6
-https://hello.ooo0ooo.top/live/3951895.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他州立大学 vs 杨百翰大学|咖啡·原声10
-https://pul-tenm.gkykp.com/live/sd-2-3951895.m3u8?txSecret=2f60916d72f5511f02500bc91f8492b3&txTime=6B1B8170
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 杨百翰大学 vs 犹他州立大学|9580·线路1
-https://hello.ooo0ooo.top/live/3951895.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 杨百翰大学 vs 犹他州立大学|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3951895.m3u8?txSecret=2f60916d72f5511f02500bc91f8492b3&txTime=6B1B8170
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州圣玛丽大学 vs 新墨西哥州立大学|9580·线路1
-https://hello.ooo0ooo.top/live/3952682.m3u8
+https://pullgz721.qmuiw.com/live/sd-1-4677145.m3u8?auth_key=1796879650-0-0-282ce082347020ba69d1da0aa07408d2
