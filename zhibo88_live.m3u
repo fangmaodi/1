@@ -1,75 +1,45 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 爵士|腾讯超清8
-https://www.rtmpcdn.com/live/qq8.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 爵士|线路X1
-https://www.rtmpcdn.com/live/b36b18c7-b6b1-4ea7-ae3b-b3abab93d5ea.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 爵士|线路X2
-https://www.rtmpcdn.com/live/960ed282-bcee-4cab-aa50-15cc90d38ca0.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 爵士|原声直播1
-https://www.rtmpcdn.com/live/e90acf0b-b98a-48c9-9709-7e355d23d8f8.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 爵士|线路T1
-https://pul-tenm.gkykp.com/live/hd-en-2-3962055.m3u8?txSecret=446db0f6624061600b23a6449273c55e&txTime=6B1CAA29
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 爵士|线路D1
-https://hello.ooo0ooo.top/live/3962055.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|腾讯超清1
-https://www.rtmpcdn.com/live/qq1.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|原声直播1
-https://www.rtmpcdn.com/live/e6140805-ede7-40f2-b494-75488a64d9eb.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|线路X1
-https://www.rtmpcdn.com/live/979ce356-9d94-45b9-b683-8bc0ec76d930.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|线路T1
-https://pul-tenm.gkykp.com/live/hd-en-2-3962057.m3u8?txSecret=b1d40e6cabf6b1c6a6deb425d0783e86&txTime=6B1CAA29
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|线路D1
-https://hello.ooo0ooo.top/live/3962057.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 森林狼|腾讯超清2
-https://www.rtmpcdn.com/live/qq2.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 森林狼|线路X1
-https://www.rtmpcdn.com/live/67296a9e-56a8-46af-b088-5a71cebda96c.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 森林狼|线路X2
-https://www.rtmpcdn.com/live/fb949169-9132-410f-8b0a-4efd7100c061.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 森林狼|原声直播1
-https://www.rtmpcdn.com/live/a18bf798-80c5-4afe-970f-2484c5411ded.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 森林狼|原声直播2
-https://www.rtmpcdn.com/live/01a38f2e-c9ca-442b-b189-18913c0dd1ec.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 森林狼|线路T1
-https://pul-tenm.gkykp.com/live/hd-en-2-3962059.m3u8?txSecret=7552e057d9f021ca97de7bdb2c1c1b05&txTime=6B1CAA29
-#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 森林狼|线路D1
-https://hello.ooo0ooo.top/live/3962059.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州大学伯克利分校 vs 东南路易斯安纳大学|线路Q1
-https://hello.ooo0ooo.top/live/3951753.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 火箭|腾讯超清3
-https://www.rtmpcdn.com/live/qq3.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 火箭|线路X1
-https://www.rtmpcdn.com/live/8ddc25ad-213d-40e1-9e7e-d108f15fbf1d.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 火箭|原声直播1
-https://www.rtmpcdn.com/live/e18c6e38-6139-4a2f-b00b-d94de95a26cb.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 火箭|线路T1
-https://pul-tenm.gkykp.com/live/hd-en-2-3962054.m3u8?txSecret=778c95133d471b1ba9aceb370dc7777e&txTime=6B1CAA29
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 火箭|线路D1
-https://hello.ooo0ooo.top/live/3962054.m3u8
+#EXTINF:-1 group-title="足球",【足球】澳女联 阿德莱德联女足 vs 悉尼FC女足|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-1-4625699.m3u8?auth_key=1796974071-0-0-ed6425bbbd4a21d356208ebbc03e9e9d
 #EXTINF:-1 group-title="足球",【足球】澳女联 阿德莱德联女足 vs 悉尼FC女足|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4625699.m3u8?auth_key=1796968460-0-0-fce65a3acded72c5d9c1c2f38ea86252
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 火箭|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3962054.m3u8?auth_key=1796968460-0-0-ac4d45960d2fd42877e9854c20352d24
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 火箭|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3962054.m3u8?auth_key=1796968460-0-0-9688aadfd07e230523843f6cafead2cc
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 火箭|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962054.m3u8?auth_key=1796968460-0-0-fcd9f5b2223ffa28208237065d6dccad
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 快船|咖啡·中文解说19
-https://hdl4.hzzdkj.cn/live/54978538.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 快船|咖啡·直播16
-https://hello.ooo0ooo.top/live/3962054.m3u8
+https://pullgz721.qmuiw.com/live/sd-1-4625699.m3u8?auth_key=1796974071-0-0-e22de943e6a6d442ecd85421e33b86b2
+#EXTINF:-1 group-title="足球",【足球】中国企超 宿迁楚王 vs 山东泰耀|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4674669.m3u8?auth_key=1796974072-0-0-cd2da0f52ac05223ac26db0fd03d5e29
+#EXTINF:-1 group-title="足球",【足球】印班超 班加罗尔联 vs 班加罗尔B队|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4675857.m3u8?auth_key=1796974073-0-0-5385a46ecdbc5c642577cd8207a94d3d
+#EXTINF:-1 group-title="篮球",【篮球】TAT联赛 菲律宾Ola物流 vs 澳门黑骑士|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3963727.m3u8?auth_key=1796974096-0-0-4fece505cc744a65e8dc9e24f589e722
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 UC首都女篮 vs 阿德莱德闪电女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3925806.m3u8?auth_key=1796974097-0-0-1bdf592fbbd80c5f64621634cc0d4d7f
+#EXTINF:-1 group-title="篮球",【篮球】NBL 新西兰破坏者 vs 悉尼国王|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3925938.m3u8?auth_key=1796974097-0-0-ec3ab8178d6b7f3d816c1efae4c2cae8
+#EXTINF:-1 group-title="篮球",【篮球】NBL 新西兰破坏者 vs 悉尼国王|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3925938.m3u8?auth_key=1796974097-0-0-59d59d9fab4221fe8226f32fc93fb8f4
+#EXTINF:-1 group-title="篮球",【篮球】澳NBL 新西兰破坏者 vs 悉尼国王|咖啡·直播6
+https://hello.ooo0ooo.top/live/3925938.m3u8
 #EXTINF:-1 group-title="足球",【足球】澳女联 阿德莱德联女足 vs 悉尼FC女足|咖啡·直播3
 https://hello.ooo0ooo.top/live/4625699.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 快船|咖啡·原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3962054.m3u8?txSecret=f4035ed7ff4b4774a53933ca3ea371f4&txTime=6B1CCA81
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 UC首都女篮 vs 阿德莱德闪电女篮|咖啡·直播9
+https://hello.ooo0ooo.top/live/3925806.m3u8
+#EXTINF:-1 group-title="足球",【足球】印班超 班加罗尔联 vs 班加罗尔B队|咖啡·直播1
+https://hello.ooo0ooo.top/live/4675857.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 UC首都女篮 vs 阿德莱德闪电女篮|咖啡·原声3
+https://pul-tenm.gkykp.com/live/sd-2-3925806.m3u8?txSecret=823a60935eadccd48a64ae249b10d092&txTime=6B1CF781
+#EXTINF:-1 group-title="篮球",【篮球】澳NBL 新西兰破坏者 vs 悉尼国王|咖啡·原声7
+https://pul-tenm.gkykp.com/live/hd-en-2-3925938.m3u8?txSecret=fa6b20a268ce92b9b05b0f33424eab40&txTime=6B1CF781
 #EXTINF:-1 group-title="足球",【足球】澳女联 阿德莱德联女足 vs 悉尼FC女足|咖啡·原声1
-https://pul-tenm.gkykp.com/live/sd-1-4625699.m3u8?txSecret=e9685cd711fa39e1a7e8ba266e5cfeb6&txTime=6B1CE101
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 火箭|9580·线路1
-https://hello.ooo0ooo.top/live/3962054.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 火箭|9580·线路2
-https://pul-tenm.gkykp.com/live/hd-en-2-3962054.m3u8?txSecret=f4035ed7ff4b4774a53933ca3ea371f4&txTime=6B1CCA81
+https://pul-tenm.gkykp.com/live/hd-en-1-4625699.m3u8?txSecret=6586f016c4a527076a6a090fb641c62b&txTime=6B1CF781
 #EXTINF:-1 group-title="足球",【足球】澳女联 阿德莱德联女足 vs 悉尼FC女足|9580·线路1
 https://hello.ooo0ooo.top/live/4625699.m3u8
 #EXTINF:-1 group-title="足球",【足球】澳女联 阿德莱德联女足 vs 悉尼FC女足|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-1-4625699.m3u8?txSecret=e9685cd711fa39e1a7e8ba266e5cfeb6&txTime=6B1CE101
+https://pul-tenm.gkykp.com/live/hd-en-1-4625699.m3u8?txSecret=6586f016c4a527076a6a090fb641c62b&txTime=6B1CF781
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 UC首都女篮 vs 阿德莱德闪电女篮|9580·线路1
+https://hello.ooo0ooo.top/live/3925806.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 UC首都女篮 vs 阿德莱德闪电女篮|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-2-3925806.m3u8?txSecret=823a60935eadccd48a64ae249b10d092&txTime=6B1CF781
+#EXTINF:-1 group-title="足球",【足球】印班超 班加罗尔联 vs 班加罗尔B队|9580·线路1
+https://hello.ooo0ooo.top/live/4675857.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】澳NBL 新西兰破坏者 vs 悉尼国王|9580·线路1
+https://hello.ooo0ooo.top/live/3925938.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】澳NBL 新西兰破坏者 vs 悉尼国王|9580·线路2
+https://pul-tenm.gkykp.com/live/hd-en-2-3925938.m3u8?txSecret=fa6b20a268ce92b9b05b0f33424eab40&txTime=6B1CF781
