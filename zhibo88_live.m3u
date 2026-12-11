@@ -1,6 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 波特兰大学 vs 拉玛尔大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3952988.m3u8?txSecret=d0cbcccdc4d0a2784c96bf6f386343f2&txTime=6B1C7F80
 #EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 尼克斯|腾讯超清1
 https://www.rtmpcdn.com/live/qq1.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 尼克斯|线路X1
@@ -15,10 +13,18 @@ https://hello.ooo0ooo.top/live/3962041.m3u8
 https://pul-tenm.gkykp.com/live/hd-en-2-3962046.m3u8?txSecret=8b2d73db35fa4590edf520c063dddbf2&txTime=6B1C7879
 #EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 公牛|线路D1
 https://hello.ooo0ooo.top/live/3962046.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 公牛|线路X1
+https://www.rtmpcdn.com/live/95868cc8-f8b5-488c-be0b-4e0672779178.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 公牛|原声直播1
+https://www.rtmpcdn.com/live/181d8644-ec29-44f9-823b-6ea4f9a54382.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 步行者|线路T1
 https://pul-tenm.gkykp.com/live/hd-en-2-3962049.m3u8?txSecret=8d7b17f7fc7cf7178c98395f72f02c88&txTime=6B1C7879
 #EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 步行者|线路D1
 https://hello.ooo0ooo.top/live/3962049.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 步行者|线路X1
+https://www.rtmpcdn.com/live/5ccbc364-8e94-42ab-92d9-29015b1eb564.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 步行者|原声直播1
+https://www.rtmpcdn.com/live/664a35d2-f377-42c6-8765-5ec4c276caf2.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 活塞|腾讯超清2
 https://www.rtmpcdn.com/live/qq2.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 活塞|线路X1
@@ -37,55 +43,89 @@ https://hello.ooo0ooo.top/live/3952381.m3u8
 https://pul-tenm.gkykp.com/live/sd-2-3952690.m3u8?txSecret=872d0fefbc0468385ee4f5a19aa3629c&txTime=6B1C7879
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 弗吉尼亚理工大学 vs 马里兰东海岸大学|线路Q1
 https://hello.ooo0ooo.top/live/3952690.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】乌拉联 阿特纳斯ASC vs 德丰索体育|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962906.m3u8?auth_key=1796946847-0-0-c1a8d1abadfeff33ca37600053beb660
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 乌法兹萨 vs 巴西利亚|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939772.m3u8?auth_key=1796946847-0-0-057e5c01eb601a966c64837caee8b845
+https://pullgz721.qmuiw.com/live/sd-2-3939772.m3u8?auth_key=1796948050-0-0-fc208b12c44934c0986f8ec33293cdbe
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 摩日达斯克鲁济斯 vs 弗拉门戈|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939759.m3u8?auth_key=1796946848-0-0-c0589fa8d0f46de0d5c71d3941b349a2
+https://pullgz721.qmuiw.com/live/sd-2-3939759.m3u8?auth_key=1796948050-0-0-37edf377b1de28e7e06e40eadf19fa3b
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 奥萨斯科 vs 卡西亚斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939536.m3u8?auth_key=1796946848-0-0-a4683069b6b8368ab90c8a0c50a96626
+https://pullgz721.qmuiw.com/live/sd-2-3939536.m3u8?auth_key=1796948051-0-0-4ce24829cffd92a3fd8fbc36917be10b
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 活塞|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3963276.m3u8?auth_key=1796946849-0-0-cd8b164995ec7cc582f648e9a462917f
+https://pullgz721.qmuiw.com/live/hd-zh-2-3963276.m3u8?auth_key=1796948052-0-0-f50b9bfc4272c6bc6a36e8162d55e028
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 活塞|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3963276.m3u8?auth_key=1796946849-0-0-65b0bebc35326cb0c7ee2820956f0c09
+https://pullgz721.qmuiw.com/live/hd-en-2-3963276.m3u8?auth_key=1796948052-0-0-5666df11d3de4f2907b5295d3993fc69
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 活塞|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963276.m3u8?auth_key=1796946849-0-0-bcea0325b050e676761880253a7c3f1d
+https://pullgz721.qmuiw.com/live/sd-2-3963276.m3u8?auth_key=1796948052-0-0-105b092cea14a85c0895967ace69e8bd
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 爱荷华大学 vs 爱荷华州立|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3952381.m3u8?auth_key=1796948052-0-0-f0d6c8e1f6eba999457d1f3794cc498c
+#EXTINF:-1 group-title="篮球",【篮球】NBA 活塞 vs 76人|咖啡·中文解说2
+https://hdl4.hzzdkj.cn/live/15757897.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 活塞 vs 76人|咖啡·直播7
 https://hello.ooo0ooo.top/live/3963276.m3u8
-#EXTINF:-1 group-title="足球",【足球】巴西甲 乌法兹萨 vs 巴西利亚|咖啡·直播3
-https://hello.ooo0ooo.top/live/3939772.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 奇才|咖啡·直播9
+https://hello.ooo0ooo.top/live/3962049.m3u8
 #EXTINF:-1 group-title="足球",【足球】巴西甲 奥萨斯科 vs 卡西亚斯|咖啡·直播5
 https://hello.ooo0ooo.top/live/3939536.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 爱荷华州立 vs 爱荷华大学|咖啡·直播18
+https://hello.ooo0ooo.top/live/3952381.m3u8
+#EXTINF:-1 group-title="足球",【足球】巴西甲 乌法兹萨 vs 巴西利亚|咖啡·直播3
+https://hello.ooo0ooo.top/live/3939772.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 马里兰东海岸大学 vs 弗吉尼亚理工大学|咖啡·直播19
+https://hello.ooo0ooo.top/live/3952690.m3u8
 #EXTINF:-1 group-title="足球",【足球】巴西甲 摩日达斯克鲁济斯 vs 弗拉门戈|咖啡·直播4
 https://hello.ooo0ooo.top/live/3939759.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 尼克斯 vs 黄蜂|咖啡·直播6
 https://hello.ooo0ooo.top/live/3962041.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 奇才|咖啡·直播9
-https://hello.ooo0ooo.top/live/3962049.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 活塞 vs 76人|咖啡·原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3963276.m3u8?txSecret=3641b3e8c91a36abb5d9d110f7d42ffe&txTime=6B1C8CA0
-#EXTINF:-1 group-title="足球",【足球】巴西甲 奥萨斯科 vs 卡西亚斯|咖啡·原声4
-https://pul-tenm.gkykp.com/live/sd-2-3939536.m3u8?txSecret=de545068ba73793e4befd446fdefe55b&txTime=6B1C8CA0
-#EXTINF:-1 group-title="篮球",【篮球】NBA 公牛 vs 魔术|咖啡·原声7
-https://pul-tenm.gkykp.com/live/hd-en-2-3962046.m3u8?txSecret=dff4f542d8945e603e0f10348b6cf74c&txTime=6B1C8CA0
-#EXTINF:-1 group-title="篮球",【篮球】NBA 尼克斯 vs 黄蜂|咖啡·原声6
-https://pul-tenm.gkykp.com/live/hd-en-2-3962041.m3u8?txSecret=e2f5dd16f2222cec895aefbccb0c0312&txTime=6B1C8CA0
-#EXTINF:-1 group-title="足球",【足球】巴西甲 摩日达斯克鲁济斯 vs 弗拉门戈|咖啡·原声5
-https://pul-tenm.gkykp.com/live/sd-2-3939759.m3u8?txSecret=a9540bd3cea6d4b27721f966d9b46d3f&txTime=6B1C8CA0
-#EXTINF:-1 group-title="足球",【足球】巴西甲 乌法兹萨 vs 巴西利亚|咖啡·原声3
-https://pul-tenm.gkykp.com/live/sd-2-3939772.m3u8?txSecret=96eb51b30aab6f397ab2326aef9f3345&txTime=6B1C8CA0
 #EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 奇才|咖啡·原声8
-https://pul-tenm.gkykp.com/live/hd-en-2-3962049.m3u8?txSecret=a36036bfe83f1c360733ac879b009172&txTime=6B1C8CA0
+https://pul-tenm.gkykp.com/live/hd-en-2-3962049.m3u8?txSecret=ba6cdabec8a01216ebe8eecc371cfcd7&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NBA 活塞 vs 76人|咖啡·原声2
+https://pul-tenm.gkykp.com/live/hd-en-2-3963276.m3u8?txSecret=a4b4a475f050bad861bf0f5014dd4ab2&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NBA 尼克斯 vs 黄蜂|咖啡·原声6
+https://pul-tenm.gkykp.com/live/hd-en-2-3962041.m3u8?txSecret=61ecb9ff1efcf117d5f29c2d8aa25be9&txTime=6B1C9151
+#EXTINF:-1 group-title="足球",【足球】巴西甲 奥萨斯科 vs 卡西亚斯|咖啡·原声4
+https://pul-tenm.gkykp.com/live/sd-2-3939536.m3u8?txSecret=e576cb6007bf018e44324b2646566548&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NBA 公牛 vs 魔术|咖啡·原声7
+https://pul-tenm.gkykp.com/live/hd-en-2-3962046.m3u8?txSecret=b5f8e18ce83ca758da63ead8dec94331&txTime=6B1C9151
+#EXTINF:-1 group-title="足球",【足球】巴西甲 摩日达斯克鲁济斯 vs 弗拉门戈|咖啡·原声5
+https://pul-tenm.gkykp.com/live/sd-2-3939759.m3u8?txSecret=fa0d238d6824ab5c7c15323dc98f366d&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 爱荷华州立 vs 爱荷华大学|咖啡·原声9
+https://pul-tenm.gkykp.com/live/sd-2-3952381.m3u8?txSecret=77c2276611eb46c2803754860985f80f&txTime=6B1C9151
+#EXTINF:-1 group-title="足球",【足球】巴西甲 乌法兹萨 vs 巴西利亚|咖啡·原声3
+https://pul-tenm.gkykp.com/live/sd-2-3939772.m3u8?txSecret=0e39e9d067f812ff5261741d9930dcdb&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 马里兰东海岸大学 vs 弗吉尼亚理工大学|咖啡·原声10
+https://pul-tenm.gkykp.com/live/sd-2-3952690.m3u8?txSecret=03dd3b7c83202ada93ec858179da9346&txTime=6B1C9151
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 乌法兹萨 vs 巴西利亚|9580·线路1
 https://hello.ooo0ooo.top/live/3939772.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 乌法兹萨 vs 巴西利亚|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3939772.m3u8?txSecret=96eb51b30aab6f397ab2326aef9f3345&txTime=6B1C8CA0
+https://pul-tenm.gkykp.com/live/sd-2-3939772.m3u8?txSecret=0e39e9d067f812ff5261741d9930dcdb&txTime=6B1C9151
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 奥萨斯科 vs 卡西亚斯|9580·线路1
 https://hello.ooo0ooo.top/live/3939536.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 奥萨斯科 vs 卡西亚斯|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3939536.m3u8?txSecret=de545068ba73793e4befd446fdefe55b&txTime=6B1C8CA0
+https://pul-tenm.gkykp.com/live/sd-2-3939536.m3u8?txSecret=e576cb6007bf018e44324b2646566548&txTime=6B1C9151
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 摩日达斯克鲁济斯 vs 弗拉门戈|9580·线路1
 https://hello.ooo0ooo.top/live/3939759.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 摩日达斯克鲁济斯 vs 弗拉门戈|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3939759.m3u8?txSecret=a9540bd3cea6d4b27721f966d9b46d3f&txTime=6B1C8CA0
+https://pul-tenm.gkykp.com/live/sd-2-3939759.m3u8?txSecret=fa0d238d6824ab5c7c15323dc98f366d&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 活塞|9580·线路1
+https://hello.ooo0ooo.top/live/3963276.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 活塞|9580·线路2
+https://pul-tenm.gkykp.com/live/hd-en-2-3963276.m3u8?txSecret=a4b4a475f050bad861bf0f5014dd4ab2&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 尼克斯|9580·线路1
+https://hello.ooo0ooo.top/live/3962041.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 尼克斯|9580·线路2
+https://pul-tenm.gkykp.com/live/hd-en-2-3962041.m3u8?txSecret=61ecb9ff1efcf117d5f29c2d8aa25be9&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 公牛|9580·线路1
+https://hello.ooo0ooo.top/live/3962046.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 公牛|9580·线路2
+https://pul-tenm.gkykp.com/live/hd-en-2-3962046.m3u8?txSecret=b5f8e18ce83ca758da63ead8dec94331&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 步行者|9580·线路1
+https://hello.ooo0ooo.top/live/3962049.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 步行者|9580·线路2
+https://pul-tenm.gkykp.com/live/hd-en-2-3962049.m3u8?txSecret=ba6cdabec8a01216ebe8eecc371cfcd7&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 爱荷华大学 vs 爱荷华州立|9580·线路1
+https://hello.ooo0ooo.top/live/3952381.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 爱荷华大学 vs 爱荷华州立|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-2-3952381.m3u8?txSecret=77c2276611eb46c2803754860985f80f&txTime=6B1C9151
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 弗吉尼亚理工大学 vs 马里兰东海岸大学|9580·线路1
+https://hello.ooo0ooo.top/live/3952690.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 弗吉尼亚理工大学 vs 马里兰东海岸大学|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-2-3952690.m3u8?txSecret=03dd3b7c83202ada93ec858179da9346&txTime=6B1C9151
