@@ -1,30 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 马刺|腾讯超清1
-https://www.rtmpcdn.com/live/qq1.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 马刺|CCTV
-https://www.rtmpcdn.com/live/cctv5.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 马刺|线路X1
-https://www.rtmpcdn.com/live/c1fbdc3f-d92d-47af-8a52-3096c3f1273a.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 马刺|原声直播1
-https://www.rtmpcdn.com/live/e03876eb-040d-4d03-89d5-9a721a7abc30.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 马刺|线路T1
-https://pul-tenm.gkykp.com/live/hd-en-2-3963743.m3u8?txSecret=63a48140fca960ae492e6377a0faff1c&txTime=6B1DD808
-#EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 马刺|线路Q1
-https://hello.ooo0ooo.top/live/3963743.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 马刺|线路Q2
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3963743_gqzm.m3u8?auth_key=1797041093-0-0-2448e0d6c1765115f2f31a2cfd3fcc39&token=6992134864a7e811&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 普渡大学 vs 田纳西大学|线路Q1
-https://hello.ooo0ooo.top/live/3952528.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 普渡大学 vs 田纳西大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3952528.m3u8?txSecret=5872be30b4b712c5c234773f5f861dc3&txTime=6B1DF429
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 孟菲斯大学 vs 大峡谷大学|线路Q1
-https://hello.ooo0ooo.top/live/3952943.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 科罗拉多州立大学 vs 怀俄明大学|线路Q1
-https://hello.ooo0ooo.top/live/3953831.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 科罗拉多州立大学 vs 怀俄明大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3953831.m3u8?txSecret=faee1422620bbfe87f572fd330850cf0&txTime=6B1E0941
-#EXTINF:-1 group-title="篮球",【篮球】美洲篮球冠军联赛 圣地亚哥奎姆萨 vs 阿瓜达|线路Q1
-https://hello.ooo0ooo.top/live/3962950.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 堪萨斯州立大学 vs 卫奇塔州立|线路Q1
 https://hello.ooo0ooo.top/live/3952031.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 堪萨斯州立大学 vs 卫奇塔州立|线路T1
@@ -33,6 +7,12 @@ https://pul-tenm.gkykp.com/live/sd-2-3952031.m3u8?txSecret=70994ad026d5b535199b5
 https://hello.ooo0ooo.top/live/4590422.m3u8
 #EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 悉尼FC|线路T1
 https://pul-tenm.gkykp.com/live/sd-1-4590422.m3u8?txSecret=fc6673d5fa88cd337aaa419980745773&txTime=6B1E1049
+#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 悉尼FC|线路X1
+https://www.rtmpcdn.com/live/b6bd59b9-7c8d-4fb3-83b5-ddd0252eee93.m3u8
+#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 悉尼FC|原声直播1
+https://www.rtmpcdn.com/live/7cca4018-79de-4501-930f-6f37a22e4a83.m3u8
+#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 悉尼FC|线路C4
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4590422_gqzm.m3u8?auth_key=1797052094-0-0-3901443b84e22383f8d080fc03828427
 #EXTINF:-1 group-title="足球",【足球】日足联 FC本田 vs 润梅尔青森|线路T1
 https://pul-tenm.gkykp.com/live/sd-1-4625012.m3u8?txSecret=112f61bc26e2b5ef6a979a8a3672e1f2&txTime=6B1E0239
 #EXTINF:-1 group-title="足球",【足球】日足联 浦安矛船 vs 横河武藏野FC|线路T1
@@ -41,29 +21,89 @@ https://pul-tenm.gkykp.com/live/sd-1-4625013.m3u8?txSecret=2103c3356d0f3d39a33ea
 https://pul-tenm.gkykp.com/live/sd-1-4625014.m3u8?txSecret=f714e1471dfd21ba55bb3766f2c0f2a7&txTime=6B1E0239
 #EXTINF:-1 group-title="足球",【足球】日足联 横滨体育 vs 岩手盛冈仙鹤|线路T1
 https://pul-tenm.gkykp.com/live/sd-1-4625015.m3u8?txSecret=6f5e5dae1292faf55354dc637d9fd3af&txTime=6B1E0239
-#EXTINF:-1 group-title="足球",【足球】老甲A 佛山传承明星队 vs 广西传承明星队|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4673302.m3u8?auth_key=1797047675-0-0-770c113ab99fab2609148994b036adc2
 #EXTINF:-1 group-title="足球",【足球】印度丙 萨尔高卡 vs 加瓦尔英雄FC|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4678654.m3u8?auth_key=1797047675-0-0-2df4fd35c1f9fde40710308d025e5654
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 孟菲斯大学 vs 大峡谷大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952943.m3u8?auth_key=1797047676-0-0-d992f920a8005e14b4bd41d3819bb067
-#EXTINF:-1 group-title="篮球",【篮球】日女甲 姬路白鹭女篮 vs 新潟天鹅女篮|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3961529.m3u8?auth_key=1797047676-0-0-822163f5ba0ba9d42f38f2f35b03c546
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 大峡谷大学 vs 孟菲斯大学|咖啡·直播15
-https://hello.ooo0ooo.top/live/3952943.m3u8
+https://pullgz721.qmuiw.com/live/sd-1-4678654.m3u8?auth_key=1797048850-0-0-63088fab501e223b58e61ad8632f3b0c
+#EXTINF:-1 group-title="足球",【足球】日足联 FC本田 vs 润梅尔青森|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4625012.m3u8?auth_key=1797048851-0-0-252bbb837b463f20cabbf32271276955
+#EXTINF:-1 group-title="足球",【足球】日足联 浦安矛船 vs 横河武藏野FC|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4625013.m3u8?auth_key=1797048851-0-0-04977c47a5a212c00386c0160f21bebb
+#EXTINF:-1 group-title="足球",【足球】日足联 新宿创造 vs 沼津青蓝|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4625014.m3u8?auth_key=1797048852-0-0-7843e3a3e2ba8c858d06667f670075fd
+#EXTINF:-1 group-title="足球",【足球】日足联 横滨体育 vs 岩手盛冈仙鹤|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4625015.m3u8?auth_key=1797048852-0-0-fe67db9d9224fa4bdac069bbb0e8b4a4
+#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 悉尼FC|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4590422.m3u8?auth_key=1797048853-0-0-d696bcc5df324154d0054781441885b2
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 本迪高精灵女篮 vs 吉朗毒液女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3925805.m3u8?auth_key=1797048853-0-0-e4d718a79aad4ff632ea6aadd70c563d
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 山梨县蜂王女篮 vs 东京日月女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3962661.m3u8?auth_key=1797048854-0-0-3c2e5d5dfb9fca460b0c70c8bed8df6b
+#EXTINF:-1 group-title="篮球",【篮球】日篮超 名古屋钻石海豚 vs 佐贺气球人|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3934175.m3u8?auth_key=1797048854-0-0-01117e54562d278a136e6419af778fa6
+#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 悉尼FC|咖啡·直播2
+https://hello.ooo0ooo.top/live/4590422.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 FC本田 vs 润梅尔青森|咖啡·直播3
+https://hello.ooo0ooo.top/live/4625012.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 名古屋钻石海豚 vs 佐贺气球人|咖啡·直播29
+https://hello.ooo0ooo.top/live/3934175.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 新宿创造 vs 沼津青蓝|咖啡·直播6
+https://hello.ooo0ooo.top/live/4625014.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 浦安矛船 vs 横河武藏野FC|咖啡·直播5
+https://hello.ooo0ooo.top/live/4625013.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 山梨县蜂王女篮 vs 东京日月女篮|咖啡·直播27
+https://hello.ooo0ooo.top/live/3962661.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】日女甲 电装小仙女女篮 vs 丰田羚羊女篮|咖啡·直播24
 https://hello.ooo0ooo.top/live/3929674.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日女甲 姬路白鹭女篮 vs 新潟天鹅女篮|咖啡·直播23
-https://hello.ooo0ooo.top/live/3961529.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日女甲 姬路白鹭女篮 vs 新潟天鹅女篮|咖啡·原声13
-https://pul-tenm.gkykp.com/live/sd-2-3961529.m3u8?txSecret=8f7dd680e9256c9ae8f4c004dd021f4f&txTime=6B1E1661
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 本迪高精灵女篮 vs 吉朗毒液女篮|咖啡·直播28
+https://hello.ooo0ooo.top/live/3925805.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 横滨体育 vs 岩手盛冈仙鹤|咖啡·直播7
+https://hello.ooo0ooo.top/live/4625015.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 浦安矛船 vs 横河武藏野FC|咖啡·原声9
+https://pul-tenm.gkykp.com/live/sd-1-4625013.m3u8?txSecret=617ee654148f57ef21d3a7b5ae932c98&txTime=6B1E1B11
+#EXTINF:-1 group-title="足球",【足球】日足联 FC本田 vs 润梅尔青森|咖啡·原声8
+https://pul-tenm.gkykp.com/live/sd-1-4625012.m3u8?txSecret=435aef4768ad16aa93412a1349777618&txTime=6B1E1B11
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 名古屋钻石海豚 vs 佐贺气球人|咖啡·原声2
+https://pul-tenm.gkykp.com/live/sd-2-3934175.m3u8?txSecret=60ba68d20a9f7c482e111ccc9b69ea98&txTime=6B1E1B11
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 本迪高精灵女篮 vs 吉朗毒液女篮|咖啡·原声15
+https://pul-tenm.gkykp.com/live/sd-2-3925805.m3u8?txSecret=9d2a167dd1458e5d7b878bdffcab07f9&txTime=6B1E1B11
+#EXTINF:-1 group-title="足球",【足球】日足联 横滨体育 vs 岩手盛冈仙鹤|咖啡·原声11
+https://pul-tenm.gkykp.com/live/sd-1-4625015.m3u8?txSecret=bc1125335e605960cee8d1581ee149bc&txTime=6B1E1B11
 #EXTINF:-1 group-title="篮球",【篮球】日女甲 电装小仙女女篮 vs 丰田羚羊女篮|咖啡·原声7
 https://pul-tenm.gkykp.com/live/sd-2-3929674.m3u8?txSecret=9dfc4482bf4adc97c3b04a06d05c89be&txTime=6B1E0D01
-#EXTINF:-1 group-title="篮球",【篮球】日女甲 姬路白鹭女篮 vs 新潟天鹅女篮|9580·线路1
-https://hello.ooo0ooo.top/live/3961529.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日女甲 姬路白鹭女篮 vs 新潟天鹅女篮|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3961529.m3u8?txSecret=8f7dd680e9256c9ae8f4c004dd021f4f&txTime=6B1E1661
+#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 悉尼FC|咖啡·原声4
+https://pul-tenm.gkykp.com/live/sd-1-4590422.m3u8?txSecret=eaa7c33fc6cfa348ec65011d940c2f3e&txTime=6B1E1B11
+#EXTINF:-1 group-title="足球",【足球】日足联 新宿创造 vs 沼津青蓝|咖啡·原声10
+https://pul-tenm.gkykp.com/live/sd-1-4625014.m3u8?txSecret=4cb508296bd5a3c5065039d43ec0a144&txTime=6B1E1B11
 #EXTINF:-1 group-title="篮球",【篮球】日女甲 电装小仙女女篮 vs 丰田羚羊女篮|9580·线路1
 https://hello.ooo0ooo.top/live/3929674.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】日女甲 电装小仙女女篮 vs 丰田羚羊女篮|9580·线路2
 https://pul-tenm.gkykp.com/live/sd-2-3929674.m3u8?txSecret=9dfc4482bf4adc97c3b04a06d05c89be&txTime=6B1E0D01
+#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 悉尼FC|9580·线路1
+https://hello.ooo0ooo.top/live/4590422.m3u8
+#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 悉尼FC|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-1-4590422.m3u8?txSecret=eaa7c33fc6cfa348ec65011d940c2f3e&txTime=6B1E1B11
+#EXTINF:-1 group-title="足球",【足球】日足联 FC本田 vs 润梅尔青森|9580·线路1
+https://hello.ooo0ooo.top/live/4625012.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 FC本田 vs 润梅尔青森|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-1-4625012.m3u8?txSecret=435aef4768ad16aa93412a1349777618&txTime=6B1E1B11
+#EXTINF:-1 group-title="足球",【足球】日足联 浦安矛船 vs 横河武藏野FC|9580·线路1
+https://hello.ooo0ooo.top/live/4625013.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 浦安矛船 vs 横河武藏野FC|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-1-4625013.m3u8?txSecret=617ee654148f57ef21d3a7b5ae932c98&txTime=6B1E1B11
+#EXTINF:-1 group-title="足球",【足球】日足联 新宿创造 vs 沼津青蓝|9580·线路1
+https://hello.ooo0ooo.top/live/4625014.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 新宿创造 vs 沼津青蓝|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-1-4625014.m3u8?txSecret=4cb508296bd5a3c5065039d43ec0a144&txTime=6B1E1B11
+#EXTINF:-1 group-title="足球",【足球】日足联 横滨体育 vs 岩手盛冈仙鹤|9580·线路1
+https://hello.ooo0ooo.top/live/4625015.m3u8
+#EXTINF:-1 group-title="足球",【足球】日足联 横滨体育 vs 岩手盛冈仙鹤|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-1-4625015.m3u8?txSecret=bc1125335e605960cee8d1581ee149bc&txTime=6B1E1B11
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 山梨县蜂王女篮 vs 东京日月女篮|9580·线路1
+https://hello.ooo0ooo.top/live/3962661.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 本迪高精灵女篮 vs 吉朗毒液女篮|9580·线路1
+https://hello.ooo0ooo.top/live/3925805.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 本迪高精灵女篮 vs 吉朗毒液女篮|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-2-3925805.m3u8?txSecret=9d2a167dd1458e5d7b878bdffcab07f9&txTime=6B1E1B11
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 名古屋钻石海豚 vs 佐贺气球人|9580·线路1
+https://hello.ooo0ooo.top/live/3934175.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 名古屋钻石海豚 vs 佐贺气球人|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-2-3934175.m3u8?txSecret=60ba68d20a9f7c482e111ccc9b69ea98&txTime=6B1E1B11
