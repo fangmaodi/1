@@ -31,27 +31,45 @@ https://hello.ooo0ooo.top/live/3931795.m3u8
 https://hello.ooo0ooo.top/live/3962945.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 华盛顿大学 vs 加州大学洛杉矶分校|线路Q1
 https://hello.ooo0ooo.top/live/3953103.m3u8
-#EXTINF:-1 group-title="足球",【足球】库拉索联 沙利纳竞技 vs RKSV参东圭|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4678947.m3u8?auth_key=1797212049-0-0-facc1ce17e7cf80ee7682e6e11cdcc69
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 鹈鹕|腾讯超清6
+https://www.rtmpcdn.com/live/qq6.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 鹈鹕|线路X1
+https://www.rtmpcdn.com/live/76470e24-8cd6-4995-a81b-af81a344fb4c.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 鹈鹕|原声直播1
+https://www.rtmpcdn.com/live/66424377-1f13-41e4-8aa8-a5377fc3a102.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 鹈鹕|线路T1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931796.m3u8?txSecret=d59e35fe3f86f1255edcfac60098b302&txTime=6B208990
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 鹈鹕|线路D1
+https://hello.ooo0ooo.top/live/3931796.m3u8
 #EXTINF:-1 group-title="足球",【足球】阿鲁巴联 SV不列颠 vs SV达科塔|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4661041.m3u8?auth_key=1797212050-0-0-79ee41a34736b308e8fb64002c1e9293
+https://pullgz721.qmuiw.com/live/sd-1-4661041.m3u8?auth_key=1797213253-0-0-18f3cef668b45a5dbd70b56bb155fe36
+#EXTINF:-1 group-title="足球",【足球】特多甲 波尼特 vs 国防部队|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4677278.m3u8?auth_key=1797213254-0-0-c3891ce43fbe6c1cb42335742fed389f
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 快船|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931795.m3u8?auth_key=1797212050-0-0-2512db23518db21050d28bde7dbb318d
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931795.m3u8?auth_key=1797213255-0-0-1121fdbbb4f209c1fe10689b7ffb96fe
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 快船|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931795.m3u8?auth_key=1797212050-0-0-d62fa10d164887b760b443cdc80daff0
+https://pullgz721.qmuiw.com/live/hd-en-2-3931795.m3u8?auth_key=1797213255-0-0-ff89ca4f70a5d978229947aaf38c8cc4
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 快船|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931795.m3u8?auth_key=1797212050-0-0-afa15bf210eded0be99bd509a789ad79
+https://pullgz721.qmuiw.com/live/sd-2-3931795.m3u8?auth_key=1797213255-0-0-e61c88d80e4a697571c8862a6f4b70b4
 #EXTINF:-1 group-title="篮球",【篮球】阿篮联 佩纳罗尔竞技 vs 欧贝拉TC|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962920.m3u8?auth_key=1797212051-0-0-05da41dbc974b6070f3337455579840e
-#EXTINF:-1 group-title="篮球",【篮球】美篮冠 皮涅鲁斯 vs 吉纳西亚科摩多罗|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962945.m3u8?auth_key=1797212051-0-0-f9d8890cabedfeb6b280812bf5ea1cf7
+https://pullgz721.qmuiw.com/live/sd-2-3962920.m3u8?auth_key=1797213256-0-0-2ee2543973f57aab9c2c2d941aa299ed
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 鹈鹕|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931796.m3u8?auth_key=1797213256-0-0-e73933d391bf08cc862f73f8ea89f26c
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 鹈鹕|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3931796.m3u8?auth_key=1797213256-0-0-aa4f2f4212358ef861a426f164d39b52
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 鹈鹕|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3931796.m3u8?auth_key=1797213256-0-0-1d23041f0161a1e4d0f65ece6cbe26ee
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 马刺|咖啡·中文解说56
 https://hdl4.hzzdkj.cn/live/98449046.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 马刺|咖啡·直播4
 https://hello.ooo0ooo.top/live/3931795.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 鹈鹕 vs 国王|咖啡·直播5
+https://hello.ooo0ooo.top/live/3931796.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 马刺|咖啡·原声4
-https://pul-tenm.gkykp.com/live/hd-en-2-3931795.m3u8?txSecret=13461053d3d80f9f213a531690783dd9&txTime=6B209890
+https://pul-tenm.gkykp.com/live/hd-en-2-3931795.m3u8?txSecret=af8937f77b7da184909c76a9ab23cebd&txTime=6B209D40
+#EXTINF:-1 group-title="篮球",【篮球】NBA 鹈鹕 vs 国王|咖啡·原声1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931796.m3u8?txSecret=c13d23a31a535cbd16b5c837293d9935&txTime=6B209D40
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 快船|9580·线路1
 https://hello.ooo0ooo.top/live/3931795.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 快船|9580·线路2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931795.m3u8?txSecret=13461053d3d80f9f213a531690783dd9&txTime=6B209890
+https://pul-tenm.gkykp.com/live/hd-en-2-3931795.m3u8?txSecret=af8937f77b7da184909c76a9ab23cebd&txTime=6B209D40
