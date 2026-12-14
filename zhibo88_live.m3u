@@ -1,14 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 活塞|腾讯超清3
-https://www.rtmpcdn.com/live/qq3.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 活塞|线路X1
-https://www.rtmpcdn.com/live/13dad8c9-3527-4d18-9c8f-f3166cbd0ab6.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 活塞|原声直播1
-https://www.rtmpcdn.com/live/6a52cdb9-6bd8-4cbc-8ea5-b0f5bc879511.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 活塞|线路T1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931793.m3u8?txSecret=504345c7842dedfbb0d44f05c9e9efaa&txTime=6B205150
-#EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 活塞|线路Q1
-https://hello.ooo0ooo.top/live/3931793.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 公牛 vs 火箭|CCTV
 https://www.rtmpcdn.com/live/cctv5.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 公牛 vs 火箭|腾讯超清4
@@ -39,34 +29,32 @@ https://hello.ooo0ooo.top/live/3931795.m3u8
 https://hello.ooo0ooo.top/live/3962945.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 华盛顿大学 vs 加州大学洛杉矶分校|线路Q1
 https://hello.ooo0ooo.top/live/3953103.m3u8
-#EXTINF:-1 group-title="足球",【足球】阿乙 科隆竞技 vs 玛德恩|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4676719.m3u8?auth_key=1797209648-0-0-6557deaa8824cdfa070c69ccd4000f06
 #EXTINF:-1 group-title="足球",【足球】哥伦甲 圣塔菲 vs 布卡拉曼加|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4678706.m3u8?auth_key=1797209648-0-0-f70c4bcc7a5d62a0239c1c1fe4533590
+https://pullgz721.qmuiw.com/live/sd-1-4678706.m3u8?auth_key=1797210853-0-0-e80f5a5e433cd5d39e345140112975d0
 #EXTINF:-1 group-title="足球",【足球】库拉索联 沙利纳竞技 vs RKSV参东圭|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4678947.m3u8?auth_key=1797209649-0-0-6e9c265c11cc2f8af4e8bf6665fef15d
+https://pullgz721.qmuiw.com/live/sd-1-4678947.m3u8?auth_key=1797210853-0-0-179175b44c377f322bb59dc304ea3486
 #EXTINF:-1 group-title="足球",【足球】阿鲁巴联 SV不列颠 vs SV达科塔|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4661041.m3u8?auth_key=1797209649-0-0-2598007cbcb35a19d89fb8f28c9f0f62
+https://pullgz721.qmuiw.com/live/sd-1-4661041.m3u8?auth_key=1797210854-0-0-dfe5695df68b8e8df9a29d72d995c0b8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 公牛 vs 火箭|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931794.m3u8?auth_key=1797209650-0-0-704874938c2e4b7ae5f8be28f6dcaa2e
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931794.m3u8?auth_key=1797210854-0-0-999e70cb1c0ca2245f5a3d48a0ab512f
 #EXTINF:-1 group-title="篮球",【篮球】NBA 公牛 vs 火箭|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931794.m3u8?auth_key=1797209650-0-0-44d41d20e05da3420dd683e1394f9137
+https://pullgz721.qmuiw.com/live/hd-en-2-3931794.m3u8?auth_key=1797210854-0-0-f5e82f260feff0bce00dd4d5624262b6
 #EXTINF:-1 group-title="篮球",【篮球】NBA 公牛 vs 火箭|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931794.m3u8?auth_key=1797209650-0-0-7414a868e070407492b592795a677244
+https://pullgz721.qmuiw.com/live/sd-2-3931794.m3u8?auth_key=1797210854-0-0-ecdd67c0e6d6bedcbf82da59a505e762
 #EXTINF:-1 group-title="篮球",【篮球】智利联 洛斯利昂 vs 康塞普西翁大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3964034.m3u8?auth_key=1797209650-0-0-74cfcc1deadd7a02a30b6da37bb6c9e1
+https://pullgz721.qmuiw.com/live/sd-2-3964034.m3u8?auth_key=1797210855-0-0-64ec2f44b62d49779bd647780308f24a
 #EXTINF:-1 group-title="篮球",【篮球】阿篮联 阿特纳斯 vs 阿根廷胡宁竞技|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962921.m3u8?auth_key=1797209651-0-0-198828df3b041d7f7c9887820e8f7d13
+https://pullgz721.qmuiw.com/live/sd-2-3962921.m3u8?auth_key=1797210856-0-0-5db5ceed1b474697e3050a6bdd05ab45
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 快船|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931795.m3u8?auth_key=1797209651-0-0-f096b00ac358650b37a7e14b3beccd2a
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931795.m3u8?auth_key=1797210856-0-0-bf538f48a5329a7e1e2642ba98921092
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 快船|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931795.m3u8?auth_key=1797209651-0-0-e33b4d0597de9209e90b4187a7753b8d
+https://pullgz721.qmuiw.com/live/hd-en-2-3931795.m3u8?auth_key=1797210856-0-0-44717e94dc706cd8233e9cec2de68a36
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 快船|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931795.m3u8?auth_key=1797209651-0-0-e19f21a81b512bf0eb88797681054ce0
+https://pullgz721.qmuiw.com/live/sd-2-3931795.m3u8?auth_key=1797210856-0-0-05c1b3923cce3f1e03e4119a92ac6945
 #EXTINF:-1 group-title="篮球",【篮球】阿篮联 佩纳罗尔竞技 vs 欧贝拉TC|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962920.m3u8?auth_key=1797209652-0-0-8bc59940e8a6270f3fce2d3a3e54a004
+https://pullgz721.qmuiw.com/live/sd-2-3962920.m3u8?auth_key=1797210856-0-0-d165f687615c0a7d576e89820e95980f
 #EXTINF:-1 group-title="篮球",【篮球】美篮冠 皮涅鲁斯 vs 吉纳西亚科摩多罗|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3962945.m3u8?auth_key=1797209652-0-0-5339305b0a1a895318f27c21b9ec640f
+https://pullgz721.qmuiw.com/live/sd-2-3962945.m3u8?auth_key=1797210857-0-0-35ed8139032c1e45d62678bb45e412b0
 #EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 公牛|咖啡·中文解说55
 https://hdl4.hzzdkj.cn/live/14805687.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 马刺|咖啡·中文解说56
@@ -77,29 +65,21 @@ https://hello.ooo0ooo.top/live/3931794.m3u8
 https://hello.ooo0ooo.top/live/3931795.m3u8
 #EXTINF:-1 group-title="足球",【足球】哥伦甲 圣塔菲 vs 布卡拉曼加|咖啡·直播3
 https://hello.ooo0ooo.top/live/4678706.m3u8
-#EXTINF:-1 group-title="足球",【足球】阿乙 科隆竞技 vs 玛德恩|咖啡·直播1
-https://hello.ooo0ooo.top/live/4676719.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 公牛|咖啡·原声10
-https://pul-tenm.gkykp.com/live/hd-en-2-3931794.m3u8?txSecret=035927afa086aa768b11f95bbb3b9aa2&txTime=6B208F30
+https://pul-tenm.gkykp.com/live/hd-en-2-3931794.m3u8?txSecret=47cd2111a1f2aa4fdd8217ebd571621c&txTime=6B2093E0
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 马刺|咖啡·原声4
-https://pul-tenm.gkykp.com/live/hd-en-2-3931795.m3u8?txSecret=b4a0749e5b5194a585acc42702fcf437&txTime=6B208F30
-#EXTINF:-1 group-title="足球",【足球】阿乙 科隆竞技 vs 玛德恩|咖啡·原声2
-https://pul-tenm.gkykp.com/live/sd-1-4676719.m3u8?txSecret=55ad05ff14281ca6348ba3b6e811363e&txTime=6B208F30
+https://pul-tenm.gkykp.com/live/hd-en-2-3931795.m3u8?txSecret=448dd798e64bf385d1c41c2928224f92&txTime=6B2093E0
 #EXTINF:-1 group-title="足球",【足球】哥伦甲 圣塔菲 vs 布卡拉曼加|咖啡·原声8
-https://pul-tenm.gkykp.com/live/sd-1-4678706.m3u8?txSecret=6cc58341738b3af41a396590c6348b85&txTime=6B208F30
-#EXTINF:-1 group-title="足球",【足球】阿乙 科隆竞技 vs 玛德恩|9580·线路1
-https://hello.ooo0ooo.top/live/4676719.m3u8
-#EXTINF:-1 group-title="足球",【足球】阿乙 科隆竞技 vs 玛德恩|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-1-4676719.m3u8?txSecret=55ad05ff14281ca6348ba3b6e811363e&txTime=6B208F30
+https://pul-tenm.gkykp.com/live/sd-1-4678706.m3u8?txSecret=69ccb8321bf52d39e59aec8cfb71ed08&txTime=6B2093E0
 #EXTINF:-1 group-title="篮球",【篮球】NBA 公牛 vs 火箭|9580·线路1
 https://hello.ooo0ooo.top/live/3931794.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 公牛 vs 火箭|9580·线路2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931794.m3u8?txSecret=035927afa086aa768b11f95bbb3b9aa2&txTime=6B208F30
+https://pul-tenm.gkykp.com/live/hd-en-2-3931794.m3u8?txSecret=47cd2111a1f2aa4fdd8217ebd571621c&txTime=6B2093E0
 #EXTINF:-1 group-title="足球",【足球】哥伦甲 圣塔菲 vs 布卡拉曼加|9580·线路1
 https://hello.ooo0ooo.top/live/4678706.m3u8
 #EXTINF:-1 group-title="足球",【足球】哥伦甲 圣塔菲 vs 布卡拉曼加|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-1-4678706.m3u8?txSecret=6cc58341738b3af41a396590c6348b85&txTime=6B208F30
+https://pul-tenm.gkykp.com/live/sd-1-4678706.m3u8?txSecret=69ccb8321bf52d39e59aec8cfb71ed08&txTime=6B2093E0
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 快船|9580·线路1
 https://hello.ooo0ooo.top/live/3931795.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 快船|9580·线路2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931795.m3u8?txSecret=b4a0749e5b5194a585acc42702fcf437&txTime=6B208F30
+https://pul-tenm.gkykp.com/live/hd-en-2-3931795.m3u8?txSecret=448dd798e64bf385d1c41c2928224f92&txTime=6B2093E0
