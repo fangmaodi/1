@@ -1,33 +1,29 @@
 #EXTM3U x-tvg-url=""
 #EXTINF:-1 group-title="足球",【足球】智利甲 天主大学 vs 埃弗顿VM|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4678943.m3u8?auth_key=1797290056-0-0-5f330f63a0d5487545a5af5e3bba5320
+https://pullgz721.qmuiw.com/live/sd-1-4678943.m3u8?auth_key=1797291242-0-0-1e68f445c39e2e6daf4dbfee8206c279
 #EXTINF:-1 group-title="篮球",【篮球】乌拉联 阿特纳斯ASC vs 马尔文|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3964099.m3u8?auth_key=1797290057-0-0-de4c7a0fc81ee939f975685880f1411b
+https://pullgz721.qmuiw.com/live/sd-2-3964099.m3u8?auth_key=1797291243-0-0-5a14e0a026c48f19a811e04c43a287a2
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 卡西亚斯 vs 尤尼奥科林蒂安|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939611.m3u8?auth_key=1797290059-0-0-b6f3dde9ef928741059ed163d42b0bb5
+https://pullgz721.qmuiw.com/live/sd-2-3939611.m3u8?auth_key=1797291243-0-0-0a8a88fcfe819b02fe8f9038183d3a45
 #EXTINF:-1 group-title="篮球",【篮球】WNCAA 佛罗里达州女篮 vs 贝桑库克曼女篮|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3964371.m3u8?auth_key=1797290060-0-0-7977b8b98a28994e3b51b6ecab9000ac
-#EXTINF:-1 group-title="足球",【足球】智利甲 天主大学 vs 埃弗顿VM|咖啡·直播1
-https://hello.ooo0ooo.top/live/4678943.m3u8
+https://pullgz721.qmuiw.com/live/sd-2-3964371.m3u8?auth_key=1797291244-0-0-db688fe3596d1a1f4d7f0e8fae4d5438
 #EXTINF:-1 group-title="足球",【足球】巴西甲 卡西亚斯 vs 尤尼奥科林蒂安|咖啡·直播7
 https://hello.ooo0ooo.top/live/3939611.m3u8
 #EXTINF:-1 group-title="足球",【足球】葡甲 查维斯 vs 波尔图B队|咖啡·直播22
 https://hello.ooo0ooo.top/live/4577963.m3u8
-#EXTINF:-1 group-title="足球",【足球】智利甲 天主大学 vs 埃弗顿VM|咖啡·原声2
-https://pul-tenm.gkykp.com/live/sd-1-4678943.m3u8?txSecret=87b08af31724466eb584ac55bc8b7cab&txTime=6B21C9B8
-#EXTINF:-1 group-title="足球",【足球】巴西甲 卡西亚斯 vs 尤尼奥科林蒂安|咖啡·原声1
-https://pul-tenm.gkykp.com/live/sd-2-3939611.m3u8?txSecret=259f9c9789c162d399ee10a353971292&txTime=6B21C9B8
+#EXTINF:-1 group-title="足球",【足球】智利甲 天主大学 vs 埃弗顿VM|咖啡·直播1
+https://hello.ooo0ooo.top/live/4678943.m3u8
 #EXTINF:-1 group-title="足球",【足球】葡甲 查维斯 vs 波尔图B队|咖啡·原声6
-https://pul-tenm.gkykp.com/live/sd-1-4577963.m3u8?txSecret=3a492de80c3116aea29847236d5492b9&txTime=6B21C9B8
-#EXTINF:-1 group-title="足球",【足球】葡甲 查维斯 vs 波尔图B队|9580·线路1
-https://hello.ooo0ooo.top/live/4577963.m3u8
-#EXTINF:-1 group-title="足球",【足球】葡甲 查维斯 vs 波尔图B队|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-1-4577963.m3u8?txSecret=3a492de80c3116aea29847236d5492b9&txTime=6B21C9B8
+https://pul-tenm.gkykp.com/live/sd-1-4577963.m3u8?txSecret=d334f9373afce1b0a2d41c05626d0827&txTime=6B21CD00
+#EXTINF:-1 group-title="足球",【足球】智利甲 天主大学 vs 埃弗顿VM|咖啡·原声2
+https://pul-tenm.gkykp.com/live/sd-1-4678943.m3u8?txSecret=abcb8ee113d9290b6f850de9be10725b&txTime=6B21CDF0
+#EXTINF:-1 group-title="足球",【足球】巴西甲 卡西亚斯 vs 尤尼奥科林蒂安|咖啡·原声1
+https://pul-tenm.gkykp.com/live/sd-2-3939611.m3u8?txSecret=1cc0f97114bb0f63f54d344063f3226b&txTime=6B21CDF0
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 卡西亚斯 vs 尤尼奥科林蒂安|9580·线路1
 https://hello.ooo0ooo.top/live/3939611.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 卡西亚斯 vs 尤尼奥科林蒂安|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3939611.m3u8?txSecret=259f9c9789c162d399ee10a353971292&txTime=6B21C9B8
+https://pul-tenm.gkykp.com/live/sd-2-3939611.m3u8?txSecret=1cc0f97114bb0f63f54d344063f3226b&txTime=6B21CDF0
 #EXTINF:-1 group-title="足球",【足球】智利甲 天主大学 vs 埃弗顿VM|9580·线路1
 https://hello.ooo0ooo.top/live/4678943.m3u8
 #EXTINF:-1 group-title="足球",【足球】智利甲 天主大学 vs 埃弗顿VM|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-1-4678943.m3u8?txSecret=87b08af31724466eb584ac55bc8b7cab&txTime=6B21C9B8
+https://pul-tenm.gkykp.com/live/sd-1-4678943.m3u8?txSecret=abcb8ee113d9290b6f850de9be10725b&txTime=6B21CDF0
