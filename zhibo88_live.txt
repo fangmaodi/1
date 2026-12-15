@@ -1,4 +1,4 @@
-# 88zhibo+guazi+kafei+9580 live, updated 2026-12-15 05:34:20, 6 matches, 12 channels
+# 88zhibo+guazi+kafei+9580 live, updated 2026-12-15 05:54:11, 4 matches, 13 channels
 【篮球】NBA 湖人 vs 鹈鹕|CCTV,https://www.rtmpcdn.com/live/cctv5.m3u8
 【篮球】NBA 湖人 vs 鹈鹕|腾讯超清8,https://www.rtmpcdn.com/live/qq8.m3u8
 【篮球】NBA 湖人 vs 鹈鹕|原声直播1,https://www.rtmpcdn.com/live/4c420498-0fa4-4631-b5b5-18e3e1b30b30.m3u8
@@ -11,3 +11,4 @@
 【篮球】NCAA 俄勒冈州立大学 vs 亚利桑那州立大学|线路Q1,https://hello.ooo0ooo.top/live/3952799.m3u8
 【篮球】NCAA 斯坦福大学 vs 北科罗拉多大学|线路T1,https://pul-tenm.gkykp.com/live/sd-2-3953205.m3u8?txSecret=38cead9b7ad8ab2da41b35a51b989d44&txTime=6B21F028
 【篮球】NCAA 斯坦福大学 vs 北科罗拉多大学|线路Q1,https://hello.ooo0ooo.top/live/3953205.m3u8
+【篮球】中台大专女联 台北大学女篮 vs 文化大学女篮|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3964376.m3u8?auth_key=1797314049-0-0-5022955cdcfb2d7adec3d25cd4589ac6
