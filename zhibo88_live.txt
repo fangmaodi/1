@@ -1,4 +1,4 @@
-# 88zhibo+guazi+kafei+9580 live, updated 2026-12-15 05:14:17, 7 matches, 21 channels
+# 88zhibo+guazi+kafei+9580 live, updated 2026-12-15 05:34:20, 6 matches, 12 channels
 【篮球】NBA 湖人 vs 鹈鹕|CCTV,https://www.rtmpcdn.com/live/cctv5.m3u8
 【篮球】NBA 湖人 vs 鹈鹕|腾讯超清8,https://www.rtmpcdn.com/live/qq8.m3u8
 【篮球】NBA 湖人 vs 鹈鹕|原声直播1,https://www.rtmpcdn.com/live/4c420498-0fa4-4631-b5b5-18e3e1b30b30.m3u8
@@ -11,12 +11,3 @@
 【篮球】NCAA 俄勒冈州立大学 vs 亚利桑那州立大学|线路Q1,https://hello.ooo0ooo.top/live/3952799.m3u8
 【篮球】NCAA 斯坦福大学 vs 北科罗拉多大学|线路T1,https://pul-tenm.gkykp.com/live/sd-2-3953205.m3u8?txSecret=38cead9b7ad8ab2da41b35a51b989d44&txTime=6B21F028
 【篮球】NCAA 斯坦福大学 vs 北科罗拉多大学|线路Q1,https://hello.ooo0ooo.top/live/3953205.m3u8
-【篮球】NBA 湖人 vs 鹈鹕|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931807.m3u8?auth_key=1797311655-0-0-b39768745645a51cbe409f95bbfce6b4
-【篮球】NBA 湖人 vs 鹈鹕|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931807.m3u8?auth_key=1797311655-0-0-9faa21e41f5fd9efc46ee1c70117b0de
-【篮球】NBA 湖人 vs 鹈鹕|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931807.m3u8?auth_key=1797311655-0-0-fa41a4d01a63486448cd3efabd71d497
-【篮球】NBA 鹈鹕 vs 湖人|咖啡·中文解说25,https://hdl4.hzzdkj.cn/live/59468501.m3u8
-【篮球】NBA 鹈鹕 vs 湖人|咖啡·直播1,https://hello.ooo0ooo.top/live/3931807.m3u8
-【篮球】NBA 鹈鹕 vs 湖人|咖啡·原声14,https://pul-tenm.gkykp.com/live/hd-en-2-3931807.m3u8?txSecret=d4e531001eb1d64b6c82176620dda184&txTime=6B221DA0
-【篮球】NCAA 俄勒冈州立大学 vs 亚利桑那州立大学|9580·线路1,https://hello.ooo0ooo.top/live/3952799.m3u8
-【篮球】NBA 湖人 vs 鹈鹕|9580·线路1,https://hello.ooo0ooo.top/live/3931807.m3u8
-【篮球】NBA 湖人 vs 鹈鹕|9580·线路2,https://pul-tenm.gkykp.com/live/hd-en-2-3931807.m3u8?txSecret=d4e531001eb1d64b6c82176620dda184&txTime=6B221DA0
