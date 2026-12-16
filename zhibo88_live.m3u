@@ -1,75 +1,23 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="足球",【足球】格鲁甲 什图尔米 vs 加格拉|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4676108.m3u8?auth_key=1797436088-0-0-d1e807aeeebd6aa859a6e3171e2764b4
-#EXTINF:-1 group-title="足球",【足球】印度超 奥里萨 vs 德里体育|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-1-4655894.m3u8?auth_key=1797436089-0-0-59aa00e4e303503d612db88ac458e7b8
-#EXTINF:-1 group-title="足球",【足球】印度超 奥里萨 vs 德里体育|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4655894.m3u8?auth_key=1797436089-0-0-3be7b42314bab33ed0b6b8f8925ad616
-#EXTINF:-1 group-title="足球",【足球】葡杯 凡恩尼斯 vs 马夫拉|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4671954.m3u8?auth_key=1797436090-0-0-9e0a4f95cf1d99b0f1c7d929ae08b0d5
-#EXTINF:-1 group-title="足球",【足球】阿塞甲 萨拜FC vs 巴库体育FK|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4643245.m3u8?auth_key=1797436090-0-0-8ce9c1d691ac0375854baf8b7af81d15
-#EXTINF:-1 group-title="足球",【足球】沙特联 哈萨征服 vs 拉斯永恒|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-1-4599676.m3u8?auth_key=1797436092-0-0-6471d31c5d61000e8e12790055a83dfa
-#EXTINF:-1 group-title="足球",【足球】沙特联 哈萨征服 vs 拉斯永恒|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4599676.m3u8?auth_key=1797436092-0-0-b7933118be4459e67b3e09b5f4332567
-#EXTINF:-1 group-title="足球",【足球】沙特联 利雅得青年人 vs 新未来城体育|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4599682.m3u8?auth_key=1797436092-0-0-f86ca89044ff76d1d32f383a19bbec63
-#EXTINF:-1 group-title="篮球",【篮球】VTB联赛 萨拉托夫汽车 vs 叶尼塞|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3936409.m3u8?auth_key=1797436094-0-0-b364d314096ef31352a67d4455d432ed
-#EXTINF:-1 group-title="足球",【足球】沙特超 利雅得青年人 vs 新未来城体育|咖啡·直播3
-https://hello.ooo0ooo.top/live/4599682.m3u8
-#EXTINF:-1 group-title="足球",【足球】印度超 奥里萨 vs 德里体育|咖啡·直播1
-https://hello.ooo0ooo.top/live/4655894.m3u8
-#EXTINF:-1 group-title="足球",【足球】VTB 萨拉托夫汽车 vs 叶尼塞|咖啡·直播5
-https://hello.ooo0ooo.top/live/3936409.m3u8
-#EXTINF:-1 group-title="足球",【足球】沙特超 哈萨征服 vs 拉斯永恒|咖啡·直播2
-https://hello.ooo0ooo.top/live/4599676.m3u8
-#EXTINF:-1 group-title="足球",【足球】埃及超 阿拉伯建筑 vs 现代体育|咖啡·直播4
-https://hello.ooo0ooo.top/live/4614763.m3u8
-#EXTINF:-1 group-title="足球",【足球】埃及超 阿拉伯建筑 vs 现代体育|咖啡·原声7
-https://pul-tenm.gkykp.com/live/sd-1-4614763.m3u8?txSecret=b06d362fdbb19956f18238947cad09bc&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】沙特超 利雅得青年人 vs 新未来城体育|咖啡·原声6
-https://pul-tenm.gkykp.com/live/sd-1-4599682.m3u8?txSecret=5d0ab12f44475ff4a8e10ba406261384&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】格鲁甲 什图尔米 vs 加格拉|咖啡·原声4
-https://pul-tenm.gkykp.com/live/sd-1-4676108.m3u8?txSecret=66684440a03f8ac6d1c9584b3dfc1adb&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】葡杯 凡恩尼斯 vs 马夫拉|咖啡·原声5
-https://pul-tenm.gkykp.com/live/sd-1-4671954.m3u8?txSecret=bf6c6d6e41d244c4a1520b5b39ab8828&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】印度超 奥里萨 vs 德里体育|咖啡·原声3
-https://pul-tenm.gkykp.com/live/hd-en-1-4655894.m3u8?txSecret=eca5f7994b9d9e47aaf48b5b7f9383dd&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】沙特超 哈萨征服 vs 拉斯永恒|咖啡·原声1
-https://pul-tenm.gkykp.com/live/hd-en-1-4599676.m3u8?txSecret=519bb78742722844ce2caf72f5c6982c&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】VTB 萨拉托夫汽车 vs 叶尼塞|咖啡·原声8
-https://pul-tenm.gkykp.com/live/sd-2-3936409.m3u8?txSecret=4c1b2790381cfa79644a3c85bf25c2cc&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】印度超 奥里萨 vs 德里体育|9580·线路1
-https://hello.ooo0ooo.top/live/4655894.m3u8
-#EXTINF:-1 group-title="足球",【足球】印度超 奥里萨 vs 德里体育|9580·线路2
-https://pul-tenm.gkykp.com/live/hd-en-1-4655894.m3u8?txSecret=eca5f7994b9d9e47aaf48b5b7f9383dd&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】格鲁甲 什图尔米 vs 加格拉|9580·线路1
-https://hello.ooo0ooo.top/live/4676108.m3u8
-#EXTINF:-1 group-title="足球",【足球】格鲁甲 什图尔米 vs 加格拉|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-1-4676108.m3u8?txSecret=66684440a03f8ac6d1c9584b3dfc1adb&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】葡杯 凡恩尼斯 vs 马夫拉|9580·线路1
-https://hello.ooo0ooo.top/live/4671954.m3u8
-#EXTINF:-1 group-title="足球",【足球】葡杯 凡恩尼斯 vs 马夫拉|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-1-4671954.m3u8?txSecret=bf6c6d6e41d244c4a1520b5b39ab8828&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】沙特超 哈萨征服 vs 拉斯永恒|9580·线路1
-https://hello.ooo0ooo.top/live/4599676.m3u8
-#EXTINF:-1 group-title="足球",【足球】沙特超 哈萨征服 vs 拉斯永恒|9580·线路2
-https://pul-tenm.gkykp.com/live/hd-en-1-4599676.m3u8?txSecret=519bb78742722844ce2caf72f5c6982c&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】沙特超 利雅得青年人 vs 新未来城体育|9580·线路1
-https://hello.ooo0ooo.top/live/4599682.m3u8
-#EXTINF:-1 group-title="足球",【足球】沙特超 利雅得青年人 vs 新未来城体育|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-1-4599682.m3u8?txSecret=5d0ab12f44475ff4a8e10ba406261384&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】埃及超 阿拉伯建筑 vs 现代体育|9580·线路1
-https://hello.ooo0ooo.top/live/4614763.m3u8
-#EXTINF:-1 group-title="足球",【足球】埃及超 阿拉伯建筑 vs 现代体育|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-1-4614763.m3u8?txSecret=b06d362fdbb19956f18238947cad09bc&txTime=6B2403B9
-#EXTINF:-1 group-title="篮球",【篮球】VTB 萨拉托夫汽车 vs 叶尼塞|9580·线路1
-https://hello.ooo0ooo.top/live/3936409.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】VTB 萨拉托夫汽车 vs 叶尼塞|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3936409.m3u8?txSecret=4c1b2790381cfa79644a3c85bf25c2cc&txTime=6B2403B9
-#EXTINF:-1 group-title="足球",【足球】意青联甲 亚特兰大U20 vs 尤文图斯U20|9580·线路1
-https://hello.ooo0ooo.top/live/4570781.m3u8
-#EXTINF:-1 group-title="足球",【足球】沙特甲 麦加统一 vs 乌拉|9580·线路1
-https://hello.ooo0ooo.top/live/4602089.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WNCAA 拉德福德学院女篮 vs 查塔努加女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3964662.m3u8?auth_key=1797461608-0-0-653e637f6361ec59957079b94ab8ef01
+#EXTINF:-1 group-title="篮球",【篮球】巴西甲 巴乌鲁 vs 乌法兹萨|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3939767.m3u8?auth_key=1797461609-0-0-727f4d556b2aa3d62919e07cabc59c6e
+#EXTINF:-1 group-title="篮球",【篮球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3939622.m3u8?auth_key=1797461609-0-0-05b0da8a9677ee83e45f7d29b3cc7b12
+#EXTINF:-1 group-title="足球",【足球】巴西甲 巴乌鲁 vs 乌法兹萨|咖啡·直播10
+https://hello.ooo0ooo.top/live/3939767.m3u8
+#EXTINF:-1 group-title="足球",【足球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|咖啡·直播9
+https://hello.ooo0ooo.top/live/3939622.m3u8
+#EXTINF:-1 group-title="足球",【足球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|咖啡·原声2
+https://pul-tenm.gkykp.com/live/sd-2-3939622.m3u8?txSecret=04be2ad01c266a8729aa41481ec9c9ea&txTime=6B246790
+#EXTINF:-1 group-title="足球",【足球】巴西甲 巴乌鲁 vs 乌法兹萨|咖啡·原声5
+https://pul-tenm.gkykp.com/live/sd-2-3939767.m3u8?txSecret=40549b61f3d6955b3acb43b10e925b22&txTime=6B246790
+#EXTINF:-1 group-title="篮球",【篮球】巴西甲 巴乌鲁 vs 乌法兹萨|9580·线路1
+https://hello.ooo0ooo.top/live/3939767.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】巴西甲 巴乌鲁 vs 乌法兹萨|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-2-3939767.m3u8?txSecret=40549b61f3d6955b3acb43b10e925b22&txTime=6B246790
+#EXTINF:-1 group-title="篮球",【篮球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|9580·线路1
+https://hello.ooo0ooo.top/live/3939622.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-2-3939622.m3u8?txSecret=04be2ad01c266a8729aa41481ec9c9ea&txTime=6B246790
