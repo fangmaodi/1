@@ -1,4 +1,4 @@
-# 88zhibo+guazi+kafei+9580 live, updated 2026-12-16 05:34:09, 5 matches, 15 channels
+# 88zhibo+guazi+kafei+9580 live, updated 2026-12-16 05:54:15, 5 matches, 15 channels
 【篮球】NCAA 西雅图大学 vs 奥斯汀皮耶州立|线路T1,https://pul-tenm.gkykp.com/live/sd-2-3951659.m3u8?txSecret=0363291600e0962c623a23272fdaf715&txTime=6B236458
 【篮球】NBA 开拓者 vs 掘金|腾讯超清2,https://www.rtmpcdn.com/live/qq2.m3u8
 【篮球】NBA 开拓者 vs 掘金|CCTV,https://www.rtmpcdn.com/live/cctv5p.m3u8
@@ -6,11 +6,11 @@
 【篮球】NBA 开拓者 vs 掘金|原声直播1,https://www.rtmpcdn.com/live/b616afa9-8a7a-48ec-b034-3b1ecb3dbfc3.m3u8
 【篮球】NBA 开拓者 vs 掘金|线路T1,https://pul-tenm.gkykp.com/live/hd-en-2-3931809.m3u8?txSecret=a9bda017e1dc3d4b3523ac00d8ef9389&txTime=6B234838
 【篮球】NBA 开拓者 vs 掘金|线路D1,https://hello.ooo0ooo.top/live/3931809.m3u8
-【篮球】NBA 开拓者 vs 掘金|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931809.m3u8?auth_key=1797399247-0-0-b675b959ca8ee4d5f3b5bf79925347c6
-【篮球】NBA 开拓者 vs 掘金|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931809.m3u8?auth_key=1797399247-0-0-7228d19b095a608e5ef798865c994303
-【篮球】NBA 开拓者 vs 掘金|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931809.m3u8?auth_key=1797399247-0-0-5c7deb8da335a46172cbec717a50efd3
+【篮球】NBA 开拓者 vs 掘金|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931809.m3u8?auth_key=1797400454-0-0-41a9efcbda4da1f411ac61c1db03a52d
+【篮球】NBA 开拓者 vs 掘金|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931809.m3u8?auth_key=1797400454-0-0-986d6f45c2253ef8c92c1ac913767ae8
+【篮球】NBA 开拓者 vs 掘金|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931809.m3u8?auth_key=1797400454-0-0-e029f1b9b30327b53bb260fac705f22c
 【篮球】NBA 掘金 vs 开拓者|咖啡·中文解说2,https://hdl4.hzzdkj.cn/live/44382785.m3u8
 【篮球】NBA 掘金 vs 开拓者|咖啡·直播3,https://hello.ooo0ooo.top/live/3931809.m3u8
-【篮球】NBA 掘金 vs 开拓者|咖啡·原声1,https://pul-tenm.gkykp.com/live/hd-en-2-3931809.m3u8?txSecret=73377207c70ddaef8b22e477a497c6d1&txTime=6B2373D0
+【篮球】NBA 掘金 vs 开拓者|咖啡·原声1,https://pul-tenm.gkykp.com/live/hd-en-2-3931809.m3u8?txSecret=7d89986fd5aadd62b05ebcc0a1a6fb32&txTime=6B237880
 【篮球】NBA 开拓者 vs 掘金|9580·线路1,https://hello.ooo0ooo.top/live/3931809.m3u8
-【篮球】NBA 开拓者 vs 掘金|9580·线路2,https://pul-tenm.gkykp.com/live/hd-en-2-3931809.m3u8?txSecret=73377207c70ddaef8b22e477a497c6d1&txTime=6B2373D0
+【篮球】NBA 开拓者 vs 掘金|9580·线路2,https://pul-tenm.gkykp.com/live/hd-en-2-3931809.m3u8?txSecret=7d89986fd5aadd62b05ebcc0a1a6fb32&txTime=6B237880
