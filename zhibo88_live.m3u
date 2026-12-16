@@ -1,14 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 维克森林大学 vs 加德纳韦伯大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3951552.m3u8?txSecret=e675483b5364605a2e562294789b528c&txTime=6B233A29
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 维克森林大学 vs 加德纳韦伯大学|线路Q1
-https://hello.ooo0ooo.top/live/3951552.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南卡罗莱纳大学 vs 克莱姆森大学|线路T1
-https://pul-tenm.gkykp.com/live/sd-2-3952512.m3u8?txSecret=90e2aa72f9c60371cdf6c236c4ceb386&txTime=6B233A29
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南卡罗莱纳大学 vs 克莱姆森大学|线路Q1
-https://hello.ooo0ooo.top/live/3952512.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 杨百翰大学 vs 韦伯州立大学|线路Q1
-https://hello.ooo0ooo.top/live/3951896.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 西雅图大学 vs 奥斯汀皮耶州立|线路T1
 https://pul-tenm.gkykp.com/live/sd-2-3951659.m3u8?txSecret=0363291600e0962c623a23272fdaf715&txTime=6B236458
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 掘金|腾讯超清2
@@ -23,31 +13,21 @@ https://www.rtmpcdn.com/live/b616afa9-8a7a-48ec-b034-3b1ecb3dbfc3.m3u8
 https://pul-tenm.gkykp.com/live/hd-en-2-3931809.m3u8?txSecret=a9bda017e1dc3d4b3523ac00d8ef9389&txTime=6B234838
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 掘金|线路D1
 https://hello.ooo0ooo.top/live/3931809.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 西雅图大学 vs 奥斯汀皮耶州立|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3951659.m3u8?auth_key=1797396934-0-0-312516f3d1f33281edcd25625345435a
 #EXTINF:-1 group-title="篮球",【篮球】韩发展联 昌原LG猎隼二队 vs 尚武二队|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3964484.m3u8?auth_key=1797396935-0-0-f1c55b5669ff97bf0fc484ddbef51c79
+https://pullgz721.qmuiw.com/live/sd-2-3964484.m3u8?auth_key=1797398085-0-0-2f2ac0f0cef20cc946b081bbd21996f7
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 掘金|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931809.m3u8?auth_key=1797396935-0-0-2b2aaaf452f26b01dd62936be4d5e75e
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931809.m3u8?auth_key=1797398086-0-0-31680e8a4067c234352dc2d4638a44e3
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 掘金|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931809.m3u8?auth_key=1797396935-0-0-ebafafaec254f0bd4f5a01d4912c2c97
+https://pullgz721.qmuiw.com/live/hd-en-2-3931809.m3u8?auth_key=1797398086-0-0-5074526f9351864ba4ebaf0dd20d2e5c
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 掘金|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931809.m3u8?auth_key=1797396935-0-0-dedfd3476ad017060c5154a6e2d0c48f
+https://pullgz721.qmuiw.com/live/sd-2-3931809.m3u8?auth_key=1797398086-0-0-d278711825d275af9d9f06babc4eb38b
 #EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 开拓者|咖啡·中文解说2
 https://hdl4.hzzdkj.cn/live/44382785.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 开拓者|咖啡·直播3
 https://hello.ooo0ooo.top/live/3931809.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 奥斯汀皮耶州立 vs 西雅图大学|咖啡·直播1
-https://hello.ooo0ooo.top/live/3951659.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 开拓者|咖啡·原声1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931809.m3u8?txSecret=c367b99fd63833133f89e27e85c658ad&txTime=6B236AE8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 奥斯汀皮耶州立 vs 西雅图大学|咖啡·原声3
-https://pul-tenm.gkykp.com/live/sd-2-3951659.m3u8?txSecret=518428148a06c475054b42ffc7fd2454&txTime=6B236AE8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 西雅图大学 vs 奥斯汀皮耶州立|9580·线路1
-https://hello.ooo0ooo.top/live/3951659.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 西雅图大学 vs 奥斯汀皮耶州立|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3951659.m3u8?txSecret=518428148a06c475054b42ffc7fd2454&txTime=6B236AE8
+https://pul-tenm.gkykp.com/live/hd-en-2-3931809.m3u8?txSecret=66f3dd5fb527a1922f6972b4cff1f46b&txTime=6B236F98
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 掘金|9580·线路1
 https://hello.ooo0ooo.top/live/3931809.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 掘金|9580·线路2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931809.m3u8?txSecret=c367b99fd63833133f89e27e85c658ad&txTime=6B236AE8
+https://pul-tenm.gkykp.com/live/hd-en-2-3931809.m3u8?txSecret=66f3dd5fb527a1922f6972b4cff1f46b&txTime=6B236F98
