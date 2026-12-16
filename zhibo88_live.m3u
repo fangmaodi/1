@@ -1,23 +1,47 @@
 #EXTM3U x-tvg-url=""
+#EXTINF:-1 group-title="足球",【足球】玻利甲 波托西矿工 vs 玻利维亚巴洛比学院|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4679330.m3u8?auth_key=1797462846-0-0-f346c31480e207330af2064ae28e52df
 #EXTINF:-1 group-title="篮球",【篮球】WNCAA 拉德福德学院女篮 vs 查塔努加女篮|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3964662.m3u8?auth_key=1797461608-0-0-653e637f6361ec59957079b94ab8ef01
+https://pullgz721.qmuiw.com/live/sd-2-3964662.m3u8?auth_key=1797462847-0-0-e1257b7a343987dd11617ecd4fcf5305
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 巴乌鲁 vs 乌法兹萨|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939767.m3u8?auth_key=1797461609-0-0-727f4d556b2aa3d62919e07cabc59c6e
+https://pullgz721.qmuiw.com/live/sd-2-3939767.m3u8?auth_key=1797462847-0-0-ee6996710a53fc6459e54aa78d993ab8
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939622.m3u8?auth_key=1797461609-0-0-05b0da8a9677ee83e45f7d29b3cc7b12
+https://pullgz721.qmuiw.com/live/sd-2-3939622.m3u8?auth_key=1797462848-0-0-7f07b9fc8c137b89884b5a3654773994
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 佐治亚大学 vs 西佐治亚|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3953124.m3u8?auth_key=1797462849-0-0-fd00357c5580f9285df2e98eb4c3dab7
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 马萨诸塞罗威尔分校 vs 费舍尔学院|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3953913.m3u8?auth_key=1797462849-0-0-ed0ba2de04b753b6f6e0896146766911
 #EXTINF:-1 group-title="足球",【足球】巴西甲 巴乌鲁 vs 乌法兹萨|咖啡·直播10
 https://hello.ooo0ooo.top/live/3939767.m3u8
 #EXTINF:-1 group-title="足球",【足球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|咖啡·直播9
 https://hello.ooo0ooo.top/live/3939622.m3u8
-#EXTINF:-1 group-title="足球",【足球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|咖啡·原声2
-https://pul-tenm.gkykp.com/live/sd-2-3939622.m3u8?txSecret=04be2ad01c266a8729aa41481ec9c9ea&txTime=6B246790
+#EXTINF:-1 group-title="足球",【足球】玻利甲 波托西矿工 vs 玻利维亚巴洛比学院|咖啡·直播7
+https://hello.ooo0ooo.top/live/4679330.m3u8
+#EXTINF:-1 group-title="足球",【足球】巴西甲 巴西利亚 vs 奥萨斯科|咖啡·直播11
+https://hello.ooo0ooo.top/live/3939754.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 费舍尔学院 vs 马萨诸塞罗威尔分校|咖啡·直播20
+https://hello.ooo0ooo.top/live/3953913.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 西佐治亚 vs 佐治亚大学|咖啡·直播19
+https://hello.ooo0ooo.top/live/3953124.m3u8
 #EXTINF:-1 group-title="足球",【足球】巴西甲 巴乌鲁 vs 乌法兹萨|咖啡·原声5
-https://pul-tenm.gkykp.com/live/sd-2-3939767.m3u8?txSecret=40549b61f3d6955b3acb43b10e925b22&txTime=6B246790
+https://pul-tenm.gkykp.com/live/sd-2-3939767.m3u8?txSecret=578d5b3e63539766f0090b87732bb993&txTime=6B246C40
+#EXTINF:-1 group-title="足球",【足球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|咖啡·原声2
+https://pul-tenm.gkykp.com/live/sd-2-3939622.m3u8?txSecret=b7e08ab7739e89c87e33fcce7ebb9438&txTime=6B246C40
+#EXTINF:-1 group-title="足球",【足球】玻利甲 波托西矿工 vs 玻利维亚巴洛比学院|咖啡·原声3
+https://pul-tenm.gkykp.com/live/sd-1-4679330.m3u8?txSecret=542f263a3b00e07697ca712c264cdf51&txTime=6B246C40
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 巴乌鲁 vs 乌法兹萨|9580·线路1
 https://hello.ooo0ooo.top/live/3939767.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 巴乌鲁 vs 乌法兹萨|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3939767.m3u8?txSecret=40549b61f3d6955b3acb43b10e925b22&txTime=6B246790
+https://pul-tenm.gkykp.com/live/sd-2-3939767.m3u8?txSecret=578d5b3e63539766f0090b87732bb993&txTime=6B246C40
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|9580·线路1
 https://hello.ooo0ooo.top/live/3939622.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯|9580·线路2
-https://pul-tenm.gkykp.com/live/sd-2-3939622.m3u8?txSecret=04be2ad01c266a8729aa41481ec9c9ea&txTime=6B246790
+https://pul-tenm.gkykp.com/live/sd-2-3939622.m3u8?txSecret=b7e08ab7739e89c87e33fcce7ebb9438&txTime=6B246C40
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 马萨诸塞罗威尔分校 vs 费舍尔学院|9580·线路1
+https://hello.ooo0ooo.top/live/3953913.m3u8
+#EXTINF:-1 group-title="足球",【足球】玻利甲 波托西矿工 vs 玻利维亚巴洛比学院|9580·线路1
+https://hello.ooo0ooo.top/live/4679330.m3u8
+#EXTINF:-1 group-title="足球",【足球】玻利甲 波托西矿工 vs 玻利维亚巴洛比学院|9580·线路2
+https://pul-tenm.gkykp.com/live/sd-1-4679330.m3u8?txSecret=542f263a3b00e07697ca712c264cdf51&txTime=6B246C40
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 佐治亚大学 vs 西佐治亚|9580·线路1
+https://hello.ooo0ooo.top/live/3953124.m3u8
