@@ -1,5 +1,81 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 俄勒冈大学 vs 南方大学|线路H1
-https://hello.ooo0ooo.top/live/3953110.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】TAT联赛 菲律宾Ola物流 vs 澳门黑骑士|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3964685.m3u8?auth_key=1797486845-0-0-bd19ee6e449998bd2138696031c03d9e
+#EXTINF:-1 group-title="足球",【足球】泰足总 庄他武里 vs 披集府|线路Q1
+https://hls.suanzsd6.com/live/sd-6MxjoVHLXJKKR22bk3.m3u8?txSecret=4c2a43a41b8bed83b46e8deefcc9e3d9
+#EXTINF:-1 group-title="足球",【足球】泰足总 庄他武里 vs 披集府|线路Q2
+https://hello.ooo0ooo.top/live/4673766.m3u8
+#EXTINF:-1 group-title="足球",【足球】阿塞甲 扎加塔拉 vs 卡云艾夫拉克|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4643248.m3u8?auth_key=1797506465-0-0-016b0e496b8daa407661ae82b5e1d848
+#EXTINF:-1 group-title="足球",【足球】阿塞甲 莫克 vs 卡拉巴格汉肯迪|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4643249.m3u8?auth_key=1797506466-0-0-cb7279d99303e21fad45325a8cfe7154
+#EXTINF:-1 group-title="足球",【足球】越南联 清化 vs 河内FC|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-1-4636637.m3u8?auth_key=1797506467-0-0-c3098f0594f8aa2ccbe1c4619cc0aeae
+#EXTINF:-1 group-title="足球",【足球】越南联 清化 vs 河内FC|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4636637.m3u8?auth_key=1797506467-0-0-c2187969eced422d5a540b20650ed345
+#EXTINF:-1 group-title="足球",【足球】越青锦U19 越电信U19B队 vs 宁平U19|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4680616.m3u8?auth_key=1797506469-0-0-8ede82fbec47f5a5055515cdd4999542
+#EXTINF:-1 group-title="足球",【足球】阿塞超 萨巴赫 vs 萨姆加耶特|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4595589.m3u8?auth_key=1797506470-0-0-3ad7db5e784335ed5ebe456572871031
+#EXTINF:-1 group-title="足球",【足球】意青联甲 罗马U20 vs 白化莱夫青年队|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4570780.m3u8?auth_key=1797506470-0-0-e7a6c66ddf831fc46688f70a425ae3a1
+#EXTINF:-1 group-title="足球",【足球】意青联甲 都灵U20 vs 拉齐奥U20|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4570787.m3u8?auth_key=1797506471-0-0-d6e1f2c418c788c26918ef4b3fabc058
+#EXTINF:-1 group-title="足球",【足球】越南联 河静鸿岭 vs 宁平FC|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4636638.m3u8?auth_key=1797506471-0-0-dd2587bf34e2588168fc3aa4af40d60d
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 珀斯山猫女篮 vs 南区飞人女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3925810.m3u8?auth_key=1797506472-0-0-31ad7601a2bf39489612125de6cf3399
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 蔚山现代太阳神 vs 原州东浦新世代|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3933831.m3u8?auth_key=1797506472-0-0-272b07b2ea737a4ddfa1db08d3c0f1c8
+#EXTINF:-1 group-title="篮球",【篮球】TAT联赛 万塔黑龙 vs 琅勃拉邦世界遗产城市|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3964684.m3u8?auth_key=1797506473-0-0-263e084e42953d299fdc3f381354f476
+#EXTINF:-1 group-title="篮球",【篮球】中台职大联盟 新北中信特攻 vs 台北台新战神|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3940446.m3u8?auth_key=1797506474-0-0-1c36fe70fa4f177cf676fb481e9e761a
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 蔚山现代太阳神 vs 原州东浦新世代|咖啡·直播11
+https://hello.ooo0ooo.top/live/3933831.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 珀斯山猫女篮 vs 南区飞人女篮|咖啡·直播12
+https://hello.ooo0ooo.top/live/3925810.m3u8
+#EXTINF:-1 group-title="足球",【足球】阿塞超 萨巴赫 vs 萨姆加耶特|咖啡·直播58
+https://hello.ooo0ooo.top/live/4595589.m3u8
+#EXTINF:-1 group-title="足球",【足球】越南联 清化 vs 河内FC|咖啡·直播2
+https://hello.ooo0ooo.top/live/4636637.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 福建金篮女篮 vs 北京首钢园女篮|咖啡·直播14
+https://hello.ooo0ooo.top/live/3958971.m3u8
+#EXTINF:-1 group-title="足球",【足球】越南联 河静鸿岭 vs 宁平FC|咖啡·直播3
+https://hello.ooo0ooo.top/live/4636638.m3u8
+#EXTINF:-1 group-title="足球",【足球】意青联甲 罗马U20 vs 白化莱夫青年队|咖啡·直播23
+https://hello.ooo0ooo.top/live/4570780.m3u8
+#EXTINF:-1 group-title="足球",【足球】越青锦U19 越电信U19B队 vs 宁平U19|咖啡·直播1
+https://hello.ooo0ooo.top/live/4680616.m3u8
+#EXTINF:-1 group-title="足球",【足球】意青联甲 都灵U20 vs 拉齐奥U20|咖啡·直播22
+https://hello.ooo0ooo.top/live/4570787.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 陕西榆林天泽女篮 vs 浙江稠州银行女篮|咖啡·直播13
+https://hello.ooo0ooo.top/live/3958970.m3u8
+#EXTINF:-1 group-title="足球",【足球】越南联 清化 vs 河内FC|咖啡·高清2
+https://hello.ooo0ooo.top/play/4636637.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 蔚山现代太阳神 vs 原州东浦新世代|咖啡·高清11
+https://hello.ooo0ooo.top/play/3933831.m3u8
+#EXTINF:-1 group-title="足球",【足球】意青联甲 都灵U20 vs 拉齐奥U20|咖啡·高清22
+https://hello.ooo0ooo.top/play/4570787.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 珀斯山猫女篮 vs 南区飞人女篮|咖啡·高清12
+https://hello.ooo0ooo.top/play/3925810.m3u8
+#EXTINF:-1 group-title="足球",【足球】阿塞超 萨巴赫 vs 萨姆加耶特|咖啡·高清58
+https://hello.ooo0ooo.top/play/4595589.m3u8
+#EXTINF:-1 group-title="足球",【足球】越南联 河静鸿岭 vs 宁平FC|咖啡·高清3
+https://hello.ooo0ooo.top/play/4636638.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 陕西榆林天泽女篮 vs 浙江稠州银行女篮|咖啡·原声13
+https://pul-tenm.gkykp.com/live/hd-zh-2-3958970.m3u8?txSecret=4ac47ae115f3a341b1e96767627c95b4&txTime=6B2516E1
+#EXTINF:-1 group-title="足球",【足球】意青联甲 都灵U20 vs 拉齐奥U20|咖啡·原声10
+https://pul-tenm.gkykp.com/live/sd-1-4570787.m3u8?txSecret=7e227b24b0b95dfa27e238c7e09c8fea&txTime=6B2516E1
+#EXTINF:-1 group-title="足球",【足球】阿塞超 萨巴赫 vs 萨姆加耶特|咖啡·原声2
+https://pul-tenm.gkykp.com/live/sd-1-4595589.m3u8?txSecret=edccd9497c7b3e72865cab110f9d7b11&txTime=6B2516E1
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 蔚山现代太阳神 vs 原州东浦新世代|咖啡·原声6
+https://pul-tenm.gkykp.com/live/sd-2-3933831.m3u8?txSecret=9fc45cd1570e14de32f5f2b44092f706&txTime=6B2516E1
+#EXTINF:-1 group-title="足球",【足球】越南联 清化 vs 河内FC|咖啡·原声1
+https://pul-tenm.gkykp.com/live/hd-en-1-4636637.m3u8?txSecret=90c03dee0f75d867b26a06e3f1930d4d&txTime=6B2516E1
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 珀斯山猫女篮 vs 南区飞人女篮|咖啡·原声7
+https://pul-tenm.gkykp.com/live/sd-2-3925810.m3u8?txSecret=7799aea0a5a2df38e56beae351c0dde1&txTime=6B2516E1
+#EXTINF:-1 group-title="足球",【足球】越南联 河静鸿岭 vs 宁平FC|咖啡·原声3
+https://pul-tenm.gkykp.com/live/sd-1-4636638.m3u8?txSecret=71ecd4dec6ac368f0b91a35c0c30dfef&txTime=6B2516E1
+#EXTINF:-1 group-title="足球",【足球】越青锦U19 越电信U19B队 vs 宁平U19|咖啡·原声18
+https://pul-tenm.gkykp.com/live/sd-1-4680616.m3u8?txSecret=7b2d4a7c457e9a09a68fc5228913ea68&txTime=6B2516E1
+#EXTINF:-1 group-title="足球",【足球】意青联甲 罗马U20 vs 白化莱夫青年队|咖啡·原声11
+https://pul-tenm.gkykp.com/live/sd-1-4570780.m3u8?txSecret=418af2eb466fca130b8eb37de34c61f7&txTime=6B2516E1
