@@ -1,12 +1,6 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-17 05:14:10, 5 matches, 11 channels
-【篮球】NBA 森林狼 vs 湖人|线路D1,https://hello.ooo0ooo.top/live/3931822.m3u8
-【篮球】NBA 森林狼 vs 湖人|线路X1,https://www.rtmpcdn.com/live/e7237cba-e14e-43b0-ab83-6a0e89a826d3.m3u8
-【篮球】NBA 森林狼 vs 湖人|线路X(原声)1,https://www.rtmpcdn.com/live/c1661696-4cdd-451a-876b-92a697cb014c.m3u8
-【篮球】NBA 森林狼 vs 湖人|线路X(原声)2,https://www.rtmpcdn.com/live/71bdeac2-a732-45da-bb2d-377e036c8652.m3u8
-【篮球】NBA 森林狼 vs 湖人|线路H1,https://hello.ooo0ooo.top/live/3931822.m3u8
-【篮球】NBA 森林狼 vs 湖人|线路H2,https://hello.ooo0ooo.top/play/3931822.m3u8
+# 88zhibo+guazi+kafei live, updated 2026-12-17 05:34:13, 4 matches, 5 channels
 【篮球】NCAA 俄勒冈大学 vs 南方大学|线路H1,https://hello.ooo0ooo.top/live/3953110.m3u8
-【篮球】NCAA 俄勒冈大学 vs 南方大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3953110.m3u8?auth_key=1797484448-0-0-1348c45eda608d3530b3d8a028c7215f
-【篮球】TAT联赛 菲律宾Ola物流 vs 澳门黑骑士|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3964685.m3u8?auth_key=1797484449-0-0-eeb0f6a382ed8e57ba4648b014acc6f0
+【篮球】NCAA 俄勒冈大学 vs 南方大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3953110.m3u8?auth_key=1797485650-0-0-88c1c76c4c9dcb7261711b9e29950ec8
+【篮球】TAT联赛 菲律宾Ola物流 vs 澳门黑骑士|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3964685.m3u8?auth_key=1797485652-0-0-448ec31a3e9fb3f201bdd1e16fa89820
 【篮球】NCAA 南方大学 vs 俄勒冈大学|咖啡·直播1,https://hello.ooo0ooo.top/live/3953110.m3u8
 【篮球】NCAA 南方大学 vs 俄勒冈大学|咖啡·原声1,https://pul-tenm.gkykp.com/live/sd-2-3953110.m3u8?txSecret=01fb5522f0dbbb3af0db771646bb08d4&txTime=6B24B3F8
