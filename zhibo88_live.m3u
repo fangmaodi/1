@@ -1,20 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他大学 vs 波特兰大学|线路H1
-https://hello.ooo0ooo.top/live/3951740.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他大学 vs 波特兰大学|线路Q1
-https://hello.ooo0ooo.top/live/3951740.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 德克萨斯大学 vs 孟菲斯大学|线路H1
-https://hello.ooo0ooo.top/live/3951884.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 德克萨斯大学 vs 孟菲斯大学|线路Q1
-https://hello.ooo0ooo.top/live/3951884.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 路易斯维尔大学 vs 长岛大学|线路H1
-https://hello.ooo0ooo.top/live/3953212.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 路易斯维尔大学 vs 长岛大学|线路Q1
-https://hello.ooo0ooo.top/live/3953212.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 丹佛大学 vs 基督大学|线路H1
-https://hello.ooo0ooo.top/live/3953653.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 丹佛大学 vs 基督大学|线路Q1
-https://hello.ooo0ooo.top/live/3953653.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 湖人|线路D1
 https://hello.ooo0ooo.top/live/3931822.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 湖人|线路X1
@@ -29,21 +13,11 @@ https://hello.ooo0ooo.top/live/3931822.m3u8
 https://hello.ooo0ooo.top/play/3931822.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 俄勒冈大学 vs 南方大学|线路H1
 https://hello.ooo0ooo.top/live/3953110.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 湖人|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931822.m3u8?auth_key=1797483289-0-0-e5b89c965db94b0dec676b007b1f989c
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 湖人|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931822.m3u8?auth_key=1797483289-0-0-3bbd969022cff970311c059d62067c9d
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 湖人|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931822.m3u8?auth_key=1797483289-0-0-7e208c825897e87299fe580ce3be7da5
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 俄勒冈大学 vs 南方大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3953110.m3u8?auth_key=1797483289-0-0-eabf533a6874dbaac165f4a713fabe09
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 森林狼|咖啡·直播9
-https://hello.ooo0ooo.top/live/3931822.m3u8
+https://pullgz721.qmuiw.com/live/sd-2-3953110.m3u8?auth_key=1797484448-0-0-1348c45eda608d3530b3d8a028c7215f
+#EXTINF:-1 group-title="篮球",【篮球】TAT联赛 菲律宾Ola物流 vs 澳门黑骑士|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3964685.m3u8?auth_key=1797484449-0-0-eeb0f6a382ed8e57ba4648b014acc6f0
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 南方大学 vs 俄勒冈大学|咖啡·直播1
 https://hello.ooo0ooo.top/live/3953110.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 森林狼|咖啡·高清9
-https://hello.ooo0ooo.top/play/3931822.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 森林狼|咖啡·原声3
-https://pul-tenm.gkykp.com/live/hd-en-2-3931822.m3u8?txSecret=3fe40d87aca4b9c8fad761f431883e89&txTime=6B24BBF0
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 南方大学 vs 俄勒冈大学|咖啡·原声1
 https://pul-tenm.gkykp.com/live/sd-2-3953110.m3u8?txSecret=01fb5522f0dbbb3af0db771646bb08d4&txTime=6B24B3F8
