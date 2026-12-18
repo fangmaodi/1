@@ -1,19 +1,107 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 老鹰|线路Q1
-https://hello.ooo0ooo.top/live/3931825.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 老鹰|线路X1
-https://www.rtmpcdn.com/live/4a596e14-14f9-4736-ac43-68965f3d0ba1.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 老鹰|线路X(原声)1
-https://www.rtmpcdn.com/live/2e5abc68-9b50-40b8-9cf7-8d89f9abf09e.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 老鹰|线路H1
-https://hello.ooo0ooo.top/live/3931825.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 老鹰|线路H2
-https://hello.ooo0ooo.top/play/3931825.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 爱荷华大学 vs 贝桑库克曼大学|线路Q1
-https://hello.ooo0ooo.top/live/3952385.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 爱荷华大学 vs 贝桑库克曼大学|线路H1
-https://hello.ooo0ooo.top/live/3952385.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 俄克拉荷马大学 vs 杰克逊州立大学|线路Q1
-https://hello.ooo0ooo.top/live/3952522.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 俄克拉荷马大学 vs 杰克逊州立大学|线路H1
-https://hello.ooo0ooo.top/live/3952522.m3u8
+#EXTINF:-1 group-title="足球",【足球】澳超 悉尼FC vs 珀斯光荣|线路Q2
+https://hello.ooo0ooo.top/live/4590392.m3u8
+#EXTINF:-1 group-title="足球",【足球】澳超 悉尼FC vs 珀斯光荣|线路X1
+https://www.rtmpcdn.com/live/74f4a9aa-558b-40d1-b670-f4b98ec83c43.m3u8
+#EXTINF:-1 group-title="足球",【足球】澳超 悉尼FC vs 珀斯光荣|线路X(原声)1
+https://www.rtmpcdn.com/live/eef10a02-587e-44ff-8b1d-ee87b87a21fd.m3u8
+#EXTINF:-1 group-title="足球",【足球】国际友谊 荷兰U16 vs 英格兰U16|线路Q1
+https://hello.ooo0ooo.top/live/4680623.m3u8
+#EXTINF:-1 group-title="足球",【足球】印尼超 佩斯克谏义里 vs 爪哇联|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4614465.m3u8?auth_key=1797589533-0-0-c55c2dadfe2171362512fc749e544fff
+#EXTINF:-1 group-title="足球",【足球】孟加拉超 兄弟联盟 vs 巴斯顺达拉国王|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4647041.m3u8?auth_key=1797589534-0-0-4a49df24604a37dabd7f44dc48983aad
+#EXTINF:-1 group-title="足球",【足球】孟加拉超 乔塔格拉姆城 vs MFS拉汉马特|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4647042.m3u8?auth_key=1797589535-0-0-f335f1f0b88c38cd7571e3c9f4c931cd
+#EXTINF:-1 group-title="足球",【足球】孟加拉超 富通FC vs PWD体育|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4647043.m3u8?auth_key=1797589535-0-0-0a48f053768483016ab6c56c00d95753
+#EXTINF:-1 group-title="足球",【足球】澳超 悉尼FC vs 珀斯光荣|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4590392.m3u8?auth_key=1797589536-0-0-f04b9416d5970fe19a45bd0f87704b9d
+#EXTINF:-1 group-title="足球",【足球】印女联 尼塔FA女足 vs 塞图乌斯女足|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4680733.m3u8?auth_key=1797589536-0-0-36b78e1399ce1d067c6030face9746cb
+#EXTINF:-1 group-title="足球",【足球】越南甲 黎明西贡 vs PVF人民公安|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4639916.m3u8?auth_key=1797589537-0-0-7291240a7550303fde2d916a1a3ec8ce
+#EXTINF:-1 group-title="篮球",【篮球】韩女甲 龙仁三星女篮 vs 富川KEB女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3946084.m3u8?auth_key=1797589537-0-0-b1d61f7b5fbc2ee18507f69e5f32db5c
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 首尔三星雷电 vs 高阳索诺天枪|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3933781.m3u8?auth_key=1797589537-0-0-926c5439ff369a694edd9f9126c52b24
+#EXTINF:-1 group-title="篮球",【篮球】日篮甲 福冈新锐 vs 福岛火绊|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3934661.m3u8?auth_key=1797589538-0-0-b4464f10bf8e53fe081eb220dc1dfa55
+#EXTINF:-1 group-title="篮球",【篮球】日篮超 富山松鸡 vs 长崎维尔卡|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3934863.m3u8?auth_key=1797589539-0-0-f556708f25a4dc26a2bd77ca6157e5e7
+#EXTINF:-1 group-title="篮球",【篮球】日篮超 大阪七福神 vs 宇都宫皇者|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3935012.m3u8?auth_key=1797589539-0-0-27bb30ee00fad680f4987e05eb1e2d32
+#EXTINF:-1 group-title="篮球",【篮球】日篮超 三远新凤凰 vs 名古屋钻石海豚|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3935161.m3u8?auth_key=1797589539-0-0-445d1a9a8d9f6eeeeea7c493f192bc8e
+#EXTINF:-1 group-title="篮球",【篮球】日篮超 千叶喷射机 vs 横滨海盗|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3935310.m3u8?auth_key=1797589540-0-0-fb6607b0bf29a56d46101e8d54df3a20
+#EXTINF:-1 group-title="足球",【足球】澳超 悉尼FC vs 珀斯光荣|咖啡·直播1
+https://hello.ooo0ooo.top/live/4590392.m3u8
+#EXTINF:-1 group-title="足球",【足球】马来超 柔佛新山 vs 沙巴|咖啡·直播33
+https://hello.ooo0ooo.top/live/4598780.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 首尔三星雷电 vs 高阳索诺天枪|咖啡·直播9
+https://hello.ooo0ooo.top/live/3933781.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】韩女甲 龙仁三星女篮 vs 富川KEB女篮|咖啡·直播10
+https://hello.ooo0ooo.top/live/3946084.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 大阪七福神 vs 宇都宫皇者|咖啡·直播13
+https://hello.ooo0ooo.top/live/3935012.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 富山松鸡 vs 长崎维尔卡|咖啡·直播14
+https://hello.ooo0ooo.top/live/3934863.m3u8
+#EXTINF:-1 group-title="足球",【足球】孟加拉联 阿安姆巴格 vs 法基拉普尔年轻人|咖啡·直播35
+https://hello.ooo0ooo.top/live/4647045.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 千叶喷射机 vs 横滨海盗|咖啡·直播11
+https://hello.ooo0ooo.top/live/3935310.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 三远新凤凰 vs 名古屋钻石海豚|咖啡·直播12
+https://hello.ooo0ooo.top/live/3935161.m3u8
+#EXTINF:-1 group-title="足球",【足球】印尼甲 佩斯克谏义里 vs 爪哇联|咖啡·直播2
+https://hello.ooo0ooo.top/live/4614465.m3u8
+#EXTINF:-1 group-title="足球",【足球】孟加拉联 富通FC vs PWD体育|咖啡·直播38
+https://hello.ooo0ooo.top/live/4647043.m3u8
+#EXTINF:-1 group-title="足球",【足球】孟加拉联 乔塔格拉姆城 vs MFS拉汉马特|咖啡·直播37
+https://hello.ooo0ooo.top/live/4647042.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B2 福冈新锐 vs 福岛火绊|咖啡·直播15
+https://hello.ooo0ooo.top/live/3934661.m3u8
+#EXTINF:-1 group-title="足球",【足球】越南甲 黎明西贡 vs PVF人民公安|咖啡·直播34
+https://hello.ooo0ooo.top/live/4639916.m3u8
+#EXTINF:-1 group-title="足球",【足球】孟加拉联 兄弟联盟 vs 巴斯顺达拉国王|咖啡·直播36
+https://hello.ooo0ooo.top/live/4647041.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B2 福冈新锐 vs 福岛火绊|咖啡·高清15
+https://hello.ooo0ooo.top/play/3934661.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 大阪七福神 vs 宇都宫皇者|咖啡·高清13
+https://hello.ooo0ooo.top/play/3935012.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 首尔三星雷电 vs 高阳索诺天枪|咖啡·高清9
+https://hello.ooo0ooo.top/play/3933781.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】韩女甲 龙仁三星女篮 vs 富川KEB女篮|咖啡·高清10
+https://hello.ooo0ooo.top/play/3946084.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 千叶喷射机 vs 横滨海盗|咖啡·高清11
+https://hello.ooo0ooo.top/play/3935310.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 富山松鸡 vs 长崎维尔卡|咖啡·高清14
+https://hello.ooo0ooo.top/play/3934863.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 三远新凤凰 vs 名古屋钻石海豚|咖啡·高清12
+https://hello.ooo0ooo.top/play/3935161.m3u8
+#EXTINF:-1 group-title="足球",【足球】澳超 悉尼FC vs 珀斯光荣|咖啡·原声9
+https://pul-tenm.gkykp.com/live/sd-1-4590392.m3u8?txSecret=b1cc05c0857b49db711b9679a27cb2f7&txTime=6B265B40
+#EXTINF:-1 group-title="足球",【足球】马来超 柔佛新山 vs 沙巴|咖啡·原声10
+https://pul-tenm.gkykp.com/live/sd-1-4598780.m3u8?txSecret=d4bb377c1e4204f887c86bb711fa1dd4&txTime=6B265B40
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 三远新凤凰 vs 名古屋钻石海豚|咖啡·原声17
+https://pul-tenm.gkykp.com/live/sd-2-3935161.m3u8?txSecret=e5c61bce6334e7d4275fd8dc2cd45983&txTime=6B265B40
+#EXTINF:-1 group-title="足球",【足球】印尼甲 佩斯克谏义里 vs 爪哇联|咖啡·原声2
+https://pul-tenm.gkykp.com/live/sd-1-4614465.m3u8?txSecret=6b13156f2fc8be284ef1a04364ca650a&txTime=6B265B40
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 富山松鸡 vs 长崎维尔卡|咖啡·原声15
+https://pul-tenm.gkykp.com/live/sd-2-3934863.m3u8?txSecret=938299ada933779eac4c5b92567ca7fb&txTime=6B265B40
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 大阪七福神 vs 宇都宫皇者|咖啡·原声16
+https://pul-tenm.gkykp.com/live/sd-2-3935012.m3u8?txSecret=a2c507cc1fab52f24f7301722c6aeb87&txTime=6B265B40
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 首尔三星雷电 vs 高阳索诺天枪|咖啡·原声11
+https://pul-tenm.gkykp.com/live/sd-2-3933781.m3u8?txSecret=2c5348614fc07c89a502d4ef46e3769f&txTime=6B265B40
+#EXTINF:-1 group-title="篮球",【篮球】日篮B2 福冈新锐 vs 福岛火绊|咖啡·原声14
+https://pul-tenm.gkykp.com/live/sd-2-3934661.m3u8?txSecret=19a3332c60af901bc551b6d74e84694c&txTime=6B265B40
+#EXTINF:-1 group-title="足球",【足球】越南甲 黎明西贡 vs PVF人民公安|咖啡·原声13
+https://pul-tenm.gkykp.com/live/sd-1-4639916.m3u8?txSecret=e8511001020cff8b15739a613fb1bb79&txTime=6B265B40
+#EXTINF:-1 group-title="足球",【足球】孟加拉联 富通FC vs PWD体育|咖啡·原声8
+https://pul-tenm.gkykp.com/live/sd-1-4647043.m3u8?txSecret=71d75050802c61d1fed45184146fc163&txTime=6B265B40
+#EXTINF:-1 group-title="篮球",【篮球】韩女甲 龙仁三星女篮 vs 富川KEB女篮|咖啡·原声12
+https://pul-tenm.gkykp.com/live/sd-2-3946084.m3u8?txSecret=d4214ae32b4ed8b58b538fc5167d9cbb&txTime=6B265B40
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 千叶喷射机 vs 横滨海盗|咖啡·原声18
+https://pul-tenm.gkykp.com/live/sd-2-3935310.m3u8?txSecret=1d548908c45977b04575794b6bc8af8f&txTime=6B265B40
+#EXTINF:-1 group-title="足球",【足球】孟加拉联 兄弟联盟 vs 巴斯顺达拉国王|咖啡·原声6
+https://pul-tenm.gkykp.com/live/sd-1-4647041.m3u8?txSecret=c2677c7a2f12833d4431aa828d6ca84a&txTime=6B265B40
