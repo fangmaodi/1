@@ -1,15 +1,9 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-21 05:34:24, 5 matches, 14 channels
+# 88zhibo+guazi+kafei live, updated 2026-12-21 05:54:11, 3 matches, 8 channels
 【篮球】NBA 快船 vs 步行者|线路X(原声)1,https://www.rtmpcdn.com/live/3710b73d-bba9-4841-a403-657be7cb3102.m3u8
 【篮球】NBA 快船 vs 步行者|线路X1,https://www.rtmpcdn.com/live/5083ef0b-f4df-4b50-9474-10dc60cfe147.m3u8
 【篮球】NBA 快船 vs 步行者|线路D1,https://hello.ooo0ooo.top/live/3931851.m3u8
 【篮球】NBA 快船 vs 步行者|线路H1,https://hello.ooo0ooo.top/live/3931851.m3u8
 【篮球】NBA 快船 vs 步行者|线路H2,https://hello.ooo0ooo.top/play/3931851.m3u8
 【篮球】NBA 快船 vs 步行者|线路X2,https://www.rtmpcdn.com/live/fe26ea2b-b082-4a2f-be5e-08530dd81137.m3u8
-【篮球】NBA 快船 vs 步行者|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931851.m3u8?auth_key=1797831262-0-0-5eac1a65d18c68262fb9a1513816fbab
-【篮球】NBA 快船 vs 步行者|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931851.m3u8?auth_key=1797831262-0-0-1a880e86cb178427bb27dfc859984856
-【篮球】NBA 快船 vs 步行者|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931851.m3u8?auth_key=1797831262-0-0-09f02e5a8d83eb43bedb8a90c71ae199
-【篮球】中台大专联 政治大学 vs 高雄师大|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960894.m3u8?auth_key=1797831263-0-0-bf0137690ccaa42c9aab858d224227db
-【篮球】中台大专联 文化大学 vs 辅仁大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960918.m3u8?auth_key=1797831263-0-0-7741029caccb638eacc0e5f78725f60c
-【篮球】NBA 步行者 vs 快船|咖啡·直播2,https://hello.ooo0ooo.top/live/3931851.m3u8
-【篮球】NBA 步行者 vs 快船|咖啡·原声2,https://pul-tenm.gkykp.com/live/hd-en-2-3931851.m3u8?txSecret=ff4ce73aad25b123d7af6e7a88544370&txTime=6B2A0BC8
-【篮球】NBA 步行者 vs 快船|咖啡·高清2,https://hello.ooo0ooo.top/play/3931851.m3u8
+【篮球】中台大专联 政治大学 vs 高雄师大|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960894.m3u8?auth_key=1797832448-0-0-47dbcf086017a12844b80ea9d3b0bf3e
+【篮球】中台大专联 文化大学 vs 辅仁大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960918.m3u8?auth_key=1797832449-0-0-e57e549ae7985142eb7ff9517fa560d8
