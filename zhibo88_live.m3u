@@ -1,6 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA发展联盟 墨西哥城队长 vs 威斯康星牧群|线路H1
-https://hello.ooo0ooo.top/live/3964948.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 步行者|线路X(原声)1
 https://www.rtmpcdn.com/live/3710b73d-bba9-4841-a403-657be7cb3102.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 步行者|线路X1
@@ -13,21 +11,19 @@ https://hello.ooo0ooo.top/live/3931851.m3u8
 https://hello.ooo0ooo.top/play/3931851.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 步行者|线路X2
 https://www.rtmpcdn.com/live/fe26ea2b-b082-4a2f-be5e-08530dd81137.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】中台大专联 中原大学 vs 体育大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3960893.m3u8?auth_key=1797826464-0-0-619fa6a3b3f8746621d2f4e93fe10405
 #EXTINF:-1 group-title="篮球",【篮球】中台大专联 台湾师大 vs 虎尾科大|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3960907.m3u8?auth_key=1797826466-0-0-288677b383f04f9a8c24b440a45fa000
+https://pullgz721.qmuiw.com/live/sd-2-3960907.m3u8?auth_key=1797827676-0-0-1a13722b5f7e5c578f54eaa2fb6fd08e
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 步行者|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931851.m3u8?auth_key=1797826467-0-0-132d1f73ac29c39b37e44d7ae064823b
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931851.m3u8?auth_key=1797827678-0-0-a7aeed65708414a5e945108cfc6a620b
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 步行者|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931851.m3u8?auth_key=1797826467-0-0-7fc947b92121967d18f00e8d2604e0b7
+https://pullgz721.qmuiw.com/live/hd-en-2-3931851.m3u8?auth_key=1797827678-0-0-f1fa5f73fd29d53bf000954a866acbcf
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 步行者|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931851.m3u8?auth_key=1797826467-0-0-f298d86c2f542535ebc07830cbc70dd5
+https://pullgz721.qmuiw.com/live/sd-2-3931851.m3u8?auth_key=1797827678-0-0-6481459d98694ef9a4ed23d21d4d4402
 #EXTINF:-1 group-title="篮球",【篮球】WNCAA 南加州大学女篮 vs 杜克大学女篮|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3965298.m3u8?auth_key=1797826468-0-0-ec6c7193be0b8052611e9528aac3642f
+https://pullgz721.qmuiw.com/live/sd-2-3965298.m3u8?auth_key=1797827679-0-0-e1aa190027f4800f55718aaf68dae662
 #EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 快船|咖啡·直播2
 https://hello.ooo0ooo.top/live/3931851.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 快船|咖啡·原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931851.m3u8?txSecret=1b4228349216cb7ad747ccdc540b8325&txTime=6B29F890
+https://pul-tenm.gkykp.com/live/hd-en-2-3931851.m3u8?txSecret=a9ea87b5707bd94b25429f4bc62d8408&txTime=6B29FD40
 #EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 快船|咖啡·高清2
 https://hello.ooo0ooo.top/play/3931851.m3u8
