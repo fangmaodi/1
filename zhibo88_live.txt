@@ -1,4 +1,4 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-22 05:34:22, 7 matches, 21 channels
+# 88zhibo+guazi+kafei live, updated 2026-12-22 05:36:36, 7 matches, 21 channels
 【篮球】NBA 湖人 vs 步行者|线路X1,https://www.rtmpcdn.com/live/983b4cd7-919f-4f36-ad30-355ea84aaf02.m3u8
 【篮球】NBA 湖人 vs 步行者|线路X(原声)1,https://www.rtmpcdn.com/live/c90b83a8-2ca7-43fd-b4e0-284ea709b6bb.m3u8
 【篮球】NBA 湖人 vs 步行者|线路D1,https://hello.ooo0ooo.top/live/3931860.m3u8
@@ -11,12 +11,12 @@
 【篮球】NBA 快船 vs 掘金|线路X2,https://www.rtmpcdn.com/live/55c28937-fed0-4634-8183-f6911bfb8a3a.m3u8
 【篮球】NBA 快船 vs 掘金|线路H1,https://hello.ooo0ooo.top/live/3931861.m3u8
 【篮球】NBA 快船 vs 掘金|线路H2,https://hello.ooo0ooo.top/play/3931861.m3u8
-【篮球】NBA 快船 vs 掘金|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931861.m3u8?auth_key=1797917660-0-0-bc6345f4f15e1e02ff894a36d6d192e4
-【篮球】NBA 快船 vs 掘金|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931861.m3u8?auth_key=1797917660-0-0-fbdb82e7818892ac64c3391742d04699
-【篮球】NBA 快船 vs 掘金|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931861.m3u8?auth_key=1797917660-0-0-8ac8a6d56b07c1fc3623bf44c098da93
-【篮球】韩发展联 水原KT音速弹二队 vs 首尔SK骑士后备|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3965288.m3u8?auth_key=1797917661-0-0-1e58efcc871df3c7fbc84745539e862e
-【篮球】中台大专联 义守大学 vs 政治大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960898.m3u8?auth_key=1797917661-0-0-bd02e2da8b3d5b3a00bcedd52e2ba798
-【篮球】中台大专联 辅仁大学 vs 台湾科技大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960922.m3u8?auth_key=1797917662-0-0-a889850bfee83087b9d74a53332bf4e3
+【篮球】NBA 快船 vs 掘金|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931861.m3u8?auth_key=1797917794-0-0-b1e7ecc021c94c35f46bcc9b2de6a578
+【篮球】NBA 快船 vs 掘金|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931861.m3u8?auth_key=1797917794-0-0-acaaa93dcdbadc005f5ba501a52d353a
+【篮球】NBA 快船 vs 掘金|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931861.m3u8?auth_key=1797917794-0-0-cef55b8cd14e4705050ab3e9a80e63a7
+【篮球】韩发展联 水原KT音速弹二队 vs 首尔SK骑士后备|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3965288.m3u8?auth_key=1797917795-0-0-b76ecd763076d1ebbd544bb1f9c6d226
+【篮球】中台大专联 义守大学 vs 政治大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960898.m3u8?auth_key=1797917795-0-0-165952000a9ebba560abb91c02aff627
+【篮球】中台大专联 辅仁大学 vs 台湾科技大学|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3960922.m3u8?auth_key=1797917796-0-0-15a1c343ece23ce500609c1cc299c611
 【篮球】NBA 掘金 vs 快船|咖啡·直播2,https://hello.ooo0ooo.top/live/3931861.m3u8
-【篮球】NBA 掘金 vs 快船|咖啡·原声6,https://pul-tenm.gkykp.com/live/hd-en-2-3931861.m3u8?txSecret=b491899eb3907827a151880a147cce14&txTime=6B2B5CD0
+【篮球】NBA 掘金 vs 快船|咖啡·原声6,https://pul-tenm.gkykp.com/live/hd-en-2-3931861.m3u8?txSecret=338b29d78c097d1dde96bc62615825d8&txTime=6B2B5DC0
 【篮球】NBA 掘金 vs 快船|咖啡·高清2,https://hello.ooo0ooo.top/play/3931861.m3u8
