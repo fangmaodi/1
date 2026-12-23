@@ -1,37 +1,73 @@
 #EXTM3U x-tvg-url=""
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 巴特勒大学 vs 马奎特大学|线路H1
 https://hello.ooo0ooo.top/live/3952215.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 骑士|线路X1
+https://www.rtmpcdn.com/live/68518f58-0740-43e1-8b36-9917c9928299.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 骑士|线路X(原声)1
+https://www.rtmpcdn.com/live/fa7649c7-f3a2-428e-9ec2-edf7a0197baa.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 奇才 vs 骑士|线路D1
+https://hello.ooo0ooo.top/live/3931867.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 黄蜂|线路X1
+https://www.rtmpcdn.com/live/422b75fa-31f7-48a6-9066-74e3bab84921.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 黄蜂|线路X(原声)1
+https://www.rtmpcdn.com/live/364ca88e-12f2-46ba-a25c-881df8be5db6.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 黄蜂|线路D1
+https://hello.ooo0ooo.top/live/3931866.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 老鹰 vs 活塞|线路X1
+https://www.rtmpcdn.com/live/cad5f2c6-8e6e-4d9a-a922-6007fc39f439.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 老鹰 vs 活塞|线路X(原声)1
+https://www.rtmpcdn.com/live/0d61bb13-070e-49f2-9fa5-03d41e58fb95.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 老鹰 vs 活塞|线路D1
+https://hello.ooo0ooo.top/live/3931865.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】巴奥罗联 里奥卡拉罗 vs 巴斯克特塔图|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-4010489.m3u8?auth_key=1798070051-0-0-051abe3204aff7e863a4bfd43c3ccbb7
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 尤尼奥科林蒂安 vs 摩日达斯克鲁济斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939572.m3u8?auth_key=1798068848-0-0-d35457aebe3091ef91ce10028452f4dc
+https://pullgz721.qmuiw.com/live/sd-2-3939572.m3u8?auth_key=1798070051-0-0-3537fe257019d415329c17aefb64c70e
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 保利斯塔诺 vs 克鲁塞罗|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939584.m3u8?auth_key=1798068849-0-0-a72e259c14d1ff636e11096d4c66e090
+https://pullgz721.qmuiw.com/live/sd-2-3939584.m3u8?auth_key=1798070052-0-0-f2247a56720015fc13448851a68454d6
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 科林蒂安 vs 米纳斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939755.m3u8?auth_key=1798068850-0-0-9db35a39630f747723e2cf45ba53f56c
+https://pullgz721.qmuiw.com/live/sd-2-3939755.m3u8?auth_key=1798070053-0-0-f7eb4b512251b222294a11ac975382b0
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 博塔弗戈 vs 奥萨斯科|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939768.m3u8?auth_key=1798068852-0-0-705ea71504c1164b2dd744e6e8ac2ad6
+https://pullgz721.qmuiw.com/live/sd-2-3939768.m3u8?auth_key=1798070055-0-0-35c6268c4f62d547dab6823f7fc8071a
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 弗拉门戈 vs 皮涅鲁斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939795.m3u8?auth_key=1798068853-0-0-b4db98d1fb1896aeaf816bfacc948feb
+https://pullgz721.qmuiw.com/live/sd-2-3939795.m3u8?auth_key=1798070055-0-0-c726729eb362402894cfc83c767977a9
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 巴特勒大学 vs 马奎特大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952215.m3u8?auth_key=1798068854-0-0-97a5681c167972bf92dad21d2d1385d3
+https://pullgz721.qmuiw.com/live/sd-2-3952215.m3u8?auth_key=1798070056-0-0-ad64913cb9210014481185850cbf7c2a
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 黄蜂|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931866.m3u8?auth_key=1798070056-0-0-5e87e7b65c883859e4436ce0253bcf59
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 黄蜂|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3931866.m3u8?auth_key=1798070056-0-0-7259e879e00c19fb8ae539b4d189a2ac
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 黄蜂|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3931866.m3u8?auth_key=1798070056-0-0-0f2bf39002bb2669f6393784aa2108e2
+#EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 魔术|咖啡·直播4
+https://hello.ooo0ooo.top/live/3931866.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 活塞 vs 老鹰|咖啡·直播9
+https://hello.ooo0ooo.top/live/3931865.m3u8
 #EXTINF:-1 group-title="足球",【足球】巴西甲 博塔弗戈 vs 奥萨斯科|咖啡·直播7
 https://hello.ooo0ooo.top/live/3939768.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 马奎特大学 vs 巴特勒大学|咖啡·直播20
-https://hello.ooo0ooo.top/live/3952215.m3u8
-#EXTINF:-1 group-title="足球",【足球】巴西甲 尤尼奥科林蒂安 vs 摩日达斯克鲁济斯|咖啡·直播1
-https://hello.ooo0ooo.top/live/3939572.m3u8
 #EXTINF:-1 group-title="足球",【足球】巴西甲 科林蒂安 vs 米纳斯|咖啡·直播6
 https://hello.ooo0ooo.top/live/3939755.m3u8
 #EXTINF:-1 group-title="足球",【足球】巴西甲 保利斯塔诺 vs 克鲁塞罗|咖啡·直播5
 https://hello.ooo0ooo.top/live/3939584.m3u8
 #EXTINF:-1 group-title="足球",【足球】巴西甲 弗拉门戈 vs 皮涅鲁斯|咖啡·直播8
 https://hello.ooo0ooo.top/live/3939795.m3u8
-#EXTINF:-1 group-title="足球",【足球】巴西甲 保利斯塔诺 vs 克鲁塞罗|咖啡·原声5
-https://pul-tenm.gkykp.com/live/sd-2-3939584.m3u8?txSecret=cbb4f6c1ae66e04d91637c31822b99da&txTime=6B2DAB70
+#EXTINF:-1 group-title="足球",【足球】巴西甲 尤尼奥科林蒂安 vs 摩日达斯克鲁济斯|咖啡·直播1
+https://hello.ooo0ooo.top/live/3939572.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 马奎特大学 vs 巴特勒大学|咖啡·直播20
+https://hello.ooo0ooo.top/live/3952215.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 骑士 vs 奇才|咖啡·直播10
+https://hello.ooo0ooo.top/live/3931867.m3u8
+#EXTINF:-1 group-title="足球",【足球】牙买超 金斯敦水房 vs 胡曼伯狮子|咖啡·直播21
+https://hello.ooo0ooo.top/live/4680588.m3u8
+#EXTINF:-1 group-title="足球",【足球】牙买超 金斯敦水房 vs 胡曼伯狮子|咖啡·原声11
+https://pul-tenm.gkykp.com/live/sd-1-4680588.m3u8?txSecret=1c78c032d608b3c95de35f6cc4cf43c2&txTime=6B2DB020
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 马奎特大学 vs 巴特勒大学|咖啡·原声3
-https://pul-tenm.gkykp.com/live/sd-2-3952215.m3u8?txSecret=c5d2f93e06a29cad2090c811aa0d25ee&txTime=6B2DAB70
+https://pul-tenm.gkykp.com/live/sd-2-3952215.m3u8?txSecret=b3cbebc045e72b572226f634a6de6700&txTime=6B2DB020
 #EXTINF:-1 group-title="足球",【足球】巴西甲 尤尼奥科林蒂安 vs 摩日达斯克鲁济斯|咖啡·原声2
-https://pul-tenm.gkykp.com/live/sd-2-3939572.m3u8?txSecret=1475c216cd018ed7ec110c5732d68bce&txTime=6B2DAB70
-#EXTINF:-1 group-title="足球",【足球】巴西甲 博塔弗戈 vs 奥萨斯科|咖啡·原声4
-https://pul-tenm.gkykp.com/live/sd-2-3939768.m3u8?txSecret=af848b3ebe3ea92864b11c4639e55b37&txTime=6B2DAB70
+https://pul-tenm.gkykp.com/live/sd-2-3939572.m3u8?txSecret=3d07f3e8c3df02a30f0c03d313e9d431&txTime=6B2DB020
 #EXTINF:-1 group-title="足球",【足球】巴西甲 弗拉门戈 vs 皮涅鲁斯|咖啡·原声6
-https://pul-tenm.gkykp.com/live/sd-2-3939795.m3u8?txSecret=8e802e9639094080226d979e7f28a29c&txTime=6B2DAB70
+https://pul-tenm.gkykp.com/live/sd-2-3939795.m3u8?txSecret=1648deca0a3b1d1807374cece16227a3&txTime=6B2DB020
+#EXTINF:-1 group-title="足球",【足球】巴西甲 保利斯塔诺 vs 克鲁塞罗|咖啡·原声5
+https://pul-tenm.gkykp.com/live/sd-2-3939584.m3u8?txSecret=94fe3940391289bbb62971972db2dc2d&txTime=6B2DB020
+#EXTINF:-1 group-title="足球",【足球】巴西甲 博塔弗戈 vs 奥萨斯科|咖啡·原声4
+https://pul-tenm.gkykp.com/live/sd-2-3939768.m3u8?txSecret=eef640b1331b318b021fc0a46d9edaea&txTime=6B2DB020
