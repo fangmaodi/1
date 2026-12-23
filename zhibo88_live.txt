@@ -1,6 +1,4 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-23 04:55:16, 14 matches, 25 channels
-【篮球】NCAA 犹他大学 vs 南犹他大学|线路H1,https://hello.ooo0ooo.top/live/3951742.m3u8
-【篮球】NCAA 杨百翰大学 vs 拉萨尔大学|线路H1,https://hello.ooo0ooo.top/live/3951898.m3u8
+# 88zhibo+guazi+kafei live, updated 2026-12-23 05:15:29, 9 matches, 17 channels
 【篮球】NCAA 加州州立北岭分校 vs 北达科他州立大学|线路H1,https://hello.ooo0ooo.top/live/3952064.m3u8
 【篮球】NCAA 西雅图大学 vs 加州大学戴维斯分校|线路H1,https://hello.ooo0ooo.top/live/3952718.m3u8
 【篮球】NCAA 萨克拉门托州立大学 vs 太平洋大学|线路H1,https://hello.ooo0ooo.top/live/3953619.m3u8
@@ -15,12 +13,6 @@
 【篮球】NBA 独行侠 vs 勇士|咖啡·直播4,https://hello.ooo0ooo.top/live/3931864.m3u8
 【篮球】NCAA 西密西根大学 vs 南加州大学|咖啡·直播2,https://hello.ooo0ooo.top/live/3951632.m3u8
 【篮球】NCAA 华盛顿州立大学 vs 东华盛顿大学|咖啡·直播3,https://hello.ooo0ooo.top/live/3953190.m3u8
-【篮球】NCAA 加州大学戴维斯分校 vs 西雅图大学|咖啡·直播12,https://hello.ooo0ooo.top/live/3952718.m3u8
-【篮球】NCAA 太平洋大学 vs 萨克拉门托州立大学|咖啡·直播9,https://hello.ooo0ooo.top/live/3953619.m3u8
-【篮球】NCAA 北达科他州立大学 vs 加州州立北岭分校|咖啡·直播11,https://hello.ooo0ooo.top/live/3952064.m3u8
-【篮球】NBA 独行侠 vs 勇士|咖啡·原声8,https://pul-tenm.gkykp.com/live/hd-en-2-3931864.m3u8?txSecret=319e6a0f8772a1d4749949ba67770cbc&txTime=6B2CA568
-【篮球】NCAA 加州大学戴维斯分校 vs 西雅图大学|咖啡·原声12,https://pul-tenm.gkykp.com/live/sd-2-3952718.m3u8?txSecret=b3db15a4179df644a7ef26b66e7ff075&txTime=6B2CA568
-【篮球】NCAA 华盛顿州立大学 vs 东华盛顿大学|咖啡·原声3,https://pul-tenm.gkykp.com/live/sd-2-3953190.m3u8?txSecret=3553838603046f20a55c3d8c55b6036f&txTime=6B2CA568
-【篮球】NCAA 太平洋大学 vs 萨克拉门托州立大学|咖啡·原声10,https://pul-tenm.gkykp.com/live/sd-2-3953619.m3u8?txSecret=1c3247eeae93609031bd06f725c97994&txTime=6B2CA568
-【篮球】NCAA 北达科他州立大学 vs 加州州立北岭分校|咖啡·原声11,https://pul-tenm.gkykp.com/live/sd-2-3952064.m3u8?txSecret=fb893924486bbf7a3e6a16339ec43f2c&txTime=6B2CA568
+【篮球】NBA 独行侠 vs 勇士|咖啡·原声8,https://pul-tenm.gkykp.com/live/hd-en-2-3931864.m3u8?txSecret=2ba52fb4adaee75a4d19a2f47a4e4e3c&txTime=6B2CAA18
+【篮球】NCAA 华盛顿州立大学 vs 东华盛顿大学|咖啡·原声3,https://pul-tenm.gkykp.com/live/sd-2-3953190.m3u8?txSecret=1a849e22d46a4327636fc053af058475&txTime=6B2CAA18
 【篮球】NBA 独行侠 vs 勇士|咖啡·高清4,https://hello.ooo0ooo.top/play/3931864.m3u8
