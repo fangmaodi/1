@@ -1,7 +1,4 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-23 04:15:49, 17 matches, 28 channels
-【篮球】NCAA 南卫理公会大学 vs 俄克拉荷马大学|线路H1,https://hello.ooo0ooo.top/live/3951933.m3u8
-【篮球】NCAA 奥本大学 vs 理海大学|线路H1,https://hello.ooo0ooo.top/live/3953179.m3u8
-【篮球】NCAA 阿肯色州立 vs 克劳利岭学院|线路H1,https://hello.ooo0ooo.top/live/3953065.m3u8
+# 88zhibo+guazi+kafei live, updated 2026-12-23 04:35:23, 14 matches, 25 channels
 【篮球】NCAA 犹他大学 vs 南犹他大学|线路H1,https://hello.ooo0ooo.top/live/3951742.m3u8
 【篮球】NCAA 杨百翰大学 vs 拉萨尔大学|线路H1,https://hello.ooo0ooo.top/live/3951898.m3u8
 【篮球】NCAA 加州州立北岭分校 vs 北达科他州立大学|线路H1,https://hello.ooo0ooo.top/live/3952064.m3u8
@@ -18,12 +15,12 @@
 【篮球】NBA 独行侠 vs 勇士|咖啡·直播4,https://hello.ooo0ooo.top/live/3931864.m3u8
 【篮球】NCAA 华盛顿州立大学 vs 东华盛顿大学|咖啡·直播3,https://hello.ooo0ooo.top/live/3953190.m3u8
 【篮球】NCAA 西密西根大学 vs 南加州大学|咖啡·直播2,https://hello.ooo0ooo.top/live/3951632.m3u8
-【篮球】NCAA 加州大学戴维斯分校 vs 西雅图大学|咖啡·直播12,https://hello.ooo0ooo.top/live/3952718.m3u8
 【篮球】NCAA 太平洋大学 vs 萨克拉门托州立大学|咖啡·直播9,https://hello.ooo0ooo.top/live/3953619.m3u8
 【篮球】NCAA 北达科他州立大学 vs 加州州立北岭分校|咖啡·直播11,https://hello.ooo0ooo.top/live/3952064.m3u8
-【篮球】NBA 独行侠 vs 勇士|咖啡·原声8,https://pul-tenm.gkykp.com/live/hd-en-2-3931864.m3u8?txSecret=a15278e45ef2507c822cdf1dae80e088&txTime=6B2C9C08
-【篮球】NCAA 北达科他州立大学 vs 加州州立北岭分校|咖啡·原声11,https://pul-tenm.gkykp.com/live/sd-2-3952064.m3u8?txSecret=85bb397b67db23b26f295e3af2c8a590&txTime=6B2C9C08
-【篮球】NCAA 太平洋大学 vs 萨克拉门托州立大学|咖啡·原声10,https://pul-tenm.gkykp.com/live/sd-2-3953619.m3u8?txSecret=f9a2034426f3cc9ca655f0e4db7fd91e&txTime=6B2C9C08
-【篮球】NCAA 加州大学戴维斯分校 vs 西雅图大学|咖啡·原声12,https://pul-tenm.gkykp.com/live/sd-2-3952718.m3u8?txSecret=968c95c6ebb153131af2ff981eb7dd05&txTime=6B2C9C08
-【篮球】NCAA 华盛顿州立大学 vs 东华盛顿大学|咖啡·原声3,https://pul-tenm.gkykp.com/live/sd-2-3953190.m3u8?txSecret=110829a16cc8993b54d763ea940eb541&txTime=6B2C9C08
+【篮球】NCAA 加州大学戴维斯分校 vs 西雅图大学|咖啡·直播12,https://hello.ooo0ooo.top/live/3952718.m3u8
+【篮球】NBA 独行侠 vs 勇士|咖啡·原声8,https://pul-tenm.gkykp.com/live/hd-en-2-3931864.m3u8?txSecret=386a5a3496ec11793ab36ede87e0ad08&txTime=6B2CA0B8
+【篮球】NCAA 加州大学戴维斯分校 vs 西雅图大学|咖啡·原声12,https://pul-tenm.gkykp.com/live/sd-2-3952718.m3u8?txSecret=0203c82e60d1d6c6e208bd11c2d6c18f&txTime=6B2CA0B8
+【篮球】NCAA 太平洋大学 vs 萨克拉门托州立大学|咖啡·原声10,https://pul-tenm.gkykp.com/live/sd-2-3953619.m3u8?txSecret=04e2f25f37875b37857772c94b66f01e&txTime=6B2CA0B8
+【篮球】NCAA 华盛顿州立大学 vs 东华盛顿大学|咖啡·原声3,https://pul-tenm.gkykp.com/live/sd-2-3953190.m3u8?txSecret=cd374754abf13bd26c8041f0b43fccc3&txTime=6B2CA0B8
+【篮球】NCAA 北达科他州立大学 vs 加州州立北岭分校|咖啡·原声11,https://pul-tenm.gkykp.com/live/sd-2-3952064.m3u8?txSecret=62341fd963fd8c8238426483f5d79a51&txTime=6B2CA0B8
 【篮球】NBA 独行侠 vs 勇士|咖啡·高清4,https://hello.ooo0ooo.top/play/3931864.m3u8
