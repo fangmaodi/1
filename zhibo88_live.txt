@@ -1,14 +1,13 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-25 18:24:11, 5 matches, 13 channels
-【篮球】NBA 尼克斯 vs 马刺|线路X1,https://www.rtmpcdn.com/live/3b793160-69a6-40b8-83b5-5b09e5e4c4e2.m3u8
-【篮球】NBA 尼克斯 vs 马刺|线路X(原声)1,https://www.rtmpcdn.com/live/54a9ce27-e75f-4f5b-b11e-21b3b87e3fbc.m3u8
-【篮球】NBA 尼克斯 vs 马刺|线路D1,https://hello.ooo0ooo.top/live/3931248.m3u8
-【篮球】NBA 尼克斯 vs 马刺|线路X2,https://www.rtmpcdn.com/live/90b6b1ba-a4e4-4ae5-929f-b720a0888110.m3u8
-【篮球】NBA 尼克斯 vs 马刺|线路H1,https://hello.ooo0ooo.top/live/3931248.m3u8
-【篮球】NBA 尼克斯 vs 马刺|线路H2,https://hello.ooo0ooo.top/play/3931248.m3u8
-【篮球】NBA 尼克斯 vs 马刺|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931248.m3u8?auth_key=1798223049-0-0-5c1ac71a1662767419a53763ad9374e0
-【篮球】NBA 尼克斯 vs 马刺|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931248.m3u8?auth_key=1798223049-0-0-bf2731b1145d937f22a7b08e287f04b5
-【篮球】NBA 尼克斯 vs 马刺|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931248.m3u8?auth_key=1798223049-0-0-73e2471323a6a954e050c70f19570288
-【篮球】土女联杯 费内巴切女篮 vs 内斯贝艾登女篮|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-4010340.m3u8?auth_key=1798223050-0-0-45e2e03a4f455b18d4e7f2d7bbfbf8e2
-【篮球】NBA 马刺 vs 尼克斯|咖啡·直播2,https://hello.ooo0ooo.top/live/3931248.m3u8
-【篮球】NBA 马刺 vs 尼克斯|咖啡·原声4,https://pul-tenm.gkykp.com/live/hd-en-2-3931248.m3u8?txSecret=d24505630564809340bb8f09d7daeb6f&txTime=6B3005C8
-【篮球】NBA 马刺 vs 尼克斯|咖啡·高清2,https://hello.ooo0ooo.top/play/3931248.m3u8
+# 88zhibo+guazi+kafei live, updated 2026-12-25 23:14:52, 4 matches, 12 channels
+【篮球】NBA 湖人 vs 76人|线路X1,https://www.rtmpcdn.com/live/515947b9-83cd-49de-ac1f-5cd11b4e6260.m3u8
+【篮球】NBA 湖人 vs 76人|线路X(原声)1,https://www.rtmpcdn.com/live/e1496242-e8c7-47e6-b3ac-00b76b656835.m3u8
+【篮球】NBA 湖人 vs 76人|线路D1,https://hello.ooo0ooo.top/live/3931246.m3u8
+【篮球】NBA 湖人 vs 76人|线路H1,https://hello.ooo0ooo.top/live/3931246.m3u8
+【篮球】NBA 湖人 vs 76人|线路H2,https://hello.ooo0ooo.top/play/3931246.m3u8
+【篮球】NBA 湖人 vs 76人|线路X2,https://www.rtmpcdn.com/live/5d2a4e4d-71d5-49e9-9e22-d58d94a1f14f.m3u8
+【篮球】NBA 湖人 vs 76人|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931246.m3u8?auth_key=1798240491-0-0-37a65d29ebfcc5b130dfe7599ca3b3cf
+【篮球】NBA 湖人 vs 76人|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931246.m3u8?auth_key=1798240491-0-0-ccb6426e5df6752dd2f4a2ce245b8014
+【篮球】NBA 湖人 vs 76人|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931246.m3u8?auth_key=1798240491-0-0-76823153c6dead2be0c86e4fc6c00930
+【篮球】NBA 76人 vs 湖人|咖啡·直播2,https://hello.ooo0ooo.top/live/3931246.m3u8
+【篮球】NBA 76人 vs 湖人|咖啡·原声2,https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=73a2056f3f61eb53bdfae969c78a11e5&txTime=6B3049C0
+【篮球】NBA 76人 vs 湖人|咖啡·高清2,https://hello.ooo0ooo.top/play/3931246.m3u8
