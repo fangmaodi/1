@@ -1,12 +1,12 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-26 01:14:47, 3 matches, 11 channels
-【篮球】NBA 森林狼 vs 雷霆|线路X1,https://www.rtmpcdn.com/live/bda3e32f-e9ee-4d56-b4b9-f871bfd793da.m3u8
-【篮球】NBA 森林狼 vs 雷霆|线路X(原声)1,https://www.rtmpcdn.com/live/c8a1e97e-5287-4ef0-a7cf-b5e973e9d9e1.m3u8
+# 88zhibo+guazi+kafei live, updated 2026-12-26 01:34:53, 4 matches, 11 channels
 【篮球】NBA 森林狼 vs 雷霆|线路H1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931245_gqzm.m3u8?auth_key=1798250105-0-0-4ac177722898faac0eae41ad2ec5c129&token=923a82c16c9a830f&device=4&platform=rrty
 【篮球】NBA 森林狼 vs 雷霆|线路H2,https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=6873140a607e1bc95805f4aa55db2657&txTime=6B306220
 【篮球】NBA 森林狼 vs 雷霆|线路H3,https://pullal-ibo.njyg56.com/live/sd-6wXrYAxQK6Hm6k8csY.m3u8?auth_key=1798592019-0-0-c7d718e83d34c7bf9423e9efcc587819
-【篮球】NBA 森林狼 vs 雷霆|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931245.m3u8?auth_key=1798247686-0-0-8e2cb446abad587d7650bf2ece7aae1b
-【篮球】NBA 森林狼 vs 雷霆|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931245.m3u8?auth_key=1798247686-0-0-43e619aa41d5831cb0b8ac43be09ac02
-【篮球】NBA 森林狼 vs 雷霆|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931245.m3u8?auth_key=1798247686-0-0-3b67a338844a5e7c5c338ade06cff052
+【篮球】NBA 森林狼 vs 雷霆|线路X1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931245_gqzm.m3u8?auth_key=1798250297-0-0-f09554e92502fafd5a39ab55d1cf0b86&token=48ad65f08640393b&device=4&platform=rrty
+【篮球】NBA 森林狼 vs 雷霆|线路X(原声)1,https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=2aaf4c381617d1e9f5b2dc7ab43b5e2f&txTime=6B306298
+【篮球】NBA 森林狼 vs 雷霆|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931245.m3u8?auth_key=1798248892-0-0-b788ece4220ce9e9d045e5cfdf542312
+【篮球】NBA 森林狼 vs 雷霆|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931245.m3u8?auth_key=1798248892-0-0-124e083f3a1f0b9c34b953d0f8d32d28
+【篮球】NBA 森林狼 vs 雷霆|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931245.m3u8?auth_key=1798248892-0-0-4e251de1edc3056c6c1bfda083e1d57b
 【篮球】NBA 雷霆 vs 森林狼|咖啡·直播1,https://hello.ooo0ooo.top/live/3931245.m3u8
-【篮球】NBA 雷霆 vs 森林狼|咖啡·原声1,https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=77ae84d5583950a2ee655239d1a9bd9c&txTime=6B3065E0
+【篮球】NBA 雷霆 vs 森林狼|咖啡·原声1,https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=211cae90b4309f9531129a817da678f7&txTime=6B306B08
 【篮球】NBA 雷霆 vs 森林狼|咖啡·高清1,https://hello.ooo0ooo.top/play/3931245.m3u8
