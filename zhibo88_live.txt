@@ -1,13 +1,15 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-26 00:34:28, 3 matches, 12 channels
+# 88zhibo+guazi+kafei live, updated 2026-12-26 00:54:14, 4 matches, 14 channels
 【篮球】NBA 湖人 vs 76人|线路X2,https://www.rtmpcdn.com/live/5d2a4e4d-71d5-49e9-9e22-d58d94a1f14f.m3u8
 【篮球】NBA 湖人 vs 76人|线路X1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931246_gqzm.m3u8?auth_key=1798245616-0-0-335ce59f30d86b49a0ffea74018e3e31&token=3c414854c120b546&device=4&platform=rrty
 【篮球】NBA 湖人 vs 76人|线路H3,https://pullal-ibo.njyg56.com/live/sd-6wXrYAxQKCtCiBcNLE.m3u8?auth_key=1798581289-0-0-9a4e7d6c8ba937f5af08d8fcbddde773
 【篮球】NBA 湖人 vs 76人|线路X(原声)1,https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=50c1c6db2329f83708ac000c14684c51&txTime=6B3040D8
 【篮球】NBA 湖人 vs 76人|线路H1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931246_gqzm.m3u8?auth_key=1798247505-0-0-92b4b492987e03052d8cdbbc4dbf909a&token=0273d8b9e79ec013&device=4&platform=rrty
 【篮球】NBA 湖人 vs 76人|线路H2,https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=2b561c149aeab5bd77263a2064019437&txTime=6B305848
-【篮球】NBA 湖人 vs 76人|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931246.m3u8?auth_key=1798245267-0-0-dcd94f745fd887e83ce048df4b28e0b6
-【篮球】NBA 湖人 vs 76人|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931246.m3u8?auth_key=1798245267-0-0-e8f6b76a290803a2e2ed8ee6d3b7cb27
-【篮球】NBA 湖人 vs 76人|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931246.m3u8?auth_key=1798245267-0-0-2a7b563116d6a4f402ece759061e6b45
-【篮球】NBA 76人 vs 湖人|咖啡·直播2,https://hello.ooo0ooo.top/live/3931246.m3u8
-【篮球】NBA 76人 vs 湖人|咖啡·原声2,https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=0e5051726e5b05e086abd8b3d9dadb8d&txTime=6B305C80
-【篮球】NBA 76人 vs 湖人|咖啡·高清2,https://hello.ooo0ooo.top/play/3931246.m3u8
+【篮球】NBA 森林狼 vs 雷霆|线路X1,https://www.rtmpcdn.com/live/bda3e32f-e9ee-4d56-b4b9-f871bfd793da.m3u8
+【篮球】NBA 森林狼 vs 雷霆|线路X(原声)1,https://www.rtmpcdn.com/live/c8a1e97e-5287-4ef0-a7cf-b5e973e9d9e1.m3u8
+【篮球】NBA 森林狼 vs 雷霆|线路D1,https://hello.ooo0ooo.top/live/3931245.m3u8
+【篮球】NBA 森林狼 vs 雷霆|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931245.m3u8?auth_key=1798246453-0-0-fd737215d85387687319c2eadbadc9f5
+【篮球】NBA 森林狼 vs 雷霆|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931245.m3u8?auth_key=1798246453-0-0-611b66cabb186fa29d5335f5b90fa5ee
+【篮球】NBA 森林狼 vs 雷霆|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931245.m3u8?auth_key=1798246453-0-0-31852069e54d7297d09983f361cc1d2f
+【篮球】NBA 雷霆 vs 森林狼|咖啡·直播1,https://hello.ooo0ooo.top/live/3931245.m3u8
+【篮球】NBA 雷霆 vs 森林狼|咖啡·原声1,https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=b40202e516ee2e32348e1084ebd5926b&txTime=6B306130
