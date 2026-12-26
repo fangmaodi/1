@@ -1,14 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 雷霆|线路H1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931245_gqzm.m3u8?auth_key=1798250105-0-0-4ac177722898faac0eae41ad2ec5c129&token=923a82c16c9a830f&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 雷霆|线路H2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=6873140a607e1bc95805f4aa55db2657&txTime=6B306220
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 雷霆|线路H3
-https://pullal-ibo.njyg56.com/live/sd-6wXrYAxQK6Hm6k8csY.m3u8?auth_key=1798592019-0-0-c7d718e83d34c7bf9423e9efcc587819
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 雷霆|线路X1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931245_gqzm.m3u8?auth_key=1798250297-0-0-f09554e92502fafd5a39ab55d1cf0b86&token=48ad65f08640393b&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 雷霆|线路X(原声)1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=2aaf4c381617d1e9f5b2dc7ab43b5e2f&txTime=6B306298
 #EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|线路X1
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931242_gqzm.m3u8?auth_key=1798258725-0-0-ae2e39ee776b457a860fac8339fd2299&token=688c6c67d234b2a3&device=4&platform=rrty
 #EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|线路X(原声)1
@@ -20,14 +10,62 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931242_gqzm.m3u8?auth_key=1798259092
 #EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|线路H2
 https://pul-tenm.gkykp.com/live/hd-en-2-3931242.m3u8?txSecret=72fab4f61a26b12a8f59a743b2945e37&txTime=6B3085C0
 #EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931242.m3u8?auth_key=1798257266-0-0-7ffc6d9efaa3377f67c0ef1fdbc94943
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931242.m3u8?auth_key=1798258457-0-0-aaded79adaeb647ec2e3f3135f49b198
 #EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931242.m3u8?auth_key=1798257266-0-0-3a2f81a1d5a92db165f8dddeed872df9
+https://pullgz721.qmuiw.com/live/hd-en-2-3931242.m3u8?auth_key=1798258457-0-0-a842f256010ba7d1d09fa42b4b08dcdd
 #EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 掘金|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931242.m3u8?auth_key=1798257266-0-0-df3e79a0c86b6b477510ccd482493845
+https://pullgz721.qmuiw.com/live/sd-2-3931242.m3u8?auth_key=1798258457-0-0-54e2c48639eb7fb33537d983cf3d59e2
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 电装小仙女女篮 vs 丰田阳光女篮|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3929790.m3u8?auth_key=1798258458-0-0-0009e0fbf5a25c25d17a556fd48c2948
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 电装小仙女女篮 vs 丰田阳光女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3929790.m3u8?auth_key=1798258458-0-0-ff3e7f29f78fe10c33d486877ca34cb9
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 丰田羚羊女篮 vs 爱信飞翼女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3929661.m3u8?auth_key=1798258458-0-0-7164ff742a97a65a97538afd854327ab
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 东京日月女篮 vs 姬路白鹭女篮|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3964562.m3u8?auth_key=1798258459-0-0-6235ffcd95faa7a7935e1f7d710d9c0c
+#EXTINF:-1 group-title="篮球",【篮球】日篮超 信州勇士 vs 长崎维尔卡|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3934950.m3u8?auth_key=1798258459-0-0-43c9ea2c5d6b52a75785181ed035fc5a
+#EXTINF:-1 group-title="篮球",【篮球】日篮超 信州勇士 vs 长崎维尔卡|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3934950.m3u8?auth_key=1798258459-0-0-dfac2059a561139eae161ee536f55331
+#EXTINF:-1 group-title="篮球",【篮球】日篮甲 新潟天鹅 vs 东京八王子市火车|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3934989.m3u8?auth_key=1798258460-0-0-f66b9fa8b2e8856b1fe6e3ebce7e9801
+#EXTINF:-1 group-title="篮球",【篮球】日篮甲 新潟天鹅 vs 东京八王子市火车|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3934989.m3u8?auth_key=1798258460-0-0-e20624fe7520d2c4c4424b36174e847f
+#EXTINF:-1 group-title="篮球",【篮球】日篮甲 东京地球之友 vs 东京联合|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3935138.m3u8?auth_key=1798258460-0-0-2b661db217a5ff92dd8c9c48c979d0cc
+#EXTINF:-1 group-title="篮球",【篮球】日篮甲 东京地球之友 vs 东京联合|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3935138.m3u8?auth_key=1798258460-0-0-984be5b5de53b83144329e2f8be57e37
 #EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 勇士|咖啡·直播3
 https://hello.ooo0ooo.top/live/3931242.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 东京日月女篮 vs 姬路白鹭女篮|咖啡·直播4
+https://hello.ooo0ooo.top/live/3964562.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 电装小仙女女篮 vs 丰田阳光女篮|咖啡·直播5
+https://hello.ooo0ooo.top/live/3929790.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 岛根魔术 vs 佐贺气球人|咖啡·直播10
+https://hello.ooo0ooo.top/live/3935041.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 丰田羚羊女篮 vs 爱信飞翼女篮|咖啡·直播6
+https://hello.ooo0ooo.top/live/3929661.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B2 东京地球之友 vs 东京联合|咖啡·直播8
+https://hello.ooo0ooo.top/live/3935138.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 信州勇士 vs 长崎维尔卡|咖啡·直播9
+https://hello.ooo0ooo.top/live/3934950.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】日篮B2 新潟天鹅 vs 东京八王子市火车|咖啡·直播7
+https://hello.ooo0ooo.top/live/3934989.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 勇士|咖啡·原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931242.m3u8?txSecret=aa93a5f8be412d5add16cb5b512963f5&txTime=6B308B60
+https://pul-tenm.gkykp.com/live/hd-en-2-3931242.m3u8?txSecret=e5a197caaa85e6cc91312de31e673542&txTime=6B309010
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 电装小仙女女篮 vs 丰田阳光女篮|咖啡·原声4
+https://pul-tenm.gkykp.com/live/hd-en-2-3929790.m3u8?txSecret=381b6bca25b86457e9c4edf059e52f83&txTime=6B309010
+#EXTINF:-1 group-title="篮球",【篮球】日篮B2 新潟天鹅 vs 东京八王子市火车|咖啡·原声7
+https://pul-tenm.gkykp.com/live/hd-en-2-3934989.m3u8?txSecret=04f44449a2ba84dbfa39148b301d13cb&txTime=6B309010
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 信州勇士 vs 长崎维尔卡|咖啡·原声6
+https://pul-tenm.gkykp.com/live/hd-en-2-3934950.m3u8?txSecret=73be614d6d23c5b14e3dfc0d5e154762&txTime=6B309010
+#EXTINF:-1 group-title="篮球",【篮球】日篮B1 岛根魔术 vs 佐贺气球人|咖啡·原声9
+https://pul-tenm.gkykp.com/live/hd-en-2-3935041.m3u8?txSecret=8ba6fedb912b584582d13f46de294326&txTime=6B309010
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 丰田羚羊女篮 vs 爱信飞翼女篮|咖啡·原声3
+https://pul-tenm.gkykp.com/live/sd-2-3929661.m3u8?txSecret=4d0070406d57b23f3c8ecdb8b994905f&txTime=6B309010
+#EXTINF:-1 group-title="篮球",【篮球】日篮B2 东京地球之友 vs 东京联合|咖啡·原声8
+https://pul-tenm.gkykp.com/live/hd-en-2-3935138.m3u8?txSecret=067001ff8d087e6aa672471aeefe8625&txTime=6B309010
+#EXTINF:-1 group-title="篮球",【篮球】日女甲 东京日月女篮 vs 姬路白鹭女篮|咖啡·原声5
+https://pul-tenm.gkykp.com/live/sd-2-3964562.m3u8?txSecret=d6f52dc627f9f04adbf74c77c7587a63&txTime=6B309010
 #EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 勇士|咖啡·高清3
 https://hello.ooo0ooo.top/play/3931242.m3u8
