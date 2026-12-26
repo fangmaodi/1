@@ -1,13 +1,14 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-25 23:54:25, 4 matches, 12 channels
-【篮球】NBA 湖人 vs 76人|线路X1,https://www.rtmpcdn.com/live/515947b9-83cd-49de-ac1f-5cd11b4e6260.m3u8
-【篮球】NBA 湖人 vs 76人|线路X(原声)1,https://www.rtmpcdn.com/live/e1496242-e8c7-47e6-b3ac-00b76b656835.m3u8
+# 88zhibo+guazi+kafei live, updated 2026-12-26 00:14:14, 4 matches, 13 channels
 【篮球】NBA 湖人 vs 76人|线路D1,https://hello.ooo0ooo.top/live/3931246.m3u8
 【篮球】NBA 湖人 vs 76人|线路H1,https://hello.ooo0ooo.top/live/3931246.m3u8
 【篮球】NBA 湖人 vs 76人|线路H2,https://hello.ooo0ooo.top/play/3931246.m3u8
 【篮球】NBA 湖人 vs 76人|线路X2,https://www.rtmpcdn.com/live/5d2a4e4d-71d5-49e9-9e22-d58d94a1f14f.m3u8
-【篮球】NBA 湖人 vs 76人|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931246.m3u8?auth_key=1798242864-0-0-f9ad7db5efa1776a3cd36d7e3e9a5560
-【篮球】NBA 湖人 vs 76人|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931246.m3u8?auth_key=1798242864-0-0-8007afd675dacb3e695b7f901ef92c6d
-【篮球】NBA 湖人 vs 76人|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931246.m3u8?auth_key=1798242864-0-0-ed8748363d5ed7eba752215010ce49c7
+【篮球】NBA 湖人 vs 76人|线路X1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931246_gqzm.m3u8?auth_key=1798245616-0-0-335ce59f30d86b49a0ffea74018e3e31&token=3c414854c120b546&device=4&platform=rrty
+【篮球】NBA 湖人 vs 76人|线路X2,https://pullal-ibo.njyg56.com/live/sd-6wXrYAxQKCtCiBcNLE.m3u8?auth_key=1798581289-0-0-9a4e7d6c8ba937f5af08d8fcbddde773
+【篮球】NBA 湖人 vs 76人|线路X(原声)1,https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=50c1c6db2329f83708ac000c14684c51&txTime=6B3040D8
+【篮球】NBA 湖人 vs 76人|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931246.m3u8?auth_key=1798244053-0-0-f60eca3a360826ce8a9791aa6dcb30a8
+【篮球】NBA 湖人 vs 76人|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931246.m3u8?auth_key=1798244053-0-0-0c514c82c69795a7d4b95b4c296b0f9e
+【篮球】NBA 湖人 vs 76人|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931246.m3u8?auth_key=1798244053-0-0-56ee1bff0c31984d4502371c6453358c
 【篮球】NBA 76人 vs 湖人|咖啡·直播2,https://hello.ooo0ooo.top/live/3931246.m3u8
-【篮球】NBA 76人 vs 湖人|咖啡·原声2,https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=844f8eab9b602e466a1cc79d4af7cbcb&txTime=6B305398
+【篮球】NBA 76人 vs 湖人|咖啡·原声2,https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=b7de6ea859cfaad7039254bf0a9ead89&txTime=6B3057D0
 【篮球】NBA 76人 vs 湖人|咖啡·高清2,https://hello.ooo0ooo.top/play/3931246.m3u8
