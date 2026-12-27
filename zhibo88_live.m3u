@@ -1,7 +1,7 @@
 #EXTM3U x-tvg-url=""
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 步行者|线路X1
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931882_gqzm.m3u8?auth_key=1798325811-0-0-a77ebcbdcd229d235b9a5ad020a27daa&token=c21c41bcaf85d6fa&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 步行者|线路X2
+#EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 步行者|线路H3
 https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pZNbbtjxFb4.m3u8?auth_key=1798667437-0-0-2d3552415969ce5346f08a75da62fe25
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 步行者|线路H2
 https://pul-tenm.gkykp.com/live/hd-en-2-3931882.m3u8?txSecret=348ce49dd7a60adc00920a1a122c1928&txTime=6B318970
@@ -11,7 +11,7 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931882_gqzm.m3u8?auth_key=1798325705
 https://pul-tenm.gkykp.com/live/hd-en-2-3931882.m3u8?txSecret=fb284e2391281888b83e2e8c18549081&txTime=6B3189E8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 鹈鹕|线路X2
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931883_gqzm.m3u8?auth_key=1798329497-0-0-4bc8ec412a25da822f5afb987175fe0e&token=7e3273f5dce85d88&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 鹈鹕|线路X3
+#EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 鹈鹕|线路H3
 https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pZLQ82G8LSA.m3u8?auth_key=1798671108-0-0-c189d59ed033647adaa450f93b9421a2
 #EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 鹈鹕|线路X(原声)1
 https://pul-tenm.gkykp.com/live/sd-2-3931883.m3u8?txSecret=6a0d87a5e1e7d57f55fc0e19f730e6ae&txTime=6B3188F8
@@ -21,18 +21,34 @@ https://pul-tenm.gkykp.com/live/hd-en-2-3931883.m3u8?txSecret=0f86296736b0c88059
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931883_gqzm.m3u8?auth_key=1798329307-0-0-e2aca955359f01b7a7d9c4403a4aeb4c&token=d6cd9b3de261c2b0&device=4&platform=rrty
 #EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 鹈鹕|线路H2
 https://pul-tenm.gkykp.com/live/hd-en-2-3931883.m3u8?txSecret=ea7b54bc72f2052393c131f54cd062e1&txTime=6B319780
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 猛龙|线路X1
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931884_gqzm.m3u8?auth_key=1798333056-0-0-a0a9896a1bf9bb19092f4337392d23d4&token=4fa64a2382d18712&device=4&platform=rrty
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 猛龙|线路H3
+https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pZSzZdhc5tr.m3u8?auth_key=1798674801-0-0-de25539b40a7ab2b5c22ee48af424647
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 猛龙|线路X(原声)1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931884.m3u8?txSecret=6f678bb2e409be26a22bad57d701d5bf&txTime=6B31A590
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 猛龙|线路H1
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931884_gqzm.m3u8?auth_key=1798332888-0-0-8e67640816f3eb153821b362059cd6ba&token=66c816366a2e56b0&device=4&platform=rrty
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 猛龙|线路H2
+https://pul-tenm.gkykp.com/live/hd-en-2-3931884.m3u8?txSecret=792e97cdb39a1b143402e46a00609f81&txTime=6B31A608
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 步行者|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931882.m3u8?auth_key=1798329294-0-0-a54f3d3acd3619ddbe52c298e0abf571
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931882.m3u8?auth_key=1798330467-0-0-b32117c365bc1b3dd60b50c5526726ba
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 步行者|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931882.m3u8?auth_key=1798329294-0-0-d402d9347f3320f8317d31302b9d79f6
+https://pullgz721.qmuiw.com/live/hd-en-2-3931882.m3u8?auth_key=1798330467-0-0-617191e058189dccf7cf88d2374aecc7
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 步行者|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931882.m3u8?auth_key=1798329294-0-0-ce982c3442effeac5135809502470226
+https://pullgz721.qmuiw.com/live/sd-2-3931882.m3u8?auth_key=1798330467-0-0-5261970dca7a235be1e8937e3931de68
 #EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 鹈鹕|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931883.m3u8?auth_key=1798329295-0-0-d6b1cd184332c1006505271facf0aaf8
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931883.m3u8?auth_key=1798330468-0-0-343d2b1a9fbd8284dccadd2cf20e7caf
 #EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 鹈鹕|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931883.m3u8?auth_key=1798329295-0-0-5c71043beb74a448747d3aff1e0a10ce
+https://pullgz721.qmuiw.com/live/hd-en-2-3931883.m3u8?auth_key=1798330468-0-0-0b541ae411f33f2bd872055c825fd92f
 #EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 鹈鹕|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931883.m3u8?auth_key=1798329295-0-0-b35fe3d4cf656a13d2d5476f22c55300
+https://pullgz721.qmuiw.com/live/sd-2-3931883.m3u8?auth_key=1798330468-0-0-322ece63e7e5da8aba2039a5595ae569
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 猛龙|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931884.m3u8?auth_key=1798330469-0-0-9788d1b706b6a23678510d924fab0187
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 猛龙|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3931884.m3u8?auth_key=1798330469-0-0-f76e4d30a8cf6366d4c5d1eb3b9a6526
+#EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 猛龙|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3931884.m3u8?auth_key=1798330469-0-0-e48928bf526377ec256e98d33a24f5cb
 #EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 爵士|咖啡·直播3
 https://hello.ooo0ooo.top/live/3931882.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 鹈鹕 vs 篮网|咖啡·直播4
@@ -40,14 +56,14 @@ https://hello.ooo0ooo.top/live/3931883.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 猛龙 vs 魔术|咖啡·直播1
 https://hello.ooo0ooo.top/live/3931884.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 爵士|咖啡·原声1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931882.m3u8?txSecret=631397c0cf0a25d6f560c2c1523db2a9&txTime=6B31A518
-#EXTINF:-1 group-title="篮球",【篮球】NBA 鹈鹕 vs 篮网|咖啡·原声3
-https://pul-tenm.gkykp.com/live/hd-en-2-3931883.m3u8?txSecret=5c567deb455f00fb4fe1b41278b67d9c&txTime=6B31A518
+https://pul-tenm.gkykp.com/live/hd-en-2-3931882.m3u8?txSecret=b0d2238e17ccc202bdb4d775d7f28281&txTime=6B31A951
 #EXTINF:-1 group-title="篮球",【篮球】NBA 猛龙 vs 魔术|咖啡·原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931884.m3u8?txSecret=d518240f2fff2239b836fd8b14dc3a9e&txTime=6B31A518
+https://pul-tenm.gkykp.com/live/hd-en-2-3931884.m3u8?txSecret=3f8cefde5b23cc14744aee08e121d4c9&txTime=6B31A951
+#EXTINF:-1 group-title="篮球",【篮球】NBA 鹈鹕 vs 篮网|咖啡·原声3
+https://pul-tenm.gkykp.com/live/hd-en-2-3931883.m3u8?txSecret=f4ad86e4708aa3c419a37e01ff4638bb&txTime=6B31A951
 #EXTINF:-1 group-title="篮球",【篮球】NBA 鹈鹕 vs 篮网|咖啡·高清4
 https://hello.ooo0ooo.top/play/3931883.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 猛龙 vs 魔术|咖啡·高清1
-https://hello.ooo0ooo.top/play/3931884.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 爵士|咖啡·高清3
 https://hello.ooo0ooo.top/play/3931882.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 猛龙 vs 魔术|咖啡·高清1
+https://hello.ooo0ooo.top/play/3931884.m3u8
