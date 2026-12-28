@@ -1,14 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 步行者|线路X1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931896_gqzm.m3u8?auth_key=1798423083-0-0-345af1717e91043a9ea20bbd7c24863a&token=a082090b51d915fc&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 步行者|线路X2
-https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pPpiWZqmJw8.m3u8?auth_key=1798764791-0-0-4baa00905679d976dfe6d18bc58c298d
-#EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 步行者|线路X(原声)1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931896.m3u8?txSecret=908d2335972977d585ae61c2a61d0bcc&txTime=6B330520
-#EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 步行者|线路H1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931896_gqzm.m3u8?auth_key=1798422910-0-0-7589a4ee971e9a565209a9652c5bfed0&token=954589a3ac41e106&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 掘金 vs 步行者|线路H2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931896.m3u8?txSecret=87238f623be61f03a227628fa135588f&txTime=6B330CA0
 #EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 森林狼|线路H1
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931897_gqzm.m3u8?auth_key=1798423110-0-0-284d76cba61bdb9afa7a8f570bcd4496&token=6e6dfd04b22259f6&device=4&platform=rrty
 #EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 森林狼|线路H2
@@ -39,38 +29,26 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931898_gqzm.m3u8?auth_key=1798426551
 https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pPHwnP8CUna.m3u8?auth_key=1798768511-0-0-b20cb6634a7cce263ec3cb463d252de9
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 76人|线路H2
 https://pul-tenm.gkykp.com/live/hd-en-2-3931898.m3u8?txSecret=369f5a8c0c5d255046ff35203d291955&txTime=6B331A38
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 森林狼|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931897.m3u8?auth_key=1798430114-0-0-dc593c37c9712f5ae5958fb2a53044a5
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 森林狼|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931897.m3u8?auth_key=1798430114-0-0-091c6a7469c8ed2d3b0c8dc5fdb6d120
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 森林狼|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931897.m3u8?auth_key=1798430114-0-0-6177788f77c7717ba128d41b398de8f0
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 76人|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931898.m3u8?auth_key=1798430115-0-0-b6191ed05d09c25328737479f4d41e38
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931898.m3u8?auth_key=1798431258-0-0-7c4aef746464d0b11f25a528ce785176
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 76人|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931898.m3u8?auth_key=1798430115-0-0-023a41cc1df189e9d908af0fa430c715
+https://pullgz721.qmuiw.com/live/hd-en-2-3931898.m3u8?auth_key=1798431258-0-0-41c17eecca911f16f675c636b3afb9ba
 #EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 76人|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931898.m3u8?auth_key=1798430115-0-0-7eeb2a88e22d763fb4d6d00fa254705a
+https://pullgz721.qmuiw.com/live/sd-2-3931898.m3u8?auth_key=1798431258-0-0-a28d57adda255fa0f752774b3de5537c
 #EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 灰熊|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931899.m3u8?auth_key=1798430116-0-0-cd437661828d69679daa2b0bdbc8f6f5
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931899.m3u8?auth_key=1798431260-0-0-9fe1bf39a7abf4cad1b2c92c4688172f
 #EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 灰熊|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931899.m3u8?auth_key=1798430116-0-0-b0117b13385d4b31eaeec621461e8960
+https://pullgz721.qmuiw.com/live/hd-en-2-3931899.m3u8?auth_key=1798431260-0-0-d1ac72658c881b07e235e0a89bf7d494
 #EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 灰熊|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931899.m3u8?auth_key=1798430116-0-0-3940e85b5f3bbc5610c44d767e273e20
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 勇士|咖啡·直播6
-https://hello.ooo0ooo.top/live/3931897.m3u8
+https://pullgz721.qmuiw.com/live/sd-2-3931899.m3u8?auth_key=1798431260-0-0-56cdc85624c3607e99b9551b53d6de54
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 快船|咖啡·直播8
 https://hello.ooo0ooo.top/live/3931898.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 湖人|咖啡·直播7
 https://hello.ooo0ooo.top/live/3931899.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 勇士|咖啡·原声10
-https://pul-tenm.gkykp.com/live/hd-en-2-3931897.m3u8?txSecret=3ee569563f55bb73777bd0e92ac1ea78&txTime=6B332ED8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 快船|咖啡·原声11
-https://pul-tenm.gkykp.com/live/hd-en-2-3931898.m3u8?txSecret=e2243072aab0ba4c058b92437143c06d&txTime=6B332ED8
+https://pul-tenm.gkykp.com/live/hd-en-2-3931898.m3u8?txSecret=8b8a894ed8f1242d38ffae4110a81db5&txTime=6B333310
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 湖人|咖啡·原声12
-https://pul-tenm.gkykp.com/live/hd-en-2-3931899.m3u8?txSecret=342a454a58c2e75d7978090997485d8f&txTime=6B332ED8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 森林狼 vs 勇士|咖啡·高清6
-https://hello.ooo0ooo.top/play/3931897.m3u8
+https://pul-tenm.gkykp.com/live/hd-en-2-3931899.m3u8?txSecret=3cdab9412eb45de0868d0ed6cc753070&txTime=6B333310
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 快船|咖啡·高清8
 https://hello.ooo0ooo.top/play/3931898.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 湖人|咖啡·高清7
