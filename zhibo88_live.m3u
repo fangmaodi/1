@@ -1,21 +1,3 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 灰熊|线路X1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931899_gqzm.m3u8?auth_key=1798426635-0-0-1dff61905d1a93e4749d353e3269b0ee&token=96319e394fbbbfbf&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 灰熊|线路X(原声)1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931899.m3u8?txSecret=b85e53f500e324048231701863f0c984&txTime=6B331330
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 灰熊|线路H1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931899_gqzm.m3u8?auth_key=1798426691-0-0-74ac32569c25de3a99365a392b20e452&token=325d3fc9d8a2a4f4&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 灰熊|线路H3
-https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pPFkJWeNZdg.m3u8?auth_key=1798768511-0-0-a84adc00b73fb57664a3051d998fb8df
-#EXTINF:-1 group-title="篮球",【篮球】NBA 湖人 vs 灰熊|线路H2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931899.m3u8?txSecret=29d7ac14f2cea644605b7cffab604396&txTime=6B331A38
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 76人|线路X1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931898_gqzm.m3u8?auth_key=1798426635-0-0-f9f9559e53041cb129c7e79034426b58&token=e4a2221fd54aaa81&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 76人|线路X(原声)1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931898.m3u8?txSecret=cf4ad64ad4776bb82ee10a459373219d&txTime=6B331330
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 76人|线路H1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931898_gqzm.m3u8?auth_key=1798426551-0-0-fd504dff5b131a98472e8163d173e923&token=efdc5da81538e645&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 76人|线路H3
-https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pPHwnP8CUna.m3u8?auth_key=1798768511-0-0-b20cb6634a7cce263ec3cb463d252de9
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 76人|线路H2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931898.m3u8?txSecret=369f5a8c0c5d255046ff35203d291955&txTime=6B331A38
+#EXTINF:-1 group-title="足球",【足球】印展联U21 联盟队U21 vs 旁遮普U21|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4689442.m3u8?auth_key=1798437273-0-0-39f187fbfa3bf200704a9be677785ab4
