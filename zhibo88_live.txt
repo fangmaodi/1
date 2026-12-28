@@ -1,9 +1,4 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-28 04:14:20, 8 matches, 27 channels
-【篮球】NBA 勇士 vs 森林狼|线路H1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931897_gqzm.m3u8?auth_key=1798423110-0-0-284d76cba61bdb9afa7a8f570bcd4496&token=6e6dfd04b22259f6&device=4&platform=rrty
-【篮球】NBA 勇士 vs 森林狼|线路H2,https://pul-tenm.gkykp.com/live/hd-en-2-3931897.m3u8?txSecret=b5e4fd9d63037e95c46a21676b94d85e&txTime=6B330598
-【篮球】NBA 勇士 vs 森林狼|线路X1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931897_gqzm.m3u8?auth_key=1798424919-0-0-d1b64a4df4509e21a128899617510890&token=b9c5a1081187779c&device=4&platform=rrty
-【篮球】NBA 勇士 vs 森林狼|线路H3,https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pPnX2hMwPnE.m3u8?auth_key=1798766678-0-0-086809653ebcd3edcaa3f5aefc50f9d1
-【篮球】NBA 勇士 vs 森林狼|线路X(原声)1,https://pul-tenm.gkykp.com/live/hd-en-2-3931897.m3u8?txSecret=c3354a11114c2651c1e4621e6dfc4dc0&txTime=6B330CA0
+# 88zhibo+guazi+kafei live, updated 2026-12-28 04:34:13, 2 matches, 10 channels
 【篮球】NBA 湖人 vs 灰熊|线路X1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931899_gqzm.m3u8?auth_key=1798426635-0-0-1dff61905d1a93e4749d353e3269b0ee&token=96319e394fbbbfbf&device=4&platform=rrty
 【篮球】NBA 湖人 vs 灰熊|线路X(原声)1,https://pul-tenm.gkykp.com/live/hd-en-2-3931899.m3u8?txSecret=b85e53f500e324048231701863f0c984&txTime=6B331330
 【篮球】NBA 湖人 vs 灰熊|线路H1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931899_gqzm.m3u8?auth_key=1798426691-0-0-74ac32569c25de3a99365a392b20e452&token=325d3fc9d8a2a4f4&device=4&platform=rrty
@@ -14,15 +9,3 @@
 【篮球】NBA 快船 vs 76人|线路H1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931898_gqzm.m3u8?auth_key=1798426551-0-0-fd504dff5b131a98472e8163d173e923&token=efdc5da81538e645&device=4&platform=rrty
 【篮球】NBA 快船 vs 76人|线路H3,https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pPHwnP8CUna.m3u8?auth_key=1798768511-0-0-b20cb6634a7cce263ec3cb463d252de9
 【篮球】NBA 快船 vs 76人|线路H2,https://pul-tenm.gkykp.com/live/hd-en-2-3931898.m3u8?txSecret=369f5a8c0c5d255046ff35203d291955&txTime=6B331A38
-【篮球】NBA 快船 vs 76人|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931898.m3u8?auth_key=1798431258-0-0-7c4aef746464d0b11f25a528ce785176
-【篮球】NBA 快船 vs 76人|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931898.m3u8?auth_key=1798431258-0-0-41c17eecca911f16f675c636b3afb9ba
-【篮球】NBA 快船 vs 76人|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931898.m3u8?auth_key=1798431258-0-0-a28d57adda255fa0f752774b3de5537c
-【篮球】NBA 湖人 vs 灰熊|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931899.m3u8?auth_key=1798431260-0-0-9fe1bf39a7abf4cad1b2c92c4688172f
-【篮球】NBA 湖人 vs 灰熊|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931899.m3u8?auth_key=1798431260-0-0-d1ac72658c881b07e235e0a89bf7d494
-【篮球】NBA 湖人 vs 灰熊|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931899.m3u8?auth_key=1798431260-0-0-56cdc85624c3607e99b9551b53d6de54
-【篮球】NBA 76人 vs 快船|咖啡·直播8,https://hello.ooo0ooo.top/live/3931898.m3u8
-【篮球】NBA 灰熊 vs 湖人|咖啡·直播7,https://hello.ooo0ooo.top/live/3931899.m3u8
-【篮球】NBA 76人 vs 快船|咖啡·原声11,https://pul-tenm.gkykp.com/live/hd-en-2-3931898.m3u8?txSecret=8b8a894ed8f1242d38ffae4110a81db5&txTime=6B333310
-【篮球】NBA 灰熊 vs 湖人|咖啡·原声12,https://pul-tenm.gkykp.com/live/hd-en-2-3931899.m3u8?txSecret=3cdab9412eb45de0868d0ed6cc753070&txTime=6B333310
-【篮球】NBA 76人 vs 快船|咖啡·高清8,https://hello.ooo0ooo.top/play/3931898.m3u8
-【篮球】NBA 灰熊 vs 湖人|咖啡·高清7,https://hello.ooo0ooo.top/play/3931899.m3u8
