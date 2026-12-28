@@ -1,2 +1,16 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-28 05:54:34, 1 matches, 1 channels
-【足球】印展联U21 联盟队U21 vs 旁遮普U21|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4689442.m3u8?auth_key=1798437273-0-0-39f187fbfa3bf200704a9be677785ab4
+# 88zhibo+guazi+kafei live, updated 2026-12-28 11:20:59, 9 matches, 15 channels
+【足球】泰足总 瓦林查姆拉普 vs 罗莫克劳联|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4673777.m3u8?auth_key=1798456856-0-0-bfae14c3a05b002b63cdc2cb5423aac7
+【篮球】韩女甲 富川KEB女篮 vs 龙仁三星女篮|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3946164.m3u8?auth_key=1798456857-0-0-266740126dc104238a1a38f9f9e21905
+【篮球】韩篮甲 原州东浦新世代 vs 水原KT音速弹|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3933845.m3u8?auth_key=1798456858-0-0-c88fd501c62b6d700f7f3b0a8f7a2492
+【篮球】WCBA 大连文体旅女篮 vs 上海浦发银行女篮|咖啡·直播8,https://hello.ooo0ooo.top/live/3959007.m3u8
+【篮球】WCBA 合肥文旅女篮 vs 四川远达美乐女篮|咖啡·直播7,https://hello.ooo0ooo.top/live/3959006.m3u8
+【篮球】韩篮甲 原州东浦新世代 vs 水原KT音速弹|咖啡·直播6,https://hello.ooo0ooo.top/live/3933845.m3u8
+【足球】泰足总 瓦林查姆拉普 vs 罗莫克劳联|咖啡·直播2,https://hello.ooo0ooo.top/live/4673777.m3u8
+【篮球】韩女甲 富川KEB女篮 vs 龙仁三星女篮|咖啡·直播5,https://hello.ooo0ooo.top/live/3946164.m3u8
+【篮球】韩女甲 富川KEB女篮 vs 龙仁三星女篮|咖啡·原声5,https://pul-tenm.gkykp.com/live/sd-2-3946164.m3u8?txSecret=5d465fa517f45f8d121143b884fcd038&txTime=6B3396E8
+【篮球】韩篮甲 原州东浦新世代 vs 水原KT音速弹|咖啡·原声1,https://pul-tenm.gkykp.com/live/sd-2-3933845.m3u8?txSecret=992d90372dff57966137e9dbc3af4438&txTime=6B3396E8
+【篮球】WCBA 合肥文旅女篮 vs 四川远达美乐女篮|咖啡·原声2,https://pul-tenm.gkykp.com/live/sd-2-3959006.m3u8?txSecret=90793f13398114b98a97fbde0f7a372c&txTime=6B3396E8
+【足球】泰足总 瓦林查姆拉普 vs 罗莫克劳联|咖啡·原声13,https://pul-tenm.gkykp.com/live/sd-1-4673777.m3u8?txSecret=808cb59a5d044a333a3760477860b0e9&txTime=6B3396E8
+【篮球】WCBA 大连文体旅女篮 vs 上海浦发银行女篮|咖啡·原声3,https://pul-tenm.gkykp.com/live/sd-2-3959007.m3u8?txSecret=1439cd7bda9a8929aae839c27ab4e8c8&txTime=6B3396E8
+【篮球】韩篮甲 原州东浦新世代 vs 水原KT音速弹|咖啡·高清6,https://hello.ooo0ooo.top/play/3933845.m3u8
+【篮球】韩女甲 富川KEB女篮 vs 龙仁三星女篮|咖啡·高清5,https://hello.ooo0ooo.top/play/3946164.m3u8
