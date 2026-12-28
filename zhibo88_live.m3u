@@ -1,31 +1,39 @@
 #EXTM3U x-tvg-url=""
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 朗沃德大学 vs 林奇堡学院|线路H1
+https://rrty-sound.hunbiad.cn/rrty/sd-2-3952617_gqzm.m3u8?auth_key=1798503835-0-0-b4ae26ecc0ffc778adfe958cc82ef576&token=bf2f826effbeddc9&device=4&platform=rrty
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 波特兰大学 vs 常青州立学院|线路H1
+https://rrty-sound.hunbiad.cn/rrty/sd-2-3952991_gqzm.m3u8?auth_key=1798503834-0-0-aa6a9aba783c1dfb2261744d07c0c13f&token=da7d0477111d0156&device=4&platform=rrty
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 欧道明大学 vs 南查理斯顿大学|线路H1
+https://rrty-sound.hunbiad.cn/rrty/sd-2-3953323_gqzm.m3u8?auth_key=1798503894-0-0-310032b5924b478a5cd51ba80694f864&token=cb6fd20ada42b2dd&device=4&platform=rrty
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 欧道明大学 vs 南查理斯顿大学|线路H2
+https://pul-tenm.gkykp.com/live/sd-2-3953323.m3u8?txSecret=88347b80e297e4afe6f06b7a76259135&txTime=6B344188
 #EXTINF:-1 group-title="足球",【足球】牙买超 纯果FC vs 莫利尼斯联|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4683574.m3u8?auth_key=1798499688-0-0-d257b31265a07e3b18b111918af3390c
+https://pullgz721.qmuiw.com/live/sd-1-4683574.m3u8?auth_key=1798501177-0-0-5c2250dbe0725389ae02f0d74eec2cfc
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 朗沃德大学 vs 林奇堡学院|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952617.m3u8?auth_key=1798499689-0-0-8f8ff696b5c0445da40f3257e054a677
+https://pullgz721.qmuiw.com/live/sd-2-3952617.m3u8?auth_key=1798501178-0-0-01bdc967cf1755dbd2f5e2fe7654c1cd
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 欧道明大学 vs 南查理斯顿大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3953323.m3u8?auth_key=1798499689-0-0-88733cfdb77a3ce409c18491766ca67f
+https://pullgz721.qmuiw.com/live/sd-2-3953323.m3u8?auth_key=1798501178-0-0-a857a5fe8b634cdfe9c8f90eef140001
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 波特兰大学 vs 常青州立学院|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952991.m3u8?auth_key=1798499690-0-0-910d1cb9a207bc612abd6bf8bc8bcf9f
+https://pullgz721.qmuiw.com/live/sd-2-3952991.m3u8?auth_key=1798501179-0-0-b50ef662d925c333979601739311a195
 #EXTINF:-1 group-title="篮球",【篮球】巴西甲 乌法兹萨 vs 福塔雷萨|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3939762.m3u8?auth_key=1798499690-0-0-353c60b355f487006ad3f4e9b9b354f5
+https://pullgz721.qmuiw.com/live/sd-2-3939762.m3u8?auth_key=1798501179-0-0-71ba21de0d0f2c98957f6f05dfc9125e
 #EXTINF:-1 group-title="篮球",【篮球】阿篮联 费罗卡利 vs 圣洛伦索|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963441.m3u8?auth_key=1798499691-0-0-3f7c50deaea2dea2797c1b07247450ec
+https://pullgz721.qmuiw.com/live/sd-2-3963441.m3u8?auth_key=1798501180-0-0-fc8a07aec2d6c4583b9d682c7ea990d2
 #EXTINF:-1 group-title="足球",【足球】巴西甲 乌法兹萨 vs 福塔雷萨|咖啡·直播4
 https://hello.ooo0ooo.top/live/3939762.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 南查理斯顿大学 vs 欧道明大学|咖啡·直播8
 https://hello.ooo0ooo.top/live/3953323.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 林奇堡学院 vs 朗沃德大学|咖啡·直播6
-https://hello.ooo0ooo.top/live/3952617.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 常青州立学院 vs 波特兰大学|咖啡·直播7
-https://hello.ooo0ooo.top/live/3952991.m3u8
 #EXTINF:-1 group-title="足球",【足球】牙买超 纯果FC vs 莫利尼斯联|咖啡·直播1
 https://hello.ooo0ooo.top/live/4683574.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南查理斯顿大学 vs 欧道明大学|咖啡·原声5
-https://pul-tenm.gkykp.com/live/sd-2-3953323.m3u8?txSecret=4f2396376c4131a94df5a8c65ff013fe&txTime=6B343E40
-#EXTINF:-1 group-title="足球",【足球】巴西甲 乌法兹萨 vs 福塔雷萨|咖啡·原声2
-https://pul-tenm.gkykp.com/live/sd-2-3939762.m3u8?txSecret=4d0d7f94715e4ab2dd482851e4bc3d71&txTime=6B343E40
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 常青州立学院 vs 波特兰大学|咖啡·直播7
+https://hello.ooo0ooo.top/live/3952991.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 林奇堡学院 vs 朗沃德大学|咖啡·直播6
+https://hello.ooo0ooo.top/live/3952617.m3u8
 #EXTINF:-1 group-title="足球",【足球】牙买超 纯果FC vs 莫利尼斯联|咖啡·原声1
-https://pul-tenm.gkykp.com/live/sd-1-4683574.m3u8?txSecret=7955ef504050678abd1c5b632c0fd5d5&txTime=6B343E40
+https://pul-tenm.gkykp.com/live/sd-1-4683574.m3u8?txSecret=2cd5c35f8971b81d89d64c96481b4642&txTime=6B344458
+#EXTINF:-1 group-title="足球",【足球】巴西甲 乌法兹萨 vs 福塔雷萨|咖啡·原声2
+https://pul-tenm.gkykp.com/live/sd-2-3939762.m3u8?txSecret=b3cdf49c92cd9d58f8bdc2eae127af65&txTime=6B344458
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 南查理斯顿大学 vs 欧道明大学|咖啡·原声5
+https://pul-tenm.gkykp.com/live/sd-2-3953323.m3u8?txSecret=3939051b65209daa22612c7a3fa89a90&txTime=6B344458
 #EXTINF:-1 group-title="足球",【足球】牙买超 纯果FC vs 莫利尼斯联|咖啡·高清1
 https://hello.ooo0ooo.top/play/4683574.m3u8
