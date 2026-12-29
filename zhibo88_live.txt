@@ -1,19 +1,13 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-29 04:54:09, 5 matches, 18 channels
-【篮球】NBA 太阳 vs 勇士|线路X1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931902_gqzm.m3u8?auth_key=1798513082-0-0-296608e2689c8f7e9887d9612a949ba2&token=604aff7fe9061807&device=4&platform=rrty
-【篮球】NBA 太阳 vs 勇士|线路H3,https://pullal-ibo.njyg56.com/live/sd-6wXrYB3aiWBGzvAnDc.m3u8?auth_key=1798854629-0-0-b18cdeab081a1cd5ca0d57df13a5efe7
-【篮球】NBA 太阳 vs 勇士|线路H2,https://pul-tenm.gkykp.com/live/hd-en-2-3931902.m3u8?txSecret=331d19a00bbf083b69683ae1dda0ca93&txTime=6B3464B0
-【篮球】NBA 太阳 vs 勇士|线路H1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931902_gqzm.m3u8?auth_key=1798512896-0-0-35f7a3a47282a7951b15f775b1d4c43c&token=6b1606519b4b2917&device=4&platform=rrty
-【篮球】NBA 太阳 vs 勇士|线路X(原声)1,https://pul-tenm.gkykp.com/live/hd-en-2-3931902.m3u8?txSecret=d6167f3f954000eaf57441ad0b4a6575&txTime=6B3468E8
-【篮球】NCAA 爱达荷州立大学 vs 西北印第安学院|线路H1,https://rrty-sound.hunbiad.cn/rrty/sd-2-3951699_gqzm.m3u8?auth_key=1798514937-0-0-c41eb0009798731ec58707fa3b92f1b3&token=4b5648a9d8118112&device=4&platform=rrty
+# 88zhibo+guazi+kafei live, updated 2026-12-29 05:14:14, 3 matches, 12 channels
 【篮球】NBA 掘金 vs 森林狼|线路X1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931903_gqzm.m3u8?auth_key=1798518445-0-0-5b0917b53e82f4228db0513463a99729&token=f43bb921bc3da3ae&device=4&platform=rrty
 【篮球】NBA 掘金 vs 森林狼|线路X(原声)1,https://pul-tenm.gkykp.com/live/hd-zh-2-3931903.m3u8?txSecret=c60dffeff73dfce26fee6bda256435ad&txTime=6B345F10
 【篮球】NBA 掘金 vs 森林狼|线路X(原声)2,https://pul-tenm.gkykp.com/live/hd-en-2-3931903.m3u8?txSecret=56bc81e736d5529f5b0057d6b9b9a9b7&txTime=6B347A40
 【篮球】NBA 掘金 vs 森林狼|线路H1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931903_gqzm.m3u8?auth_key=1798518297-0-0-6691a1a2cd3bd4852f748dcd458ea3e6&token=b0e12adc42cfdd1f&device=4&platform=rrty
 【篮球】NBA 掘金 vs 森林狼|线路H3,https://pullal-ibo.njyg56.com/live/sd-6wXrYB3aiTyo8SLs4i.m3u8?auth_key=1798860160-0-0-422deac131a928b0b7fd6cf50c1c00e0
 【篮球】NBA 掘金 vs 森林狼|线路H2,https://pul-tenm.gkykp.com/live/hd-en-2-3931903.m3u8?txSecret=338860fcff24595de748e5f0ae00a0fb&txTime=6B348148
-【篮球】NBA 掘金 vs 森林狼|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931903.m3u8?auth_key=1798520048-0-0-7620731eb32d0eeb07a19c332bd6b0c0
-【篮球】NBA 掘金 vs 森林狼|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931903.m3u8?auth_key=1798520048-0-0-e825addcf6bf893ed812eb04c755c1f5
-【篮球】NBA 掘金 vs 森林狼|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931903.m3u8?auth_key=1798520048-0-0-605c9e3d101887137829f061b7764bb0
+【篮球】NBA 掘金 vs 森林狼|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931903.m3u8?auth_key=1798521253-0-0-61ee1a81068ce7209c6bf515ded07adb
+【篮球】NBA 掘金 vs 森林狼|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931903.m3u8?auth_key=1798521253-0-0-b5db979e6d1b34f8b85589e95b2c5b3e
+【篮球】NBA 掘金 vs 森林狼|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931903.m3u8?auth_key=1798521253-0-0-edcfde292d1ff1f0f0992deefc7b9cad
 【篮球】NBA 森林狼 vs 掘金|咖啡·直播1,https://hello.ooo0ooo.top/live/3931903.m3u8
-【篮球】NBA 森林狼 vs 掘金|咖啡·原声4,https://pul-tenm.gkykp.com/live/hd-en-2-3931903.m3u8?txSecret=eda46c2978d86795b3f1f3140da7d7fa&txTime=6B348DF0
+【篮球】NBA 森林狼 vs 掘金|咖啡·原声4,https://pul-tenm.gkykp.com/live/hd-en-2-3931903.m3u8?txSecret=dfdc9503f51da771f81930d07b9d9b02&txTime=6B3492A0
 【篮球】NBA 森林狼 vs 掘金|咖啡·高清1,https://hello.ooo0ooo.top/play/3931903.m3u8
