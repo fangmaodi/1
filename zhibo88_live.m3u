@@ -1,32 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 魔术|线路X1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931905_gqzm.m3u8?auth_key=1798592243-0-0-fa1fd28a0020928ce386df0b29f0483d&token=3bb1e7b050137f2f&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 魔术|线路H1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931905.m3u8?txSecret=fe6129afffcbf709b6baf8a4c2cd614f&txTime=6B359A10
-#EXTINF:-1 group-title="篮球",【篮球】NBA 黄蜂 vs 魔术|线路X(原声)1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931905.m3u8?txSecret=79da520507d7d938a07eb95d598f90ab&txTime=6B359A88
-#EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 快船|线路X1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931906_gqzm.m3u8?auth_key=1798592244-0-0-a47fb51392142e1ec72a7911427e0fa3&token=0b377d3331974be1&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 快船|线路H1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931906.m3u8?txSecret=01581bdfb1f047fbe11f6bba6c627c9d&txTime=6B359A10
-#EXTINF:-1 group-title="篮球",【篮球】NBA 步行者 vs 快船|线路X(原声)1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931906.m3u8?txSecret=481b60ba2ab85dda8647695be2f3acaa&txTime=6B359A88
-#EXTINF:-1 group-title="篮球",【篮球】NBA 老鹰 vs 公牛|线路X1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931904_gqzm.m3u8?auth_key=1798592243-0-0-683fae4988e8a3c296515b89701a7c5c&token=cb723d247facc294&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 老鹰 vs 公牛|线路H1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931904.m3u8?txSecret=4017c170681d21e4095bcccd6cf6ed9c&txTime=6B359A10
-#EXTINF:-1 group-title="篮球",【篮球】NBA 老鹰 vs 公牛|线路X(原声)1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931904.m3u8?txSecret=c91a234c49cc6115d2b05d856f628581&txTime=6B359A88
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 贝尔蒙特大学 vs 北爱荷华大学|线路H1
-https://pul-tenm.gkykp.com/live/sd-2-3952187.m3u8?txSecret=d9dd6adbcfe8d3df7c694f533b72a3e0&txTime=6B35A118
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 贝勒大学 vs 密西西比河谷州立大学|线路H1
-https://pul-tenm.gkykp.com/live/sd-2-3952419.m3u8?txSecret=0f6237d8265c019852881af82720129d&txTime=6B35A118
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 田纳西大学 vs 诺佛克州立大学|线路H1
-https://pul-tenm.gkykp.com/live/sd-2-3952421.m3u8?txSecret=01ba5da704aa0f0d59e8b005b3f46d45&txTime=6B35A118
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 印第安纳州立大学 vs 德瑞克大学|线路H1
-https://pul-tenm.gkykp.com/live/sd-2-3952516.m3u8?txSecret=b92a618eba2b2d4fc07d1d672c39a66d&txTime=6B35A118
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 莱德大学 vs 昆尼皮亚克大学|线路H1
-https://pul-tenm.gkykp.com/live/sd-2-3952911.m3u8?txSecret=ed3cf316e86fac2965e94e130366f40c&txTime=6B35A118
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 史提夫奥斯汀州立大学 vs 西北州立大学|线路H1
 https://pul-tenm.gkykp.com/live/sd-2-3951628.m3u8?txSecret=fb6f43243540aa52a20238461b52e77b&txTime=6B35A899
 #EXTINF:-1 group-title="篮球",【篮球】NBA 独行侠 vs 热火|线路X1
@@ -77,83 +49,85 @@ https://pul-tenm.gkykp.com/live/sd-2-3953292.m3u8?txSecret=6b4349a88f5d2a79ed954
 https://pul-tenm.gkykp.com/live/sd-2-3953910.m3u8?txSecret=8f4afb88f9555a27e35983b0e0a5ca58&txTime=6B35BD38
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 加州大学尔湾分校 vs 加州州立弗雷斯诺分校|线路H1
 https://pul-tenm.gkykp.com/live/sd-2-3953916.m3u8?txSecret=fe010774aa611fea8315a0d8ab5e0a7a&txTime=6B35BD38
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 德克萨斯大学 vs 东德克萨斯农工大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3951886.m3u8?auth_key=1798599281-0-0-63823f76848847bb251760f6c4d255f7
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 76人|线路X1
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931911_gqzm.m3u8?auth_key=1798603079-0-0-8c5d036977b936d9c2fe93628853c237&token=6cef1afabf08d999&device=4&platform=rrty
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 76人|线路X(原声)1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931911.m3u8?txSecret=0a25249d382f7313ba0b522a1ff1bd39&txTime=6B35C440
+#EXTINF:-1 group-title="篮球",【篮球】NBA 国王 vs 76人|线路H1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931911.m3u8?txSecret=68eb271c0b99f819c5f79c1935eba097&txTime=6B35C4B8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 篮网|线路X1
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931910_gqzm.m3u8?auth_key=1798603079-0-0-8a295471d2cad2e77b74f7198290370d&token=2a977918a7cdb0be&device=4&platform=rrty
+#EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 篮网|线路X(原声)1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931910.m3u8?txSecret=fe2bf60c3105180ee6e24b0f10372cec&txTime=6B35C440
+#EXTINF:-1 group-title="篮球",【篮球】NBA 开拓者 vs 篮网|线路H1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931910.m3u8?txSecret=80cfde4bcccea839584ac6dc1facba60&txTime=6B35C4B8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 迈阿密大学 vs 北卡罗莱纳州立大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3951918.m3u8?auth_key=1798599282-0-0-20ab1a4f121fe70912f3c295cd2318b5
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 范德比尔特大学 vs 艾尔康州立大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952170.m3u8?auth_key=1798599283-0-0-069c0b92ebbd65d91707360bde6eb3cd
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 德克萨斯基督教大学 vs 奥罗尔罗伯茨大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3951824.m3u8?auth_key=1798599284-0-0-362323c2065087fa9bc4475f5b6d8578
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 埃文斯维尔大学 vs 伊利诺州立大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952290.m3u8?auth_key=1798599285-0-0-8c16a74e1df2b8d9b6d4b68332155207
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 堪萨斯州立大学 vs 内布拉斯加奥马哈大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952758.m3u8?auth_key=1798599285-0-0-25db94ededd0adadd8f36a4fef3dd014
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 科罗拉多大学 vs 丹佛大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3953219.m3u8?auth_key=1798599287-0-0-955eeebd2ddd33ff6f665f76601b4df9
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 得州农工大学 vs 普雷里维尤农工大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3951576.m3u8?auth_key=1798599287-0-0-fa922f102fa9ee5a1582bbc4cdd5fe57
+https://pullgz721.qmuiw.com/live/sd-2-3951918.m3u8?auth_key=1798600465-0-0-7a973ecdbfc5fdb444617dd186d6e0d2
 #EXTINF:-1 group-title="篮球",【篮球】NBA 独行侠 vs 热火|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931907.m3u8?auth_key=1798599288-0-0-b9b8932e2fda53b55f9aa24048eead9c
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931907.m3u8?auth_key=1798600465-0-0-a765ebfb12483cf930cd5932cf8180d7
 #EXTINF:-1 group-title="篮球",【篮球】NBA 独行侠 vs 热火|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931907.m3u8?auth_key=1798599288-0-0-92c1971f874fb805125406b0d06938de
+https://pullgz721.qmuiw.com/live/hd-en-2-3931907.m3u8?auth_key=1798600465-0-0-bf077d8ff9a02291d2bf0f66f0c64a45
 #EXTINF:-1 group-title="篮球",【篮球】NBA 独行侠 vs 热火|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931907.m3u8?auth_key=1798599288-0-0-ed48fe0d901d075920d2d52f2361310f
+https://pullgz721.qmuiw.com/live/sd-2-3931907.m3u8?auth_key=1798600465-0-0-0931179a6f0168bd03b591fa8f45a948
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931908.m3u8?auth_key=1798599289-0-0-5f3de7bb16d6ee71c4f383b45c5067ae
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931908.m3u8?auth_key=1798600466-0-0-1edd01658393e5584f2a35f0af5355a0
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931908.m3u8?auth_key=1798599289-0-0-4db10e73998aad35f44e21364384c5ee
+https://pullgz721.qmuiw.com/live/hd-en-2-3931908.m3u8?auth_key=1798600466-0-0-6b531acd069cabe67c0260a97fe5234a
 #EXTINF:-1 group-title="篮球",【篮球】NBA 灰熊 vs 马刺|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931908.m3u8?auth_key=1798599289-0-0-3c5484cfa3e964e9ce7f144ba0fefaa4
+https://pullgz721.qmuiw.com/live/sd-2-3931908.m3u8?auth_key=1798600466-0-0-b3e5ddc97a9cb2b89e8e3db9bbc22597
 #EXTINF:-1 group-title="篮球",【篮球】NBA 雷霆 vs 雄鹿|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931909.m3u8?auth_key=1798599290-0-0-1f2f2c7030339cd52dcf4796b4512175
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931909.m3u8?auth_key=1798600466-0-0-a30bb48594a094db6832b766369b4c14
 #EXTINF:-1 group-title="篮球",【篮球】NBA 雷霆 vs 雄鹿|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931909.m3u8?auth_key=1798599290-0-0-dcf219e3faea00aaca6d081fafa58747
+https://pullgz721.qmuiw.com/live/hd-en-2-3931909.m3u8?auth_key=1798600466-0-0-14d9cb02562e107112d130168c1bbbe9
 #EXTINF:-1 group-title="篮球",【篮球】NBA 雷霆 vs 雄鹿|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931909.m3u8?auth_key=1798599290-0-0-1237f1b5f6bd037bfa8c3a75cb17b393
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 阿肯色大学 vs 里奥格兰德河谷大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3953100.m3u8?auth_key=1798599290-0-0-8c75a64a055e551ac158931babb8671f
+https://pullgz721.qmuiw.com/live/sd-2-3931909.m3u8?auth_key=1798600466-0-0-6b3a028870e0f81737eb14bb6521b9b6
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 莫瑞州立大学 vs 伊利诺芝加哥分校|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3953498.m3u8?auth_key=1798599291-0-0-f69346ad41e4a1159c24dd645e5e4e31
+https://pullgz721.qmuiw.com/live/sd-2-3953498.m3u8?auth_key=1798600467-0-0-6cc96f9b8c2468d50cb1527f87e62034
 #EXTINF:-1 group-title="篮球",【篮球】阿篮联 圣马丁 vs 科连特斯赛艇|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3963450.m3u8?auth_key=1798599291-0-0-45bfaa06da6d484d9b5c343e98f3a4c3
+https://pullgz721.qmuiw.com/live/sd-2-3963450.m3u8?auth_key=1798600467-0-0-0994d68c79bb7fdc42fa84667a8df8a1
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 爱荷华大学 vs 南达科他大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952115.m3u8?auth_key=1798599292-0-0-369e955b9a636345f8e620b0b5bbbf26
-#EXTINF:-1 group-title="篮球",【篮球】NBA 热火 vs 独行侠|咖啡·原声23
-https://pul-tenm.gkykp.com/live/hd-en-2-3931907.m3u8?txSecret=17fbdb54708e6e5597b543edd411c939&txTime=6B35C3C8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 灰熊|咖啡·原声24
-https://pul-tenm.gkykp.com/live/hd-en-2-3931908.m3u8?txSecret=d8e5943e4c0107ec158c05d3a8ce4abd&txTime=6B35C3C8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 雷霆|咖啡·原声25
-https://pul-tenm.gkykp.com/live/hd-en-2-3931909.m3u8?txSecret=4f3e3e152c41ecb54cb8b852842560ad&txTime=6B35C3C8
+https://pullgz721.qmuiw.com/live/sd-2-3952115.m3u8?auth_key=1798600468-0-0-39d6bcadcc295127260c3206c8f53ca0
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 奥本大学 vs 摩根州立大学|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3953180.m3u8?auth_key=1798600468-0-0-25f7b1edba4da8595ea72980a6edfb88
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 布拉德利大学 vs 瓦尔帕莱索大学|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3952632.m3u8?auth_key=1798600469-0-0-8983c5be3965f3b27305585a9eb12424
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 亚利桑那州立大学 vs 南伊利诺大学|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3952802.m3u8?auth_key=1798600469-0-0-875ef1f272f29b1f24d989f68849373b
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州大学尔湾分校 vs 加州州立弗雷斯诺分校|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3953916.m3u8?auth_key=1798600470-0-0-6ea7d3d14055a9be4bcbd7bd9cd56051
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 博伊西州立大学 vs 拉玛尔大学|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3953292.m3u8?auth_key=1798600470-0-0-d3c6892338b265f445d797627bac22ef
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 犹他州立大学 vs 太平洋大学|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3953910.m3u8?auth_key=1798600471-0-0-f54e6838790bbb96421a61cd77e3244f
+#EXTINF:-1 group-title="篮球",【篮球】NBA-G 圣迭戈快船 vs 奥斯汀马刺|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3958045.m3u8?auth_key=1798600471-0-0-d769ae8d5e73461a9059eb17a9458ce4
+#EXTINF:-1 group-title="篮球",【篮球】NBA-G 圣克鲁斯勇士 vs 里奥格兰德山谷毒蛇|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3958046.m3u8?auth_key=1798600472-0-0-e5acd4cb5e50aea913f224a56c175a49
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 国王|咖啡·原声20
-https://pul-tenm.gkykp.com/live/hd-en-2-3931911.m3u8?txSecret=d6dc73290918ef036d561de44a92693c&txTime=6B35C3C9
+https://pul-tenm.gkykp.com/live/hd-en-2-3931911.m3u8?txSecret=e5b1f3dd8cdf14c51e92f14ac63ed951&txTime=6B35C800
+#EXTINF:-1 group-title="篮球",【篮球】NBA 热火 vs 独行侠|咖啡·原声23
+https://pul-tenm.gkykp.com/live/hd-en-2-3931907.m3u8?txSecret=b4afbaa36d7811a7d8cf46d316534ec3&txTime=6B35C800
+#EXTINF:-1 group-title="篮球",【篮球】NBA 马刺 vs 灰熊|咖啡·原声24
+https://pul-tenm.gkykp.com/live/hd-en-2-3931908.m3u8?txSecret=1fb25fa3d5cec079ec9132f70186ebf5&txTime=6B35C800
 #EXTINF:-1 group-title="篮球",【篮球】NBA 篮网 vs 开拓者|咖啡·原声1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931910.m3u8?txSecret=472068a3bf2c0d510042845babe7f486&txTime=6B35C3C9
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州州立弗雷斯诺分校 vs 加州大学尔湾分校|咖啡·原声9
-https://pul-tenm.gkykp.com/live/sd-2-3953916.m3u8?txSecret=de7575af12be696e6f9a405ce1d3460b&txTime=6B35C3C9
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南达科他大学 vs 爱荷华大学|咖啡·原声12
-https://pul-tenm.gkykp.com/live/sd-2-3952115.m3u8?txSecret=99fc5ac67bc9ef4e5ed8e738b9845e93&txTime=6B35C3C9
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 里奥格兰德河谷大学 vs 阿肯色大学|咖啡·原声4
-https://pul-tenm.gkykp.com/live/sd-2-3953100.m3u8?txSecret=78e51cf775c7c34c36b6762af41ce3df&txTime=6B35C3C8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 伊利诺州立大学 vs 埃文斯维尔大学|咖啡·原声11
-https://pul-tenm.gkykp.com/live/sd-2-3952290.m3u8?txSecret=696bd82a9806db89c9d6fd6645203220&txTime=6B35C3C8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 丹佛大学 vs 科罗拉多大学|咖啡·原声5
-https://pul-tenm.gkykp.com/live/sd-2-3953219.m3u8?txSecret=a0cefb3fd54ea9f7216210bb54e8f4cf&txTime=6B35C3C8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南伊利诺大学 vs 亚利桑那州立大学|咖啡·原声21
-https://pul-tenm.gkykp.com/live/sd-2-3952802.m3u8?txSecret=e6c525527b9b9ff89b3f266b6e41adfc&txTime=6B35C3C9
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 摩根州立大学 vs 奥本大学|咖啡·原声17
-https://pul-tenm.gkykp.com/live/sd-2-3953180.m3u8?txSecret=89340c6133c76e78c9e33c3b55ed6088&txTime=6B35C3C9
+https://pul-tenm.gkykp.com/live/hd-en-2-3931910.m3u8?txSecret=c83d58f38d5428fe65a9d522f9128c4f&txTime=6B35C800
+#EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 雷霆|咖啡·原声25
+https://pul-tenm.gkykp.com/live/hd-en-2-3931909.m3u8?txSecret=9eaee3f0a371afe3e61ad504156137ea&txTime=6B35C800
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 拉玛尔大学 vs 博伊西州立大学|咖啡·原声26
-https://pul-tenm.gkykp.com/live/sd-2-3953292.m3u8?txSecret=ece1a07e4be3275a2c3b7a7d31aacc73&txTime=6B35C008
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 普雷里维尤农工大学 vs 得州农工大学|咖啡·原声13
-https://pul-tenm.gkykp.com/live/sd-2-3951576.m3u8?txSecret=84bc91b170b3a668f6243e384a7ab981&txTime=6B35C3C8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 艾尔康州立大学 vs 范德比尔特大学|咖啡·原声7
-https://pul-tenm.gkykp.com/live/sd-2-3952170.m3u8?txSecret=bf23c5c478565035654155671b280a3e&txTime=6B35C3C8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 瓦尔帕莱索大学 vs 布拉德利大学|咖啡·原声22
-https://pul-tenm.gkykp.com/live/sd-2-3952632.m3u8?txSecret=f86bafd1c7538a7ad97616c1c6e9ba9f&txTime=6B35C3C9
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 太平洋大学 vs 犹他州立大学|咖啡·原声27
-https://pul-tenm.gkykp.com/live/sd-2-3953910.m3u8?txSecret=82bc527eb2e33d015ce78fd1e37874ef&txTime=6B35C008
+https://pul-tenm.gkykp.com/live/sd-2-3953292.m3u8?txSecret=6662b4db4443b13c0bd32f1503418b23&txTime=6B35C800
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 摩根州立大学 vs 奥本大学|咖啡·原声17
+https://pul-tenm.gkykp.com/live/sd-2-3953180.m3u8?txSecret=b870b86ec45b2ab4c73aa1f2b96c5933&txTime=6B35C800
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 伊利诺芝加哥分校 vs 莫瑞州立大学|咖啡·原声2
-https://pul-tenm.gkykp.com/live/sd-2-3953498.m3u8?txSecret=977f1be4fcefe2d9c3f603d0a0f3d998&txTime=6B35C3C8
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 内布拉斯加奥马哈大学 vs 堪萨斯州立大学|咖啡·原声16
-https://pul-tenm.gkykp.com/live/sd-2-3952758.m3u8?txSecret=fedc7f7f8def19cbe1b6b378ea4067c3&txTime=6B35C3C8
+https://pul-tenm.gkykp.com/live/sd-2-3953498.m3u8?txSecret=d1ae4ad56c9504113b03e8bf29f83d54&txTime=6B35C800
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 佩珀代因大学 vs 洛约拉马利蒙特大学|咖啡·原声5
+https://pul-tenm.gkykp.com/live/sd-2-3953810.m3u8?txSecret=c1474788b1df23b69a2d0a6e192764b9&txTime=6B35C800
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 加州州立弗雷斯诺分校 vs 加州大学尔湾分校|咖啡·原声9
+https://pul-tenm.gkykp.com/live/sd-2-3953916.m3u8?txSecret=cb0c9ac6df5ea563e96759635efeefee&txTime=6B35C800
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 瓦尔帕莱索大学 vs 布拉德利大学|咖啡·原声22
+https://pul-tenm.gkykp.com/live/sd-2-3952632.m3u8?txSecret=a6dee306a3e19114a0c1d673fb7bb877&txTime=6B35C800
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 南伊利诺大学 vs 亚利桑那州立大学|咖啡·原声21
+https://pul-tenm.gkykp.com/live/sd-2-3952802.m3u8?txSecret=b042971b5436e8e67d6a335a0134fa1b&txTime=6B35C800
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 南达科他大学 vs 爱荷华大学|咖啡·原声12
+https://pul-tenm.gkykp.com/live/sd-2-3952115.m3u8?txSecret=3aa354f3e2ae30860972596d1dfab5fb&txTime=6B35C800
+#EXTINF:-1 group-title="篮球",【篮球】NCAA 太平洋大学 vs 犹他州立大学|咖啡·原声27
+https://pul-tenm.gkykp.com/live/sd-2-3953910.m3u8?txSecret=63924a3b9c1bf7e675e496f59df38cba&txTime=6B35C800
