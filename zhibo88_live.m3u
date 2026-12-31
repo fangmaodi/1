@@ -1,25 +1,39 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 火箭|线路X1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931918_gqzm.m3u8?auth_key=1798689467-0-0-3eedf328c40cc375a1e4f2d42b0062ed&token=c775dc4a086fd3f1&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 火箭|线路X(原声)1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931918.m3u8?txSecret=295faced9078923acbbaf295e99e633d&txTime=6B371638
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 火箭|线路H1
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931918_gqzm.m3u8?auth_key=1798689285-0-0-7692df7424d8577f1e6e9e348e859a02&token=e029af7fe127b24b&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 火箭|线路H3
-https://pulltx-new.bldoll.com/live/sd-6wXrYB3aYRXTVJR1R8.m3u8?txSecret=db284e9e6883dbfe6d64829aa29606c2&txTime=6B3B09B7
-#EXTINF:-1 group-title="篮球",【篮球】NBA 勇士 vs 火箭|线路H2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931918.m3u8?txSecret=2c9882c601423a04127f8bd226d6b263&txTime=6B371D40
-#EXTINF:-1 group-title="篮球",【篮球】NBA发展联盟 科切拉谷湖人 vs 孟菲斯疾行|线路H1
-https://rrty-sound.hunbiad.cn/rrty/sd-2-3958051_gqzm.m3u8?auth_key=1798691325-0-0-d3eda92e19c1772c8e79d4940d5df0ed&token=fe6980972d1443fc&device=4&platform=rrty
-#EXTINF:-1 group-title="篮球",【篮球】NBA发展联盟 科切拉谷湖人 vs 孟菲斯疾行|线路H2
-https://pul-tenm.gkykp.com/live/sd-2-3958051.m3u8?txSecret=991bdd78d4b1d6ebb64c170f6fd386c8&txTime=6B371D40
-#EXTINF:-1 group-title="篮球",【篮球】NBA发展联盟 科切拉谷湖人 vs 孟菲斯疾行|线路H1
-https://pul-tenm.gkykp.com/live/sd-2-3958051.m3u8?txSecret=7449d8a09a5d89b1101a341883b9edd1&txTime=6B3731E0
-#EXTINF:-1 group-title="足球",【足球】印展联U21 比达纳加尔U21 vs 旁遮普U21|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4690312.m3u8?auth_key=1798696474-0-0-e32241a3ca2e23bc4d7316efa4639fb9
-#EXTINF:-1 group-title="足球",【足球】澳女联 中央海岸水手女足 vs 墨尔本城女足|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4625714.m3u8?auth_key=1798696475-0-0-d7ac34e8d191a3c6c25638adc23efae7
-#EXTINF:-1 group-title="足球",【足球】澳女联 中央海岸水手女足 vs 墨尔本城女足|咖啡·直播2
-https://hello.ooo0ooo.top/live/4625714.m3u8
-#EXTINF:-1 group-title="足球",【足球】澳女联 中央海岸水手女足 vs 墨尔本城女足|咖啡·原声1
-https://pul-tenm.gkykp.com/live/sd-1-4625714.m3u8?txSecret=124e1133cdd5905538591481eabe1e1a&txTime=6B373F78
+#EXTINF:-1 group-title="足球",【足球】葡杯 费尔格拉斯 vs 阿马多拉之星|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4671958.m3u8?auth_key=1798716041-0-0-623a1fca87bcd7a0a04e795b1711e9fb
+#EXTINF:-1 group-title="足球",【足球】伊拉联 卡克 vs 扎胡|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4626233.m3u8?auth_key=1798716041-0-0-94e62c8e6b157acf5db797af2b79eed4
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 水原KT音速弹 vs 高阳索诺天枪|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3933782.m3u8?auth_key=1798716042-0-0-0fee8f5e44818feabb7f0c422887e8cc
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 河南豫光金铅女篮 vs 上海浦发银行女篮|咖啡·直播8
+https://hello.ooo0ooo.top/live/3959034.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 大连文体旅女篮 vs 武汉盛帆黄鹤女篮|咖啡·直播7
+https://hello.ooo0ooo.top/live/3959016.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 水原KT音速弹 vs 高阳索诺天枪|咖啡·直播2
+https://hello.ooo0ooo.top/live/3933782.m3u8
+#EXTINF:-1 group-title="足球",【足球】葡杯 费尔格拉斯 vs 阿马多拉之星|咖啡·直播13
+https://hello.ooo0ooo.top/live/4671958.m3u8
+#EXTINF:-1 group-title="足球",【足球】伊拉超 杜赫克 vs 卡拉巴|咖啡·直播4
+https://hello.ooo0ooo.top/live/4626238.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 合肥文旅女篮 vs 山西竹叶青酒女篮|咖啡·直播9
+https://hello.ooo0ooo.top/live/3959015.m3u8
+#EXTINF:-1 group-title="足球",【足球】伊拉超 卡克 vs 扎胡|咖啡·直播14
+https://hello.ooo0ooo.top/live/4626233.m3u8
+#EXTINF:-1 group-title="足球",【足球】伊拉超 杜赫克 vs 卡拉巴|咖啡·原声3
+https://pul-tenm.gkykp.com/live/sd-1-4626238.m3u8?txSecret=a3e995a66c79f63b6f5f0a01c064de14&txTime=6B378B68
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 合肥文旅女篮 vs 山西竹叶青酒女篮|咖啡·原声4
+https://pul-tenm.gkykp.com/live/hd-zh-2-3959015.m3u8?txSecret=926033c80189de2bd0dcec4b9090fa5d&txTime=6B378B68
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 大连文体旅女篮 vs 武汉盛帆黄鹤女篮|咖啡·原声5
+https://pul-tenm.gkykp.com/live/sd-2-3959016.m3u8?txSecret=c113e6d095f3c812839cc6f705a4ff69&txTime=6B378B68
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 水原KT音速弹 vs 高阳索诺天枪|咖啡·原声2
+https://pul-tenm.gkykp.com/live/sd-2-3933782.m3u8?txSecret=1b5b464ae3bf5df73d2049d55359aa6b&txTime=6B378B68
+#EXTINF:-1 group-title="足球",【足球】伊拉超 卡克 vs 扎胡|咖啡·原声8
+https://pul-tenm.gkykp.com/live/sd-1-4626233.m3u8?txSecret=03ea3d16a1896b0e38c38611eab6a4e7&txTime=6B378B68
+#EXTINF:-1 group-title="足球",【足球】葡杯 费尔格拉斯 vs 阿马多拉之星|咖啡·原声7
+https://pul-tenm.gkykp.com/live/sd-1-4671958.m3u8?txSecret=53598ff869cd94ab5c9f3e00fc7796fd&txTime=6B378B68
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 河南豫光金铅女篮 vs 上海浦发银行女篮|咖啡·原声6
+https://pul-tenm.gkykp.com/live/hd-zh-2-3959034.m3u8?txSecret=cf0d8d210078eb23966f2ec40152ca44&txTime=6B378B68
+#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 水原KT音速弹 vs 高阳索诺天枪|咖啡·高清2
+https://hello.ooo0ooo.top/play/3933782.m3u8
+#EXTINF:-1 group-title="足球",【足球】葡杯 费尔格拉斯 vs 阿马多拉之星|咖啡·高清13
+https://hello.ooo0ooo.top/play/4671958.m3u8
