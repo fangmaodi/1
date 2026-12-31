@@ -1,7 +1,4 @@
-# 88zhibo+guazi+kafei live, updated 2026-12-31 05:14:32, 6 matches, 18 channels
-【篮球】NCAA 孟菲斯大学 vs 东卡罗莱纳大学|线路H1,https://pul-tenm.gkykp.com/live/sd-2-3953176.m3u8?txSecret=1d036aac353153d4a92355d33508144c&txTime=6B371638
-【篮球】NCAA 孟菲斯大学 vs 东卡罗莱纳大学|线路H1,https://rrty-sound.hunbiad.cn/rrty/sd-2-3953176_gqzm.m3u8?auth_key=1798691325-0-0-6935792b10d742e87008ca2dbedaa5e1&token=7fd3618e517cb763&device=4&platform=rrty
-【篮球】NCAA 孟菲斯大学 vs 东卡罗莱纳大学|线路H2,https://pul-tenm.gkykp.com/live/sd-2-3953176.m3u8?txSecret=6297d3ef855414b4268d7055f007ea8c&txTime=6B371D40
+# 88zhibo+guazi+kafei live, updated 2026-12-31 05:34:32, 4 matches, 11 channels
 【篮球】NBA 勇士 vs 火箭|线路X1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931918_gqzm.m3u8?auth_key=1798689467-0-0-3eedf328c40cc375a1e4f2d42b0062ed&token=c775dc4a086fd3f1&device=4&platform=rrty
 【篮球】NBA 勇士 vs 火箭|线路X(原声)1,https://pul-tenm.gkykp.com/live/hd-en-2-3931918.m3u8?txSecret=295faced9078923acbbaf295e99e633d&txTime=6B371638
 【篮球】NBA 勇士 vs 火箭|线路H1,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931918_gqzm.m3u8?auth_key=1798689285-0-0-7692df7424d8577f1e6e9e348e859a02&token=e029af7fe127b24b&device=4&platform=rrty
@@ -10,10 +7,6 @@
 【篮球】NBA发展联盟 科切拉谷湖人 vs 孟菲斯疾行|线路H1,https://rrty-sound.hunbiad.cn/rrty/sd-2-3958051_gqzm.m3u8?auth_key=1798691325-0-0-d3eda92e19c1772c8e79d4940d5df0ed&token=fe6980972d1443fc&device=4&platform=rrty
 【篮球】NBA发展联盟 科切拉谷湖人 vs 孟菲斯疾行|线路H2,https://pul-tenm.gkykp.com/live/sd-2-3958051.m3u8?txSecret=991bdd78d4b1d6ebb64c170f6fd386c8&txTime=6B371D40
 【篮球】NBA发展联盟 科切拉谷湖人 vs 孟菲斯疾行|线路H1,https://pul-tenm.gkykp.com/live/sd-2-3958051.m3u8?txSecret=7449d8a09a5d89b1101a341883b9edd1&txTime=6B3731E0
-【篮球】NBA 勇士 vs 火箭|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931918.m3u8?auth_key=1798694071-0-0-eb2e12fb3a1ed4455d228c1385b6eefe
-【篮球】NBA 勇士 vs 火箭|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931918.m3u8?auth_key=1798694071-0-0-5a3c145ee1945731791eeb5e5905506a
-【篮球】NBA 勇士 vs 火箭|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931918.m3u8?auth_key=1798694071-0-0-1dc80cabe88c5971785cc2736cfa0cad
-【篮球】NBA 火箭 vs 勇士|咖啡·直播8,https://hello.ooo0ooo.top/live/3931918.m3u8
-【篮球】NBA 火箭 vs 勇士|咖啡·原声4,https://pul-tenm.gkykp.com/live/hd-en-2-3931918.m3u8?txSecret=71944d635744c04809ab498ad7c3a495&txTime=6B3735A0
-【足球】澳女联 中央海岸水手女足 vs 墨尔本城女足|咖啡·原声1,https://pul-tenm.gkykp.com/live/sd-1-4625714.m3u8?txSecret=8564d0ac83ccc51d0774e7764496d1e0&txTime=6B3735A0
-【篮球】NBA 火箭 vs 勇士|咖啡·高清8,https://hello.ooo0ooo.top/play/3931918.m3u8
+【足球】澳女联 中央海岸水手女足 vs 墨尔本城女足|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4625714.m3u8?auth_key=1798695271-0-0-608917a9c2cc3c960e0db2c8e460df6f
+【足球】澳女联 中央海岸水手女足 vs 墨尔本城女足|咖啡·直播2,https://hello.ooo0ooo.top/live/4625714.m3u8
+【足球】澳女联 中央海岸水手女足 vs 墨尔本城女足|咖啡·原声1,https://pul-tenm.gkykp.com/live/sd-1-4625714.m3u8?txSecret=008b2e8022054bb2f2bd5d8d5e1e1b00&txTime=6B373A50
