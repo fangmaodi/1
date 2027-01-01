@@ -1,4 +1,4 @@
-# 88zhibo+guazi+kafei live, updated 2027-01-01 04:34:05, 7 matches, 23 channels
+# 88zhibo+guazi+kafei live, updated 2027-01-01 04:54:07, 7 matches, 20 channels
 【篮球】NBA 太阳 vs 尼克斯|线路Q1,https://pul-tenm.gkykp.com/live/hd-en-2-3931927.m3u8?txSecret=d551bed51fd2a9b340e0c7e5d25f1796&txTime=6B385750
 【篮球】NBA 太阳 vs 尼克斯|线路H1,https://pul-tenm.gkykp.com/live/hd-en-2-3931927.m3u8?txSecret=bfbd11261239696caadc7797cc24393e&txTime=6B385930
 【篮球】NBA 太阳 vs 尼克斯|线路H2,https://pulltx-new.bldoll.com/live/sd-6wXrYB3b427kDzdkDL.m3u8?txSecret=064dd18c3c36c138187033d3f6860f84&txTime=6B3C4D17
@@ -11,14 +11,11 @@
 【足球】澳超 奥克兰FC vs 阿德莱德联|线路C4,https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590415_gqzm.m3u8?auth_key=1798779968-0-0-a71368f871caa16a57ca83321c812d46
 【足球】澳超 奥克兰FC vs 阿德莱德联|线路H1,https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=00898bfce897d0f20d795256f5e3b291&txTime=6B387C58
 【足球】澳超 奥克兰FC vs 阿德莱德联|线路H2,https://pulltx-new.bldoll.com/live/sd-6MwarNNHHejAT8Cove.m3u8?txSecret=8f6302fb5c53a524c882eb28f494ae82&txTime=6B3C6B26
-【足球】澳超 奥克兰FC vs 阿德莱德联|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-1-4590415.m3u8?auth_key=1798778043-0-0-2774879b211c4f4c1fe981f7da44955d
-【足球】澳超 奥克兰FC vs 阿德莱德联|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4590415.m3u8?auth_key=1798778043-0-0-215f15fe065c67047b140469ffd68a84
-【篮球】NBA 太阳 vs 尼克斯|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931927.m3u8?auth_key=1798778044-0-0-dddebc238311730a5a6e84493bd0dedc
-【篮球】NBA 太阳 vs 尼克斯|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931927.m3u8?auth_key=1798778044-0-0-f6fc465a402ba37fad6dddbe2222f009
-【篮球】NBA 太阳 vs 尼克斯|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931927.m3u8?auth_key=1798778044-0-0-905585722102f3986318174067e0dae8
-【篮球】NBA 尼克斯 vs 太阳|咖啡·直播4,https://hello.ooo0ooo.top/live/3931927.m3u8
+【足球】澳超 奥克兰FC vs 阿德莱德联|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-1-4590415.m3u8?auth_key=1798779245-0-0-7b49dbac22bfabff8b4101ccd382a4e9
+【足球】澳超 奥克兰FC vs 阿德莱德联|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4590415.m3u8?auth_key=1798779245-0-0-3a87a7843c60586d10258d508951d910
+【足球】天皇杯 鹿岛鹿角 vs 大阪钢巴|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-1-4689634.m3u8?auth_key=1798779246-0-0-7a2cf901c7de6accd4d5632c87c95d62
+【足球】天皇杯 鹿岛鹿角 vs 大阪钢巴|咖啡·直播5,https://hello.ooo0ooo.top/live/4689634.m3u8
 【足球】澳超 奥克兰FC vs 阿德莱德联|咖啡·直播1,https://hello.ooo0ooo.top/live/4590415.m3u8
-【篮球】NBA 尼克斯 vs 太阳|咖啡·原声3,https://pul-tenm.gkykp.com/live/hd-en-2-3931927.m3u8?txSecret=ea1f5119e2cece3789913b1a8c22366a&txTime=6B387DC0
-【足球】澳超 奥克兰FC vs 阿德莱德联|咖啡·原声5,https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=372a64f2d3f99787da4b3af6d742c6bc&txTime=6B387DC0
-【篮球】NBA 尼克斯 vs 太阳|咖啡·高清4,https://hello.ooo0ooo.top/play/3931927.m3u8
+【足球】天皇杯 鹿岛鹿角 vs 大阪钢巴|咖啡·原声2,https://pul-tenm.gkykp.com/live/sd-1-4689634.m3u8?txSecret=2e53e3d060128b94a1e3ca04f74ab42c&txTime=6B388270
+【足球】澳超 奥克兰FC vs 阿德莱德联|咖啡·原声5,https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=8902227f34a125856eb2fd1f5378039f&txTime=6B388270
 【足球】澳超 奥克兰FC vs 阿德莱德联|咖啡·高清1,https://hello.ooo0ooo.top/play/4590415.m3u8
