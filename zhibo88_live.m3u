@@ -1,8 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南印第安纳大学 vs 田纳西州立大学|线路Q1
-https://pul-tenm.gkykp.com/live/sd-2-3952568.m3u8?txSecret=ace87a478b5031bda8dcd263f84a07c6&txTime=6B385750
-#EXTINF:-1 group-title="篮球",【篮球】NCAA 南印第安纳大学 vs 田纳西州立大学|线路H1
-https://pul-tenm.gkykp.com/live/sd-2-3952568.m3u8?txSecret=dd51dbe27a57b216632c32e5121d3e31&txTime=6B385930
 #EXTINF:-1 group-title="篮球",【篮球】NBA 太阳 vs 尼克斯|线路Q1
 https://pul-tenm.gkykp.com/live/hd-en-2-3931927.m3u8?txSecret=d551bed51fd2a9b340e0c7e5d25f1796&txTime=6B385750
 #EXTINF:-1 group-title="篮球",【篮球】NBA 太阳 vs 尼克斯|线路H1
@@ -21,28 +17,30 @@ https://pul-tenm.gkykp.com/live/sd-2-3951435.m3u8?txSecret=f33a2841f0c76a3ac0209
 https://pul-tenm.gkykp.com/live/sd-1-4590415.m3u8?txSecret=85c166ca2ce3a00883593f4c2fe98e9f&txTime=6B387118
 #EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|线路X(原声)2
 https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=09322b7445865038f5b652139bc4fd2e&txTime=6B387550
-#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|线路H1
-https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=c7ee5ed9e9a3a4c6b09d9c6395d55654&txTime=6B3875C8
 #EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|线路C4
 https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590415_gqzm.m3u8?auth_key=1798779968-0-0-a71368f871caa16a57ca83321c812d46
+#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|线路H1
+https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=00898bfce897d0f20d795256f5e3b291&txTime=6B387C58
+#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|线路H2
+https://pulltx-new.bldoll.com/live/sd-6MwarNNHHejAT8Cove.m3u8?txSecret=8f6302fb5c53a524c882eb28f494ae82&txTime=6B3C6B26
 #EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-1-4590415.m3u8?auth_key=1798776845-0-0-a010206591270064c9c81764ff032d84
+https://pullgz721.qmuiw.com/live/hd-en-1-4590415.m3u8?auth_key=1798778043-0-0-2774879b211c4f4c1fe981f7da44955d
 #EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4590415.m3u8?auth_key=1798776845-0-0-5fd718a7fcdcf9ed0c732ad9326be382
+https://pullgz721.qmuiw.com/live/sd-1-4590415.m3u8?auth_key=1798778043-0-0-215f15fe065c67047b140469ffd68a84
 #EXTINF:-1 group-title="篮球",【篮球】NBA 太阳 vs 尼克斯|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931927.m3u8?auth_key=1798776847-0-0-94781e890ce4eb05b956e6dc26d9178b
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931927.m3u8?auth_key=1798778044-0-0-dddebc238311730a5a6e84493bd0dedc
 #EXTINF:-1 group-title="篮球",【篮球】NBA 太阳 vs 尼克斯|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931927.m3u8?auth_key=1798776847-0-0-b8ca4b6daf9db93cce4b96f291f72173
+https://pullgz721.qmuiw.com/live/hd-en-2-3931927.m3u8?auth_key=1798778044-0-0-f6fc465a402ba37fad6dddbe2222f009
 #EXTINF:-1 group-title="篮球",【篮球】NBA 太阳 vs 尼克斯|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931927.m3u8?auth_key=1798776847-0-0-781bbb6a5019f464133791df1400d632
+https://pullgz721.qmuiw.com/live/sd-2-3931927.m3u8?auth_key=1798778044-0-0-905585722102f3986318174067e0dae8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 尼克斯 vs 太阳|咖啡·直播4
 https://hello.ooo0ooo.top/live/3931927.m3u8
 #EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|咖啡·直播1
 https://hello.ooo0ooo.top/live/4590415.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 尼克斯 vs 太阳|咖啡·原声3
-https://pul-tenm.gkykp.com/live/hd-en-2-3931927.m3u8?txSecret=ca4b9ca15be87205cc62f7c430f23c42&txTime=6B387912
+https://pul-tenm.gkykp.com/live/hd-en-2-3931927.m3u8?txSecret=ea1f5119e2cece3789913b1a8c22366a&txTime=6B387DC0
 #EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|咖啡·原声5
-https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=593d4247f257266db7bf0bcf757ffc23&txTime=6B387912
+https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=372a64f2d3f99787da4b3af6d742c6bc&txTime=6B387DC0
 #EXTINF:-1 group-title="篮球",【篮球】NBA 尼克斯 vs 太阳|咖啡·高清4
 https://hello.ooo0ooo.top/play/3931927.m3u8
 #EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|咖啡·高清1
