@@ -1,41 +1,29 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|线路X(原声)1
-https://pul-tenm.gkykp.com/live/sd-1-4590415.m3u8?txSecret=85c166ca2ce3a00883593f4c2fe98e9f&txTime=6B387118
-#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|线路X(原声)2
-https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=09322b7445865038f5b652139bc4fd2e&txTime=6B387550
-#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|线路C4
-https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590415_gqzm.m3u8?auth_key=1798779968-0-0-a71368f871caa16a57ca83321c812d46
-#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|线路H1
-https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=00898bfce897d0f20d795256f5e3b291&txTime=6B387C58
-#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|线路H2
-https://pulltx-new.bldoll.com/live/sd-6MwarNNHHejAT8Cove.m3u8?txSecret=8f6302fb5c53a524c882eb28f494ae82&txTime=6B3C6B26
-#EXTINF:-1 group-title="足球",【足球】天皇杯 鹿岛鹿角 vs 大阪钢巴|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4689634.m3u8?auth_key=1798782847-0-0-9f36822278829e47badfdaa9a6545c91
-#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 原州东浦新世代 vs 昌原LG猎隼|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3933793.m3u8?auth_key=1798782848-0-0-f5dec94d83c0652877e1d084a5f94da8
-#EXTINF:-1 group-title="篮球",【篮球】日篮超 神户鹳鸟 vs 信州勇士|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3934981.m3u8?auth_key=1798782849-0-0-28aacc1066d7039ce3bc5144fcbce1d5
-#EXTINF:-1 group-title="足球",【足球】天皇杯 鹿岛鹿角 vs 大阪钢巴|咖啡·直播5
-https://hello.ooo0ooo.top/live/4689634.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 原州东浦新世代 vs 昌原LG猎隼|咖啡·直播6
-https://hello.ooo0ooo.top/live/3933793.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】日篮B1 神户鹳鸟 vs 信州勇士|咖啡·直播7
-https://hello.ooo0ooo.top/live/3934981.m3u8
-#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|咖啡·直播1
-https://hello.ooo0ooo.top/live/4590415.m3u8
-#EXTINF:-1 group-title="足球",【足球】天皇杯 鹿岛鹿角 vs 大阪钢巴|咖啡·原声2
-https://pul-tenm.gkykp.com/live/sd-1-4689634.m3u8?txSecret=94afa1e7b288de482d3a397e7a0888a5&txTime=6B389080
-#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 原州东浦新世代 vs 昌原LG猎隼|咖啡·原声1
-https://pul-tenm.gkykp.com/live/sd-2-3933793.m3u8?txSecret=b0bf62afe9ba70c6c1a59f7cb36485e6&txTime=6B389080
-#EXTINF:-1 group-title="篮球",【篮球】日篮B1 神户鹳鸟 vs 信州勇士|咖啡·原声4
-https://pul-tenm.gkykp.com/live/sd-2-3934981.m3u8?txSecret=e00426fa46757537881c2cb4a920763b&txTime=6B389080
-#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|咖啡·原声5
-https://pul-tenm.gkykp.com/live/hd-en-1-4590415.m3u8?txSecret=676b0cd259e736eec82b770075840e82&txTime=6B389080
-#EXTINF:-1 group-title="篮球",【篮球】日篮B1 神户鹳鸟 vs 信州勇士|咖啡·高清7
-https://hello.ooo0ooo.top/play/3934981.m3u8
-#EXTINF:-1 group-title="足球",【足球】天皇杯 鹿岛鹿角 vs 大阪钢巴|咖啡·高清5
-https://hello.ooo0ooo.top/play/4689634.m3u8
-#EXTINF:-1 group-title="足球",【足球】澳超 奥克兰FC vs 阿德莱德联|咖啡·高清1
-https://hello.ooo0ooo.top/play/4590415.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】韩篮甲 原州东浦新世代 vs 昌原LG猎隼|咖啡·高清6
-https://hello.ooo0ooo.top/play/3933793.m3u8
+#EXTINF:-1 group-title="足球",【足球】埃塞高联 莫沙盛加 vs 马吉布纳FC|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-1-4690341.m3u8?auth_key=1798802439-0-0-0a042cb902642e193731c07fa5336d88
+#EXTINF:-1 group-title="篮球",【篮球】以篮甲 肖姆龙 vs 海法夏普尔|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3943114.m3u8?auth_key=1798802440-0-0-dce565321e47b140c3fbc91a08760325
+#EXTINF:-1 group-title="篮球",【篮球】以篮超 内斯兹奥纳 vs 霍隆夏普尔|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3938130.m3u8?auth_key=1798802441-0-0-fea776833f21d580a3ba3df59b9ac645
+#EXTINF:-1 group-title="篮球",【篮球】以篮甲 拉马特哈萨隆 vs 艾里祖尔|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3943057.m3u8?auth_key=1798802442-0-0-909a492e57eac9ce6ba3c2d28c99c382
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 福建金篮女篮 vs 陕西榆林天泽女篮|咖啡·直播29
+https://hello.ooo0ooo.top/live/3959036.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 厦门银行女篮 vs 贵州三力女篮|咖啡·直播28
+https://hello.ooo0ooo.top/live/3959037.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 石家庄英励女篮 vs 江苏南钢女篮|咖啡·直播26
+https://hello.ooo0ooo.top/live/3959039.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 浙江稠州银行女篮 vs 广西金海女篮|咖啡·直播30
+https://hello.ooo0ooo.top/live/3959035.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 广东奥普特女篮 vs 四川远达美乐女篮|咖啡·直播27
+https://hello.ooo0ooo.top/live/3959038.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 广东奥普特女篮 vs 四川远达美乐女篮|咖啡·原声6
+https://pul-tenm.gkykp.com/live/sd-2-3959038.m3u8?txSecret=a831c23cef3cf9ce3e57924aa5b69124&txTime=6B38DCE8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 厦门银行女篮 vs 贵州三力女篮|咖啡·原声5
+https://pul-tenm.gkykp.com/live/sd-2-3959037.m3u8?txSecret=7d6b7999f45f2e7f6c85c67c2fb9cf8a&txTime=6B38DCE8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 浙江稠州银行女篮 vs 广西金海女篮|咖啡·原声1
+https://pul-tenm.gkykp.com/live/sd-2-3959035.m3u8?txSecret=bd2da5320ee496b19f7cdd89bc4fa6e0&txTime=6B38DCE8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 福建金篮女篮 vs 陕西榆林天泽女篮|咖啡·原声2
+https://pul-tenm.gkykp.com/live/sd-2-3959036.m3u8?txSecret=4b00da465177f81460ed021d82dddc6f&txTime=6B38DCE8
+#EXTINF:-1 group-title="篮球",【篮球】WCBA 石家庄英励女篮 vs 江苏南钢女篮|咖啡·原声7
+https://pul-tenm.gkykp.com/live/hd-zh-2-3959039.m3u8?txSecret=c2beeecca120aec32ae58ac0ff0301bd&txTime=6B38DCE8
