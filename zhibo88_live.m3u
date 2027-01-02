@@ -1,14 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|线路Q1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=d3175646ead844ac9c465cf4fcfc1ec2&txTime=6B39A240
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|线路X(原声)1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=18909452173493c90a4319d88670ad3c&txTime=6B39A420
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|线路H1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=17b8c904e9ebd4eecbafcc172d7c9b31&txTime=6B39A3A8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|线路H2
-https://pulltx-new.bldoll.com/live/sd-6wXrYB3atCrHojfPV8.m3u8?txSecret=3149f10823451ae9836b3b930f267e8c&txTime=6B3D970A
-#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|线路Q3
-https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=c600d099c03a3d7abbe19c35e36c5cd9&txTime=6B39A330
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 凯尔特人|线路X(原声)1
 https://pul-tenm.gkykp.com/live/hd-zh-2-3931933.m3u8?txSecret=9ef4837784e591ba1e5c98b259380dbc&txTime=6B39A678
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 凯尔特人|线路H2
@@ -22,19 +12,21 @@ https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590433_gqzm.m3u8?auth_key=1798865607
 #EXTINF:-1 group-title="足球",【足球】澳超 惠灵顿凤凰 vs 纽卡斯尔喷气机|线路X(原声)1
 https://pul-tenm.gkykp.com/live/hd-en-1-4590433.m3u8?txSecret=38a369f29c9a7ca17fcbe114b1924e88&txTime=6B39C6D0
 #EXTINF:-1 group-title="足球",【足球】澳超 惠灵顿凤凰 vs 纽卡斯尔喷气机|线路H1
-https://pul-tenm.gkykp.com/live/hd-en-1-4590433.m3u8?txSecret=ea5ea5c8d2b14489d9eec713dd42dcaf&txTime=6B39C748
+https://pulltx-new.bldoll.com/live/sd-6MwarNNHcygEKoYC9t.m3u8?txSecret=64ac0fa8cd0a35470d973b7ae7a3aae8&txTime=6B3DBC43
 #EXTINF:-1 group-title="足球",【足球】澳超 惠灵顿凤凰 vs 纽卡斯尔喷气机|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-1-4590433.m3u8?auth_key=1798863247-0-0-c0514519357163b270f213a5d75a4bcc
+https://pullgz721.qmuiw.com/live/hd-en-1-4590433.m3u8?auth_key=1798864443-0-0-09ab28c34934e39fb775563a55949ae7
 #EXTINF:-1 group-title="足球",【足球】澳超 惠灵顿凤凰 vs 纽卡斯尔喷气机|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-1-4590433.m3u8?auth_key=1798863247-0-0-9cc92adc11fc3d42b42171a883222bb8
+https://pullgz721.qmuiw.com/live/sd-1-4590433.m3u8?auth_key=1798864443-0-0-d63e4de38b10768106fb533943806145
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 凯尔特人|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931933.m3u8?auth_key=1798863248-0-0-ef67c90f45379e7ec93240156c8c2033
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931933.m3u8?auth_key=1798864444-0-0-34a79864cf97cd06c2129cf6b13a0519
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 凯尔特人|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931933.m3u8?auth_key=1798863248-0-0-8eba745709755cff82b26bb1de42064c
+https://pullgz721.qmuiw.com/live/hd-en-2-3931933.m3u8?auth_key=1798864444-0-0-b73277340090cfe5e6791244963fa0d4
 #EXTINF:-1 group-title="篮球",【篮球】NBA 爵士 vs 凯尔特人|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931933.m3u8?auth_key=1798863248-0-0-15f7b8d9d0aa541bd0c23142d9688e4f
+https://pullgz721.qmuiw.com/live/sd-2-3931933.m3u8?auth_key=1798864444-0-0-8cf6dd91086e1b11ce8b536a1a3b74a2
+#EXTINF:-1 group-title="篮球",【篮球】澳女篮 塔斯马尼亚珍宝女篮 vs 珀斯山猫女篮|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3925824.m3u8?auth_key=1798864445-0-0-9cc7c5b3a0cd66bcd36c8454e73349cc
 #EXTINF:-1 group-title="篮球",【篮球】澳女篮 塔斯马尼亚珍宝女篮 vs 珀斯山猫女篮|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3925824.m3u8?auth_key=1798863248-0-0-d3a74785d5ddaa1f50af01c7e14057e9
+https://pullgz721.qmuiw.com/live/sd-2-3925824.m3u8?auth_key=1798864445-0-0-6c6b6be9db6938ed57ad2c6cd4dfb1c3
 #EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 爵士|咖啡·直播6
 https://hello.ooo0ooo.top/live/3931933.m3u8
 #EXTINF:-1 group-title="足球",【足球】澳超 惠灵顿凤凰 vs 纽卡斯尔喷气机|咖啡·直播1
@@ -42,10 +34,12 @@ https://hello.ooo0ooo.top/live/4590433.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】澳女篮 塔斯马尼亚珍宝女篮 vs 珀斯山猫女篮|咖啡·直播7
 https://hello.ooo0ooo.top/live/3925824.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 爵士|咖啡·原声4
-https://pul-tenm.gkykp.com/live/hd-en-2-3931933.m3u8?txSecret=5b575b5e7fe5b7ba0cf6618615c35cc1&txTime=6B39CA90
+https://pul-tenm.gkykp.com/live/hd-en-2-3931933.m3u8?txSecret=f96c7e4ebdd2bf31e6e1d2be1ff1e771&txTime=6B39CF40
 #EXTINF:-1 group-title="足球",【足球】澳超 惠灵顿凤凰 vs 纽卡斯尔喷气机|咖啡·原声5
-https://pul-tenm.gkykp.com/live/hd-en-1-4590433.m3u8?txSecret=e92d0bf187f29e8ac04bda94001900ad&txTime=6B39CA90
+https://pul-tenm.gkykp.com/live/hd-en-1-4590433.m3u8?txSecret=df86d839d7ee66e892540b159daa846b&txTime=6B39CF40
 #EXTINF:-1 group-title="篮球",【篮球】澳女篮 塔斯马尼亚珍宝女篮 vs 珀斯山猫女篮|咖啡·原声6
-https://pul-tenm.gkykp.com/live/sd-2-3925824.m3u8?txSecret=8ac0873d166cbf258ff272ddac59d9cf&txTime=6B39CA90
+https://pul-tenm.gkykp.com/live/hd-en-2-3925824.m3u8?txSecret=97f4139890ad7d653f855c6eb5f9e8c6&txTime=6B39CF40
 #EXTINF:-1 group-title="篮球",【篮球】NBA 凯尔特人 vs 爵士|咖啡·高清6
 https://hello.ooo0ooo.top/play/3931933.m3u8
+#EXTINF:-1 group-title="足球",【足球】澳超 惠灵顿凤凰 vs 纽卡斯尔喷气机|咖啡·高清1
+https://hello.ooo0ooo.top/play/4590433.m3u8
