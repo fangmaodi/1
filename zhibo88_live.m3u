@@ -23,49 +23,71 @@ https://pul-tenm.gkykp.com/live/hd-en-2-3931930.m3u8?txSecret=d078889e98d356fff5
 https://pul-tenm.gkykp.com/live/hd-en-2-3931931.m3u8?txSecret=f077306daa608fac5b2f38505c741237&txTime=6B399A48
 #EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 76人|线路X(原声)1
 https://pul-tenm.gkykp.com/live/hd-en-2-3931931.m3u8?txSecret=28634b4f53ea7bfd741a69e31ee43823&txTime=6B399CA0
-#EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 76人|线路H1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931931.m3u8?txSecret=05d28943cb11a056b568abfb24f7532c&txTime=6B399D18
 #EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 76人|线路H2
 https://pulltx-new.bldoll.com/live/sd-6wXrYB3at6FrCJBe2S.m3u8?txSecret=6721273b56527f6ea0dccb28d8f5a014&txTime=6B3D8FDD
+#EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 76人|线路Q3
+https://pul-tenm.gkykp.com/live/hd-en-2-3931931.m3u8?txSecret=5f38081b8aa046188877164c04e531e3&txTime=6B399BB0
+#EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 76人|线路H1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931931.m3u8?txSecret=faf2e6f8327c1bf491f444f686148fcb&txTime=6B39A3A8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|线路Q1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=d3175646ead844ac9c465cf4fcfc1ec2&txTime=6B39A240
+#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|线路X(原声)1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=18909452173493c90a4319d88670ad3c&txTime=6B39A420
+#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|线路H1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=17b8c904e9ebd4eecbafcc172d7c9b31&txTime=6B39A3A8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|线路H2
+https://pulltx-new.bldoll.com/live/sd-6wXrYB3atCrHojfPV8.m3u8?txSecret=3149f10823451ae9836b3b930f267e8c&txTime=6B3D970A
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 莱德大学 vs 费尔菲尔德大学|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3952912.m3u8?auth_key=1798852437-0-0-bddc09f8660e0c0444ed756ba2059969
+https://pullgz721.qmuiw.com/live/sd-2-3952912.m3u8?auth_key=1798853663-0-0-54fb765e6471119f80e5dffb69873bb2
 #EXTINF:-1 group-title="篮球",【篮球】WNCAA 瓦尔帕莱索女篮 vs 布拉德利女篮|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-4012171.m3u8?auth_key=1798852438-0-0-e86fdd6ea9d2533be92797004e768570
+https://pullgz721.qmuiw.com/live/sd-2-4012171.m3u8?auth_key=1798853663-0-0-4450d3ba03290a3aec4f611fd7bf9721
 #EXTINF:-1 group-title="篮球",【篮球】NBA 活塞 vs 魔术|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931929.m3u8?auth_key=1798852438-0-0-eaa66c2af376fa145e457747917aa483
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931929.m3u8?auth_key=1798853664-0-0-fe452c157b26676ed58ba17f26e1b0b4
 #EXTINF:-1 group-title="篮球",【篮球】NBA 活塞 vs 魔术|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931929.m3u8?auth_key=1798852438-0-0-81ff9fd1c191c402d81af97665a6bc32
+https://pullgz721.qmuiw.com/live/hd-en-2-3931929.m3u8?auth_key=1798853664-0-0-00f4d4e4a51536f5ef5871d2a4360048
 #EXTINF:-1 group-title="篮球",【篮球】NBA 活塞 vs 魔术|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931929.m3u8?auth_key=1798852438-0-0-6abc12ff9780d8881d35963f1d682293
+https://pullgz721.qmuiw.com/live/sd-2-3931929.m3u8?auth_key=1798853664-0-0-ac579216fc467316e3828208d77aa5e2
 #EXTINF:-1 group-title="篮球",【篮球】NBA 猛龙 vs 快船|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931930.m3u8?auth_key=1798852439-0-0-db5ed75331c2f52a53f00b4c771cd030
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931930.m3u8?auth_key=1798853664-0-0-46e1a65da4df413901be308941edb568
 #EXTINF:-1 group-title="篮球",【篮球】NBA 猛龙 vs 快船|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931930.m3u8?auth_key=1798852439-0-0-c7bd6e0a77a71bc7b4010dc764023375
+https://pullgz721.qmuiw.com/live/hd-en-2-3931930.m3u8?auth_key=1798853664-0-0-35a206b69fa42c2e3ee44d97970a719b
 #EXTINF:-1 group-title="篮球",【篮球】NBA 猛龙 vs 快船|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931930.m3u8?auth_key=1798852439-0-0-58da027492d4cb325c33aa3399d5ce94
+https://pullgz721.qmuiw.com/live/sd-2-3931930.m3u8?auth_key=1798853664-0-0-6c1ef4f745ddf373b842d9cdc028b49d
 #EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 76人|瓜子·中文解说
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931931.m3u8?auth_key=1798852439-0-0-e41d51b8fbc905c245a03dfaaf53f994
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931931.m3u8?auth_key=1798853665-0-0-6e0b6a7e70d184fef1583d4d9f3d98a3
 #EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 76人|瓜子·英文解说
-https://pullgz721.qmuiw.com/live/hd-en-2-3931931.m3u8?auth_key=1798852439-0-0-8884c9122162cca34adb5fb766f3e675
+https://pullgz721.qmuiw.com/live/hd-en-2-3931931.m3u8?auth_key=1798853665-0-0-5120904229da224c946c0e919ad6728f
 #EXTINF:-1 group-title="篮球",【篮球】NBA 雄鹿 vs 76人|瓜子·赛场原声
-https://pullgz721.qmuiw.com/live/sd-2-3931931.m3u8?auth_key=1798852439-0-0-3d01529b2dd7588c111ca427fdca2451
+https://pullgz721.qmuiw.com/live/sd-2-3931931.m3u8?auth_key=1798853665-0-0-5eb074f908656796df74a60df812624c
+#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|瓜子·中文解说
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931932.m3u8?auth_key=1798853665-0-0-28ac35400b6a6218a8295a09121bd3ff
+#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|瓜子·英文解说
+https://pullgz721.qmuiw.com/live/hd-en-2-3931932.m3u8?auth_key=1798853665-0-0-567de1e2bfd9f55da6d3ba42cee8b142
+#EXTINF:-1 group-title="篮球",【篮球】NBA 火箭 vs 独行侠|瓜子·赛场原声
+https://pullgz721.qmuiw.com/live/sd-2-3931932.m3u8?auth_key=1798853665-0-0-b236679f2ea3db38c1b65b9037ced25a
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 雄鹿|咖啡·直播4
 https://hello.ooo0ooo.top/live/3931931.m3u8
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 猛龙|咖啡·直播3
-https://hello.ooo0ooo.top/live/3931930.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 活塞|咖啡·直播2
 https://hello.ooo0ooo.top/live/3931929.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 独行侠 vs 火箭|咖啡·直播5
+https://hello.ooo0ooo.top/live/3931932.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 猛龙|咖啡·直播3
+https://hello.ooo0ooo.top/live/3931930.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NCAA 费尔菲尔德大学 vs 莱德大学|咖啡·直播8
 https://hello.ooo0ooo.top/live/3952912.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 雄鹿|咖啡·原声1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931931.m3u8?txSecret=124ac8b82cf4e0a3e73fbb434d027702&txTime=6B39A060
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 猛龙|咖啡·原声5
-https://pul-tenm.gkykp.com/live/hd-en-2-3931930.m3u8?txSecret=ffb08b548ca700a5df0bf8eb2a987642&txTime=6B39A060
+https://pul-tenm.gkykp.com/live/hd-en-2-3931931.m3u8?txSecret=5c1306b0626514731d110387b2a35c24&txTime=6B39A510
+#EXTINF:-1 group-title="篮球",【篮球】NBA 独行侠 vs 火箭|咖啡·原声3
+https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=bdc934f6fd371cd2a274869983eba8fb&txTime=6B39A510
 #EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 活塞|咖啡·原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931929.m3u8?txSecret=ece4e49b8700208ddb5defe74bec7166&txTime=6B39A060
-#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 猛龙|咖啡·高清3
-https://hello.ooo0ooo.top/play/3931930.m3u8
+https://pul-tenm.gkykp.com/live/hd-en-2-3931929.m3u8?txSecret=321dd3c2afc63321863fccc284b97a72&txTime=6B39A510
+#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 猛龙|咖啡·原声5
+https://pul-tenm.gkykp.com/live/hd-en-2-3931930.m3u8?txSecret=0771f62f6f703e14e5755b12d5ba0417&txTime=6B39A510
 #EXTINF:-1 group-title="篮球",【篮球】NBA 76人 vs 雄鹿|咖啡·高清4
 https://hello.ooo0ooo.top/play/3931931.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 快船 vs 猛龙|咖啡·高清3
+https://hello.ooo0ooo.top/play/3931930.m3u8
 #EXTINF:-1 group-title="篮球",【篮球】NBA 魔术 vs 活塞|咖啡·高清2
 https://hello.ooo0ooo.top/play/3931929.m3u8
+#EXTINF:-1 group-title="篮球",【篮球】NBA 独行侠 vs 火箭|咖啡·高清5
+https://hello.ooo0ooo.top/play/3931932.m3u8
