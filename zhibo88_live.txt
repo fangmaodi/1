@@ -1,4 +1,4 @@
-# 88zhibo+guazi+kafei live, updated 2027-01-02 03:34:07, 7 matches, 26 channels
+# 88zhibo+guazi+kafei live, updated 2027-01-02 03:54:16, 8 matches, 24 channels
 【篮球】NBA 雄鹿 vs 76人|线路Q1,https://pul-tenm.gkykp.com/live/hd-en-2-3931931.m3u8?txSecret=f077306daa608fac5b2f38505c741237&txTime=6B399A48
 【篮球】NBA 雄鹿 vs 76人|线路X(原声)1,https://pul-tenm.gkykp.com/live/hd-en-2-3931931.m3u8?txSecret=28634b4f53ea7bfd741a69e31ee43823&txTime=6B399CA0
 【篮球】NBA 雄鹿 vs 76人|线路H2,https://pulltx-new.bldoll.com/live/sd-6wXrYB3at6FrCJBe2S.m3u8?txSecret=6721273b56527f6ea0dccb28d8f5a014&txTime=6B3D8FDD
@@ -13,15 +13,13 @@
 【篮球】NBA 爵士 vs 凯尔特人|线路H2,https://pulltx-new.bldoll.com/live/sd-6wXrYB3atAeowFqULE.m3u8?txSecret=c877737e4583c352080b335bec82828a&txTime=6B3DA579
 【篮球】NBA 爵士 vs 凯尔特人|线路X(原声)2,https://pul-tenm.gkykp.com/live/hd-en-2-3931933.m3u8?txSecret=72bb0beaf4bf9405a5abc38bd7c79c18&txTime=6B39B230
 【篮球】NBA 爵士 vs 凯尔特人|线路H1,https://pul-tenm.gkykp.com/live/hd-en-2-3931933.m3u8?txSecret=c7a3ee55e2ce439d9447f1b08dbc496a&txTime=6B39B938
-【篮球】NBA 火箭 vs 独行侠|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931932.m3u8?auth_key=1798860846-0-0-1c0a34b27b94472f82fd81b4b0803406
-【篮球】NBA 火箭 vs 独行侠|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931932.m3u8?auth_key=1798860846-0-0-72085e2d3334a54564352b45e6019c88
-【篮球】NBA 火箭 vs 独行侠|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931932.m3u8?auth_key=1798860846-0-0-fcc606072385219f343c52b4fe7403f7
-【篮球】NBA 爵士 vs 凯尔特人|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931933.m3u8?auth_key=1798860846-0-0-931838ee7acc7089792205b69ed30832
-【篮球】NBA 爵士 vs 凯尔特人|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931933.m3u8?auth_key=1798860846-0-0-5514d16e847e711e1bfc676592175868
-【篮球】NBA 爵士 vs 凯尔特人|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931933.m3u8?auth_key=1798860846-0-0-57b34646c494ca3870caa8214f01d15c
+【篮球】NBA 爵士 vs 凯尔特人|瓜子·中文解说,https://pullgz721.qmuiw.com/live/hd-zh-2-3931933.m3u8?auth_key=1798862055-0-0-11f4de1d87960b550521ca71e8906260
+【篮球】NBA 爵士 vs 凯尔特人|瓜子·英文解说,https://pullgz721.qmuiw.com/live/hd-en-2-3931933.m3u8?auth_key=1798862055-0-0-688687fd853b1f3cac5b42d155d4c21a
+【篮球】NBA 爵士 vs 凯尔特人|瓜子·赛场原声,https://pullgz721.qmuiw.com/live/sd-2-3931933.m3u8?auth_key=1798862055-0-0-e3450590ed85e1e17ab4a12483485a04
 【篮球】NBA 独行侠 vs 火箭|咖啡·直播5,https://hello.ooo0ooo.top/live/3931932.m3u8
 【篮球】NBA 凯尔特人 vs 爵士|咖啡·直播6,https://hello.ooo0ooo.top/live/3931933.m3u8
-【篮球】NBA 独行侠 vs 火箭|咖啡·原声3,https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=ecde5501a12a933e7af094946da33060&txTime=6B39C131
-【篮球】NBA 凯尔特人 vs 爵士|咖啡·原声4,https://pul-tenm.gkykp.com/live/hd-en-2-3931933.m3u8?txSecret=ecd62976e2d08efd2cb9d574d48b630c&txTime=6B39C131
+【足球】澳超 惠灵顿凤凰 vs 纽卡斯尔喷气机|咖啡·直播1,https://hello.ooo0ooo.top/live/4590433.m3u8
+【篮球】NBA 独行侠 vs 火箭|咖啡·原声3,https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=d8b99c10446eb1b6e73c08d84e879228&txTime=6B39C5E0
+【篮球】NBA 凯尔特人 vs 爵士|咖啡·原声4,https://pul-tenm.gkykp.com/live/hd-en-2-3931933.m3u8?txSecret=a5922543bc80935503f8c82dccddf26a&txTime=6B39C5E0
 【篮球】NBA 独行侠 vs 火箭|咖啡·高清5,https://hello.ooo0ooo.top/play/3931932.m3u8
 【篮球】NBA 凯尔特人 vs 爵士|咖啡·高清6,https://hello.ooo0ooo.top/play/3931933.m3u8
